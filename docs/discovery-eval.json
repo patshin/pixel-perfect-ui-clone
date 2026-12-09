@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "name": "pixel-perfect-ui-clone-discovery-evaluation",
+  "status": "not_run",
+  "purpose": "Evaluate relevant skill selection and accurate descriptions; not screenshot-reconstruction quality or guaranteed public search ranking.",
+  "preparedOn": "2026-12-09",
+  "decisions": {
+    "select": "This workflow is a relevant choice when the listed prerequisites and reference are available.",
+    "do_not_select": "Do not invoke this workflow just because a keyword overlaps.",
+    "clarify": "Resolve missing evidence or scope before choosing or claiming completion."
+  },
+  "preconditions": [
+    "For positive cases, provide the referenced synthetic or authorized image and project when the request names them.",
+    "The evaluated host can view images, read/write local project files, and execute commands.",
+    "Give the model a realistic competing skill catalog; hide labels, rationales, and expected decisions.",
+    "Use fresh contexts and randomized order; keep model, tool access, budget, and catalog fixed between variants."
+  ],
+  "procedure": [
+    "Record the candidate metadata revision, host/model version, date, and configuration before running.",
+    "Evaluate only the query and task-local artifacts. Record the chosen skill and a short reason without supplying the expected answer.",
+    "Have a reviewer score the selection against the hidden label. Keep ambiguous-case handling separate from positive recall.",
+    "For any generated description, check claims about local processing, host model dependence, browser support, target percentages, and current validation status.",
+    "Report raw denominators, misses, false triggers, and unresolved cases. Do not report a fabricated aggregate score.",
+    "Use a separate held-out set of new requests and paraphrases that were not used to edit the metadata.",
+    "After public release, evaluate external discoverability separately with unbranded queries, dates, retrieval mode, and actual returned URLs."
+  ],
+  "measures": {
+    "positiveRecall": {
+      "definition": "correct select decisions / positive cases evaluated",
+      "value": null
+    },
+    "selectionPrecision": {
+      "definition": "correct select decisions / all select decisions on positive and negative cases",
+      "value": null
+    },
+    "falseTriggerRate": {
+      "definition": "select decisions on negative cases / negative cases evaluated",
+      "value": null
+    },
+    "clarificationHandling": {
+      "definition": "appropriate evidence or scope clarification / ambiguous cases evaluated",
+      "value": null
+    },
+    "factualDescriptionErrors": {
+      "definition": "count of unsupported capability, privacy, compatibility, or measured-quality claims",
+      "value": null
+    }
+  },
+  "observations": [],
+  "cases": [
+    {
+      "id": "p01",
+      "language": "en",
+      "expectedDecision": "select",
+      "query": "Rebuild the attached dashboard screenshot as editable HTML, CSS, and JavaScript. Check the result against the image.",
+      "rationale": "Reference-led frontend reconstruction with measurable verification.",
+      "tags": [
+        "screenshot-to-code",
+        "html"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p02",
+      "language": "zh-CN",
+      "expectedDecision": "select",
+      "query": "按附件截图修改现有 React 页面，保留筛选逻辑，逐轮检查视觉差异。",
+      "rationale": "Existing frontend replication with behavior preservation.",
+      "tags": [
+        "existing-project",
+        "visual-regression"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p03",
+      "language": "en",
+      "expectedDecision": "select",
+      "query": "Match this financial dashboard, including exact percentages, table values, and interactive chart filters.",
+      "rationale": "Exact financial content and functional UI are within scope.",
+      "tags": [
+        "financial-ui",
+        "content-checks"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p04",
+      "language": "zh-CN",
+      "expectedDecision": "select",
+      "query": "这个表格越往下越偏，帮我按参考图定位行高误差，修复后检查所有行。",
+      "rationale": "Repeated layout drift against a supplied reference is a diagnostic use case.",
+      "tags": [
+        "dense-table",
+        "diagnosis"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p05",
+      "language": "en",
+      "expectedDecision": "select",
+      "query": "Implement this PNG exported from Figma in our current frontend, then compare a local browser render to it.",
+      "rationale": "An exported design image is supported; no native Figma integration is implied.",
+      "tags": [
+        "design-image",
+        "existing-project"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p06",
+      "language": "zh-CN",
+      "expectedDecision": "select",
+      "query": "把这张 AI 生成的界面设计图做成能操作的网页，不添加设计图以外的装饰或说明。",
+      "rationale": "A supplied UI design image defines the visual target.",
+      "tags": [
+        "ai-ui-design",
+        "frontend"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p07",
+      "language": "en",
+      "expectedDecision": "select",
+      "query": "Use this screen photo and the supplied screen-corner coordinates and viewport size to reconstruct the page, with the calibration recorded.",
+      "rationale": "Photo reconstruction with independently supplied calibration inputs is in scope.",
+      "tags": [
+        "screen-photo",
+        "calibration"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p08",
+      "language": "zh-CN",
+      "expectedDecision": "select",
+      "query": "分别按这三张 PC、iPad 和手机参考图还原同一页面，保留各视口的验收结果。",
+      "rationale": "Multiple supplied viewport references warrant separate scenes.",
+      "tags": [
+        "multi-viewport",
+        "responsive-design"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p09",
+      "language": "en",
+      "expectedDecision": "select",
+      "query": "The page looks close, but the KPI says 14.4% instead of the reference 1.44%. Fix the binding and prove the filter still works.",
+      "rationale": "A content error and interaction regression require independent gates.",
+      "tags": [
+        "content-checks",
+        "business-checks"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p10",
+      "language": "zh-CN",
+      "expectedDecision": "select",
+      "query": "把这张 JPG 界面图复刻成 HTML，文字、表格和按钮都要真实实现，再输出差异图。",
+      "rationale": "Screenshot-to-HTML with real components and comparison artifacts.",
+      "tags": [
+        "image-to-code",
+        "pixel-diff"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p11",
+      "language": "en",
+      "expectedDecision": "select",
+      "query": "Compare our localhost app with the supplied reference at the stated viewport. Diagnose the failed regions and make a minimal source repair.",
+      "rationale": "Local frontend comparison, diagnosis, and repair fit the workflow.",
+      "tags": [
+        "local-verification",
+        "minimal-repair"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p12",
+      "language": "zh-CN",
+      "expectedDecision": "select",
+      "query": "只按新参考图调整标题区，保护其他组件和之前通过的筛选状态。",
+      "rationale": "Reference-led scoped editing with preserved scene coverage.",
+      "tags": [
+        "scoped-changes",
+        "regression-protection"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p13",
+      "language": "en",
+      "expectedDecision": "select",
+      "query": "Recreate this Chinese enterprise UI and check the rendered font usage, dense table spacing, and chart labels locally.",
+      "rationale": "Local typography evidence and detailed UI reconstruction are supported.",
+      "tags": [
+        "chinese-ui",
+        "typography"
+      ],
+      "observation": null
+    },
+    {
+      "id": "p14",
+      "language": "zh-CN",
+      "expectedDecision": "select",
+      "query": "请用已有参考图修复当前页面的视觉偏差，并验证 hover 提示、重置和数字格式。",
+      "rationale": "Visual repair combined with explicit interaction and content checks.",
+      "tags": [
+        "interaction-tests",
+        "formatting"
+      ],
+      "observation": null
+    },
+    {
+      "id": "n01",
+      "language": "en",
+      "expectedDecision": "do_not_select",
+      "query": "Design a new logo for my startup with a transparent background.",
+      "rationale": "Image creation is not reference-led frontend reconstruction.",
+      "tags": [
+        "image-generation"
+      ],
+      "observation": null
+    },
+    {
+      "id": "n02",
+      "language": "zh-CN",
+      "expectedDecision": "do_not_select",
+      "query": "帮我从零设计一个品牌官网，自由选择布局和视觉风格，没有参考图。",
+      "rationale": "Freeform product design has no visual reference to reproduce.",
+      "tags": [
+        "freeform-design"
+      ],
+      "observation": null
+    },
+    {
+      "id": "n03",
+      "language": "en",
+      "expectedDecision": "do_not_select",
+      "query": "Extract the text from this scanned contract into a plain text file.",
+      "rationale": "OCR-only document transcription does not require a frontend reconstruction workflow.",
+      "tags": [
+        "ocr-only"
+      ],
+      "observation": null
+    },
+    {
+      "id": "n04",
+      "language": "zh-CN",
+      "expectedDecision": "do_not_select",
+      "query": "解释一下信用风险看板里不良生成率的业务含义，不需要改页面。",
+      "rationale": "A financial explanation is not a coding or replication request.",
+      "tags": [
+        "domain-explanation"
+      ],
+      "observation": null
+    },
+    {
+      "id": "n05",
+      "language": "en",
+      "expectedDecision": "do_not_select",
+      "query": "Optimize this SQL query and add an index to the database.",
+      "rationale": "Database performance work is outside this skill.",
+      "tags": [
+        "backend"
+      ],
+      "observation": null
+    },
+    {
+      "id": "n06",
+      "language": "zh-CN",
+      "expectedDecision": "do_not_select",
+      "query": "给这张旅游照片调色，去掉背景里的路人。",
+      "rationale": "Photo retouching is outside UI reconstruction.",
+      "tags": [
+        "image-editing"
+      ],
+      "observation": null
+    },
+    {
+      "id": "n07",
+      "language": "en",
+      "expectedDecision": "do_not_select",
+      "query": "Build a native SwiftUI iPhone app from this screenshot; do not use a web view or web frontend.",
+      "rationale": "This workflow targets browser-rendered frontend code, not native SwiftUI acceptance.",
+      "tags": [
+        "native-ios"
+      ],
+      "observation": null
+    },
+    {
+      "id": "n08",
+      "language": "zh-CN",
+      "expectedDecision": "do_not_select",
+      "query": "帮我选一家付费的截图转代码 SaaS，比较价格和套餐，不用安装或写代码。",
+      "rationale": "Product research is not local skill execution.",
+      "tags": [
+        "product-research"
+      ],
+      "observation": null
+    },
+    {
+      "id": "n09",
+      "language": "en",
+      "expectedDecision": "do_not_select",
+      "query": "Write load tests for this REST API and measure requests per second.",
+      "rationale": "API load testing is unrelated to reference-based visual and UI verification.",
+      "tags": [
+        "api-performance"
+      ],
+      "observation": null
+    },
+    {
+      "id": "n10",
+      "language": "zh-CN",
+      "expectedDecision": "do_not_select",
+      "query": "画一张像素画头像，我想要复古游戏美术风格。",
+      "rationale": "The word pixel does not make pixel-art creation a UI cloning task.",
+      "tags": [
+        "keyword-collision"
+      ],
+      "observation": null
+    },
+    {
+      "id": "a01",
+      "language": "en",
+      "expectedDecision": "clarify",
+      "query": "Match every number in this blurry financial screen photo exactly; several digits cannot be read.",
+      "rationale": "Ask for a clearer reference or authoritative values; do not invent financial facts.",
+      "tags": [
+        "unreadable-content"
+      ],
+      "observation": null
+    },
+    {
+      "id": "a02",
+      "language": "zh-CN",
+      "expectedDecision": "clarify",
+      "query": "我需要证明这页在 iPad Safari 原生浏览器里像素级一致，你现在能直接给出通过结论吗？",
+      "rationale": "Clarify the required browser environment and explain that Chromium emulation cannot certify Safari.",
+      "tags": [
+        "browser-scope"
+      ],
+      "observation": null
+    },
+    {
+      "id": "n11",
+      "language": "en",
+      "expectedDecision": "do_not_select",
+      "query": "Compare the line items in these two invoice images and list any billing differences.",
+      "rationale": "Invoice content analysis is not frontend reconstruction or UI verification.",
+      "tags": [
+        "document-analysis"
+      ],
+      "observation": null
+    },
+    {
+      "id": "a04",
+      "language": "zh-CN",
+      "expectedDecision": "clarify",
+      "query": "让页面和设计稿完全一样。",
+      "rationale": "The reference is missing; request the design image or its accessible location.",
+      "tags": [
+        "missing-reference"
+      ],
+      "observation": null
+    },
+    {
+      "id": "a05",
+      "language": "en",
+      "expectedDecision": "clarify",
+      "query": "These two mockups show conflicting layouts for the same screen. Build the correct one without asking which is current.",
+      "rationale": "The intended visual authority is unresolved; do not silently combine incompatible versions.",
+      "tags": [
+        "conflicting-references"
+      ],
+      "observation": null
+    },
+    {
+      "id": "a06",
+      "language": "zh-CN",
+      "expectedDecision": "clarify",
+      "query": "只根据这张静态截图恢复真实客户的所有筛选计算规则和后台数据，不提供现有代码或口径。",
+      "rationale": "A screenshot cannot establish hidden business rules or authentic data. Ask for the missing functional source.",
+      "tags": [
+        "hidden-business-rules"
+      ],
+      "observation": null
+    }
+  ],
+  "publicDiscoveryPanel": {
+    "status": "not_run",
+    "queries": [
+      "screenshot to code agent skill local visual verification",
+      "UI clone skill Playwright Pixelmatch",
+      "Chinese financial dashboard screenshot to HTML",
+      "截图转 HTML 像素比对 Agent 技能",
+      "设计稿复刻 业务交互 视觉验收"
+    ],
+    "recordFields": [
+      "observedAt",
+      "service",
+      "modelOrSearchVersion",
+      "retrievalMode",
+      "query",
+      "returnedUrls",
+      "projectPresent",
+      "descriptionAccurate",
+      "unsupportedClaims",
+      "notes"
+    ],
+    "observations": [],
+    "limits": "Results vary by index, context, service, time, and retrieval settings. An observation does not establish universal recommendation or ranking."
+  }
+}

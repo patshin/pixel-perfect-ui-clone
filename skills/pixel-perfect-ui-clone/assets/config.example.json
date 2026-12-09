@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "reference": {
+    "image": "reference.png",
+    "calibration": "reference.calibration.json"
+  },
+  "target": {
+    "root": "../..",
+    "file": "index.html"
+  },
+  "sourceRoot": "../..",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "deviceScaleFactor": 1,
+    "isMobile": false,
+    "hasTouch": false
+  },
+  "capture": {
+    "fullPage": false,
+    "locale": "zh-CN",
+    "timezoneId": "Asia/Shanghai",
+    "colorScheme": "light",
+    "timeoutMs": 15000,
+    "scroll": {
+      "x": 0,
+      "y": 0
+    }
+  },
+  "regions": [
+    {
+      "id": "header",
+      "x": 24,
+      "y": 24,
+      "width": 1392,
+      "height": 64,
+      "critical": true
+    },
+    {
+      "id": "table-header",
+      "x": 24,
+      "y": 300,
+      "width": 1392,
+      "height": 40,
+      "critical": true
+    }
+  ],
+  "geometry": [
+    {
+      "id": "header",
+      "selector": "h1",
+      "box": {
+        "x": 24,
+        "y": 24,
+        "width": 1392,
+        "height": 64
+      },
+      "critical": true
+    }
+  ],
+  "interactions": [
+    {
+      "id": "filter",
+      "steps": [
+        {
+          "action": "selectOption",
+          "selector": "#company",
+          "value": "bank"
+        }
+      ],
+      "assertions": [
+        {
+          "kind": "count",
+          "selector": "tbody tr",
+          "equals": 1
+        }
+      ]
+    }
+  ],
+  "checksFile": "business-checks.mjs",
+  "acceptance": {
+    "interactions": {
+      "mode": "required"
+    },
+    "business": {
+      "mode": "required"
+    }
+  },
+  "responsive": [],
+  "blueprintFile": "blueprint.json",
+  "scenes": []
+}

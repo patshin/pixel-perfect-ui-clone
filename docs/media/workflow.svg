@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="472" viewBox="0 0 1260 472" role="img" aria-labelledby="title desc">
+  <title id="title">Screenshot to editable frontend, with local visual verification</title>
+  <desc id="desc">Workflow illustration: measure a reference image, build real frontend components with a coding agent, then check pixels, content, layout and behavior with local tools. This is a diagram, not a reconstruction result.</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#e6eaf0" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1260" height="472" rx="18" fill="#f5f7fa"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+    <text x="40" y="56" font-size="28" font-weight="700" fill="#132035">Screenshot to working UI</text>
+    <text x="40" y="84" font-size="15" fill="#526178">Build with your coding agent. Verify with local tools.</text>
+
+    <rect x="40" y="116" width="366" height="288" rx="12" fill="#ffffff" stroke="#dce3ed"/>
+    <text x="64" y="151" font-size="12" font-weight="700" letter-spacing="1.2" fill="#3766da">01 / REFERENCE</text>
+    <text x="64" y="181" font-size="21" font-weight="650" fill="#132035">Measure the design</text>
+    <rect x="64" y="202" width="318" height="126" rx="6" fill="url(#grid)" stroke="#dde4ee"/>
+    <rect x="87" y="220" width="273" height="16" rx="3" fill="#dce4ef"/>
+    <rect x="87" y="249" width="81" height="57" rx="3" fill="#ebf0fa" stroke="#87a2e8"/>
+    <rect x="181" y="249" width="179" height="10" rx="2" fill="#c5d0e2"/>
+    <rect x="181" y="270" width="149" height="8" rx="2" fill="#dce4ef"/>
+    <rect x="181" y="291" width="165" height="8" rx="2" fill="#dce4ef"/>
+    <text x="64" y="355" font-size="14" fill="#526178">PNG · JPG · UI mockup · screen photo</text>
+    <text x="64" y="378" font-size="14" fill="#526178">Viewport, regions, content and geometry</text>
+
+    <path d="M416 260h17m-6-6 6 6-6 6" fill="none" stroke="#8a9ab0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="447" y="116" width="366" height="288" rx="12" fill="#ffffff" stroke="#dce3ed"/>
+    <text x="471" y="151" font-size="12" font-weight="700" letter-spacing="1.2" fill="#3766da">02 / IMPLEMENTATION</text>
+    <text x="471" y="181" font-size="21" font-weight="650" fill="#132035">Build real components</text>
+    <rect x="471" y="202" width="318" height="126" rx="6" fill="#162238"/>
+    <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14">
+      <text x="490" y="231" fill="#b7cbff">&lt;table&gt;</text>
+      <text x="510" y="256" fill="#e5ebf7">&lt;thead&gt;...&lt;/thead&gt;</text>
+      <text x="510" y="281" fill="#e5ebf7">&lt;tbody&gt;...&lt;/tbody&gt;</text>
+      <text x="490" y="306" fill="#b7cbff">&lt;/table&gt;</text>
+    </g>
+    <text x="471" y="355" font-size="14" fill="#526178">HTML / CSS / JS or your existing stack</text>
+    <text x="471" y="378" font-size="14" fill="#526178">Selectable text, data and interactions</text>
+
+    <path d="M823 260h17m-6-6 6 6-6 6" fill="none" stroke="#8a9ab0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="854" y="116" width="366" height="288" rx="12" fill="#ffffff" stroke="#dce3ed"/>
+    <text x="878" y="151" font-size="12" font-weight="700" letter-spacing="1.2" fill="#3766da">03 / VERIFICATION</text>
+    <text x="878" y="181" font-size="21" font-weight="650" fill="#132035">Check the result</text>
+    <rect x="878" y="202" width="318" height="126" rx="6" fill="#f4f7fd" stroke="#dde4ee"/>
+    <g fill="#3766da"><circle cx="898" cy="228" r="3"/><circle cx="898" cy="264" r="3"/><circle cx="898" cy="300" r="3"/></g>
+    <g font-size="14" fill="#263852">
+      <text x="911" y="233">Pixels and fixed regions</text>
+      <text x="911" y="269">Content, layout and behavior</text>
+      <text x="911" y="305">Repair, re-render, review</text>
+    </g>
+    <text x="878" y="355" font-size="14" fill="#526178">Playwright renders · Pixelmatch compares</text>
+    <text x="878" y="378" font-size="14" fill="#526178">Local evidence for every declared scene</text>
+
+    <text x="40" y="444" font-size="12" fill="#66758b">Workflow illustration. Actual results require a working browser and a completed validation run.</text>
+  </g>
+</svg>

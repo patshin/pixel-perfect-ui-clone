@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "documentType": "repository-metadata",
+  "preparedOn": "2026-12-09",
+  "repository": {
+    "name": "pixel-perfect-ui-clone",
+    "canonicalUrl": "https://github.com/patshin/pixel-perfect-ui-clone",
+    "homepage": null,
+    "license": {
+      "status": "selected_by_owner",
+      "spdxIdentifier": "MIT",
+      "licenseFile": "LICENSE"
+    },
+    "visibility": "public",
+    "owner": "patshin"
+  },
+  "github": {
+    "description": "Screenshot-to-code and UI cloning for coding agents. Rebuild editable frontend UI from screenshots and design images, then verify pixels, layout, interactions, and business data locally with Playwright and Pixelmatch.",
+    "topics": [
+      "screenshot-to-code",
+      "image-to-code",
+      "design-to-code",
+      "ui-cloning",
+      "pixel-perfect",
+      "agent-skills",
+      "coding-agent",
+      "frontend",
+      "html",
+      "css",
+      "javascript",
+      "playwright",
+      "pixelmatch",
+      "visual-regression",
+      "visual-testing",
+      "responsive-design",
+      "dashboard",
+      "chinese-ui"
+    ]
+  },
+  "editorial": {
+    "displayName": "Pixel-Perfect UI Clone",
+    "pageTitle": "Pixel-Perfect UI Clone — Screenshot to Code for Coding Agents",
+    "primaryLanguage": "en",
+    "translations": {
+      "zh-CN": "README.zh-CN.md"
+    },
+    "overview": "README.md",
+    "skillDirectory": "skills/pixel-perfect-ui-clone",
+    "skillEntry": "skills/pixel-perfect-ui-clone/SKILL.md",
+    "documentationIndex": "llms.txt",
+    "faq": "docs/faq.md",
+    "verification": "docs/verification.md",
+    "privacy": "docs/privacy.md",
+    "credits": "docs/credits.md"
+  },
+  "discovery": {
+    "evaluationSet": "docs/discovery-eval.json",
+    "evaluationStatus": "not_run",
+    "searchIndexingStatus": "not_measured",
+    "skillsDirectoryStatus": "not_submitted",
+    "publicInstallCommandStatus": "see_publication_check",
+    "llmsTxtRole": "Optional documentation index; no Google ranking or universal agent-discovery claim.",
+    "externalPromotionsSent": false
+  },
+  "adoptionGoal": {
+    "githubStars": 10000,
+    "status": "goal_not_guarantee",
+    "currentStars": null,
+    "currentInstallations": null,
+    "measuredQualityMultiplier": null,
+    "leadingMeasures": [
+      "independent clean-install completions",
+      "time to first verified run",
+      "external reproducible examples",
+      "functional regression rate",
+      "voluntary repeat-use reports"
+    ]
+  },
+  "publicationChecks": [
+    "Confirm the repository owner and permission to publish.",
+    "Select and include the project license; preserve dependency notices.",
+    "Verify links, reference rights, and absence of private data.",
+    "Run the included checks and publish actual browser capability limits.",
+    "Verify public installation and skill discovery against the published revision.",
+    "Add compatibility and test-status badges only when corresponding evidence exists."
+  ]
+}

@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 2,
+  "project": "pixel-perfect-ui-clone",
+  "checkedAt": "2026-12-09T09:43:20.032Z",
+  "status": "passed",
+  "scope": "Synthetic tools, visual contracts, real Chromium rendering and regression detection. The cases exercise the verification workflow on known fixtures.",
+  "summary": {
+    "unitPassed": 50,
+    "unitFailed": 0,
+    "foundationPassed": 12,
+    "foundationFailed": 0,
+    "browserStatus": "passed",
+    "browserPassed": 11,
+    "foundationBrowserPassed": 6,
+    "foundationBrowserFailed": 0
+  },
+  "tests": [
+    {
+      "id": "exact-content-and-repeated-layout-pass",
+      "passed": true
+    },
+    {
+      "id": "decimal-error-fails-even-with-correct-layout",
+      "passed": true
+    },
+    {
+      "id": "one-pixel-per-row-accumulation-fails",
+      "passed": true
+    },
+    {
+      "id": "hidden-content-cannot-satisfy-exact-fact",
+      "passed": true
+    },
+    {
+      "id": "missing-and-duplicate-mapping-fail",
+      "passed": true
+    },
+    {
+      "id": "critical-fact-cannot-use-inferred-value",
+      "passed": true
+    },
+    {
+      "id": "layout-tolerance-cannot-be-loosened",
+      "passed": true
+    },
+    {
+      "id": "critical-region-coverage-is-required",
+      "passed": true
+    },
+    {
+      "id": "declared-business-is-not-executed-business",
+      "passed": true
+    },
+    {
+      "id": "measurement-truncation-cannot-pass",
+      "passed": true
+    },
+    {
+      "id": "unmapped-control-is-disclosed",
+      "passed": true
+    },
+    {
+      "id": "diagnose-cumulative-row-drift",
+      "passed": true
+    },
+    {
+      "id": "diagnose-shared-parent-offset",
+      "passed": true
+    },
+    {
+      "id": "diagnose-existing-project-selector-aliases",
+      "passed": true
+    },
+    {
+      "id": "sparse-anchors-do-not-prove-drift",
+      "passed": true
+    },
+    {
+      "id": "diagnostic-absence-does-not-certify-success",
+      "passed": true
+    },
+    {
+      "id": "probes-reject-concealment-and-injection",
+      "passed": true
+    },
+    {
+      "id": "bounded-local-font-and-spacing-proposals",
+      "passed": true
+    },
+    {
+      "id": "new-failing-scene-prevents-keep-decision",
+      "passed": true
+    },
+    {
+      "id": "pixel-improvement-cannot-hide-business-regression",
+      "passed": true
+    },
+    {
+      "id": "individual-fact-regression-cannot-hide-in-failed-group",
+      "passed": true
+    },
+    {
+      "id": "unchanged-source-is-not-a-validated-repair",
+      "passed": true
+    },
+    {
+      "id": "different-contract-repair-is-rejected",
+      "passed": true
+    },
+    {
+      "id": "protected-component-mapping-cannot-be-dropped",
+      "passed": true
+    },
+    {
+      "id": "scoped-edit-cannot-drop-previous-scene",
+      "passed": true
+    },
+    {
+      "id": "unrelated-style-change-fails-scoped-edit",
+      "passed": true
+    },
+    {
+      "id": "expected-flow-impact-preserves-other-rules",
+      "passed": true
+    },
+    {
+      "id": "interactive-report-escapes-injected-content",
+      "passed": true
+    },
+    {
+      "id": "font-inventory-is-local-evidence-only",
+      "passed": true
+    },
+    {
+      "id": "python-candidates-require-3-11-and-pinned-pillow",
+      "passed": true
+    },
+    {
+      "id": "named-business-check-counts-real-assertion",
+      "passed": true
+    },
+    {
+      "id": "empty-named-business-check-fails",
+      "passed": true
+    },
+    {
+      "id": "swallowed-business-assertion-still-fails",
+      "passed": true
+    },
+    {
+      "id": "unawaited-failed-async-assertion-still-fails",
+      "passed": true
+    },
+    {
+      "id": "expected-exception-assertion-remains-valid",
+      "passed": true
+    },
+    {
+      "id": "v2-config-and-scene-composition",
+      "passed": true
+    },
+    {
+      "id": "scene-cannot-override-hard-gates",
+      "passed": true
+    },
+    {
+      "id": "scene-without-reference-must-explain-scope",
+      "passed": true
+    },
+    {
+      "id": "state-external-target-is-rejected",
+      "passed": true
+    },
+    {
+      "id": "actual-target-outside-source-inventory-is-rejected",
+      "passed": true
+    },
+    {
+      "id": "seal-and-verify-v2-blueprint-contract",
+      "passed": true
+    },
+    {
+      "id": "changing-blueprint-after-seal-is-detected",
+      "passed": true
+    },
+    {
+      "id": "weakening-threshold-after-seal-is-rejected",
+      "passed": true
+    },
+    {
+      "id": "new-script-output-can-be-inspected-without-fake-pass",
+      "passed": true
+    },
+    {
+      "id": "unaccepted-run-cannot-enter-project-memory",
+      "passed": true
+    },
+    {
+      "id": "transitive-check-and-data-inputs-are-sealed",
+      "passed": true
+    },
+    {
+      "id": "check-discovery-never-executes-module",
+      "passed": true
+    },
+    {
+      "id": "runtime-check-loading-is-rejected",
+      "passed": true
+    },
+    {
+      "id": "v2-verification-detects-imported-expectation-change",
+      "passed": true
+    },
+    {
+      "id": "legacy-duplicate-reference-order-remains-compatible",
+      "passed": true
+    }
+  ],
+  "foundationTests": [
+    {
+      "id": "create-independent-image-fixtures",
+      "passed": true
+    },
+    {
+      "id": "prepare-png-and-preserve-source",
+      "passed": true
+    },
+    {
+      "id": "reject-unrequested-dimension-change",
+      "passed": true
+    },
+    {
+      "id": "reject-unjustified-resize",
+      "passed": true
+    },
+    {
+      "id": "explicit-calibration-resize-and-crop",
+      "passed": true
+    },
+    {
+      "id": "jpeg-exif-and-perspective-calibration",
+      "passed": true
+    },
+    {
+      "id": "measure-colors-grid-and-regions",
+      "passed": true
+    },
+    {
+      "id": "identical-image-comparison",
+      "passed": true
+    },
+    {
+      "id": "critical-region-detects-background-dilution",
+      "passed": true
+    },
+    {
+      "id": "reject-mismatched-image-dimensions",
+      "passed": true
+    },
+    {
+      "id": "reject-outside-empty-and-unsafe-regions",
+      "passed": true
+    },
+    {
+      "id": "prepare-synthetic-browser-fixture",
+      "passed": true
+    }
+  ],
+  "browser": {
+    "status": "passed",
+    "version": "Chromium 158.0.8127.0",
+    "distribution": "@sparticuz/chromium@158.0.1",
+    "launchTest": "passed",
+    "cases": [
+      {
+        "id": "default-state",
+        "pass": true,
+        "overall": 100
+      },
+      {
+        "id": "independent-filtered-state",
+        "pass": true,
+        "overall": 100
+      },
+      {
+        "id": "narrow-viewport-reference",
+        "pass": true,
+        "overall": 100
+      },
+      {
+        "id": "intermediate-width-structure",
+        "pass": true,
+        "pixelScore": null
+      },
+      {
+        "id": "actual-font-and-style-provenance",
+        "pass": true,
+        "capabilities": {
+          "domSnapshot": true,
+          "matchedStyles": true,
+          "platformFonts": true
+        }
+      },
+      {
+        "id": "local-report-interaction-smoke",
+        "pass": true,
+        "sceneSwitch": true,
+        "imageModes": 4,
+        "regionSelection": true,
+        "keyboardZoom": true,
+        "overlayToggle": true,
+        "childReportPaths": true,
+        "embeddedEvidenceUnchanged": true,
+        "externalRequests": 0,
+        "browserErrors": 0
+      },
+      {
+        "id": "wrong-percentage-rejected",
+        "pass": true,
+        "overall": 99.26599702380953,
+        "exactFactFailed": true,
+        "businessFailed": true
+      },
+      {
+        "id": "cumulative-row-drift-diagnosed",
+        "pass": true,
+        "hypothesisTypes": [
+          "repeated-spacing-drift",
+          "box-mismatch",
+          "box-mismatch"
+        ]
+      },
+      {
+        "id": "reversible-style-probe",
+        "pass": true,
+        "baseline": 96.93247767857143,
+        "trial": 100,
+        "restoration": {
+          "stable": true,
+          "sha256": "a5813bf2f3835fc298c7211b7b4b4b2a7701239d1837a93b92f9715bed867cd2",
+          "baselineSha256": "a5813bf2f3835fc298c7211b7b4b4b2a7701239d1837a93b92f9715bed867cd2"
+        },
+        "sourceUnchanged": true
+      },
+      {
+        "id": "same-contract-repair",
+        "pass": true,
+        "overall": 100,
+        "contractUnchanged": true
+      },
+      {
+        "id": "replaced-dom-identity-rejected",
+        "pass": true,
+        "restored": false,
+        "suggestedRepairs": 0,
+        "sourceUnchanged": true,
+        "reason": "locator.evaluateAll: Error: DOM node identity changed during probe; restoration cannot be certified.\n    at eval (eval at evaluate (:311:30), <anonymous>:2:120)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      }
+    ],
+    "foundationCases": [
+      {
+        "id": "render-independent-reference",
+        "status": "passed",
+        "pass": true,
+        "elapsedMs": 1256,
+        "geometry": {
+          "status": "passed",
+          "pass": true,
+          "toleranceCssPx": 2,
+          "results": [
+            {
+              "id": "heading",
+              "selector": "#heading",
+              "measuredSelector": "#heading",
+              "count": 1,
+              "critical": true,
+              "pass": true,
+              "expected": {
+                "x": 24,
+                "y": 24,
+                "width": 1232,
+                "height": 52
+              },
+              "actual": {
+                "x": 24,
+                "y": 24,
+                "width": 1232,
+                "height": 52
+              },
+              "deltas": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "maxErrorCssPx": 0
+            },
+            {
+              "id": "kpis",
+              "selector": "#kpis",
+              "measuredSelector": "#kpis",
+              "count": 1,
+              "critical": true,
+              "pass": true,
+              "expected": {
+                "x": 24,
+                "y": 92,
+                "width": 1232,
+                "height": 100
+              },
+              "actual": {
+                "x": 24,
+                "y": 92,
+                "width": 1232,
+                "height": 100
+              },
+              "deltas": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "maxErrorCssPx": 0
+            },
+            {
+              "id": "chart",
+              "selector": "#chart-panel",
+              "measuredSelector": "#chart-panel",
+              "count": 1,
+              "critical": true,
+              "pass": true,
+              "expected": {
+                "x": 24,
+                "y": 208,
+                "width": 1232,
+                "height": 264
+              },
+              "actual": {
+                "x": 24,
+                "y": 208,
+                "width": 1232,
+                "height": 264
+              },
+              "deltas": {
+                "x": 0,
+                "y": 0,
+                "width": 0,
+                "height": 0
+              },
+              "maxErrorCssPx": 0
+            }
+          ]
+        },
+        "interactions": 4,
+        "businessAssertions": 16
+      },
+      {
+        "id": "detect-code-visual-layout-and-business-regressions",
+        "status": "passed",
+        "pass": true,
+        "elapsedMs": 21391,
+        "overallMatchPercent": 96.58576388888889,
+        "regions": [
+          {
+            "id": "heading",
+            "matchPercent": 96.37393856143856
+          },
+          {
+            "id": "kpis",
+            "matchPercent": 95.59172077922078
+          },
+          {
+            "id": "chart",
+            "matchPercent": 93.53969893742621
+          },
+          {
+            "id": "table",
+            "matchPercent": 97.15151515151516
+          }
+        ],
+        "maxLayoutErrorCssPx": 8,
+        "interactionPassed": false,
+        "businessPassed": false
+      },
+      {
+        "id": "repair-real-css-and-javascript-and-rerender",
+        "status": "passed",
+        "pass": true,
+        "elapsedMs": 1502,
+        "sourceSha256Before": "c0aa842dcd7bbef6d43054685bd0451318bf587688fcf2e3fc1fdbf442505599",
+        "sourceSha256After": "13bcc7c5acbb4c8f0ccdebb5d9099948edb6c45f43a0432471b391b9ae193037",
+        "codeRepairs": [
+          "Visible chart color regression",
+          "8 CSS-pixel layout regression",
+          "Wrong business amount",
+          "Inverted filter semantics"
+        ],
+        "overallMatchPercent": 100,
+        "regions": [
+          {
+            "id": "heading",
+            "matchPercent": 100
+          },
+          {
+            "id": "kpis",
+            "matchPercent": 100
+          },
+          {
+            "id": "chart",
+            "matchPercent": 100
+          },
+          {
+            "id": "table",
+            "matchPercent": 100
+          }
+        ],
+        "maxLayoutErrorCssPx": 0,
+        "interactions": [
+          {
+            "id": "filter-company",
+            "pass": true,
+            "stepCount": 1,
+            "assertions": [
+              {
+                "kind": "count",
+                "selector": "tbody tr",
+                "pass": true
+              },
+              {
+                "kind": "text",
+                "selector": "tbody tr .company",
+                "pass": true
+              },
+              {
+                "kind": "text",
+                "selector": "#asset-total",
+                "pass": true
+              },
+              {
+                "kind": "count",
+                "selector": "#chart .bar",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "sort-amount",
+            "pass": true,
+            "stepCount": 1,
+            "assertions": [
+              {
+                "kind": "text",
+                "selector": "tbody tr:first-child .company",
+                "pass": true
+              },
+              {
+                "kind": "attribute",
+                "selector": "#amount-heading",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "reset-filter-sort",
+            "pass": true,
+            "stepCount": 3,
+            "assertions": [
+              {
+                "kind": "value",
+                "selector": "#company",
+                "pass": true
+              },
+              {
+                "kind": "count",
+                "selector": "tbody tr",
+                "pass": true
+              },
+              {
+                "kind": "text",
+                "selector": "tbody tr:first-child .company",
+                "pass": true
+              },
+              {
+                "kind": "attribute",
+                "selector": "#amount-heading",
+                "pass": true
+              },
+              {
+                "kind": "text",
+                "selector": "#asset-total",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "id": "chart-tooltip",
+            "pass": true,
+            "stepCount": 1,
+            "assertions": [
+              {
+                "kind": "visible",
+                "selector": "#tooltip",
+                "pass": true
+              },
+              {
+                "kind": "text",
+                "selector": "#tooltip",
+                "pass": true
+              }
+            ]
+          }
+        ],
+        "businessAssertions": 16
+      },
+      {
+        "id": "responsive-pc",
+        "status": "passed",
+        "pass": true,
+        "elapsedMs": 1182,
+        "viewport": {
+          "width": 1280,
+          "height": 900,
+          "deviceScaleFactor": 1
+        },
+        "horizontalOverflowPx": 0,
+        "interactions": 4,
+        "businessAssertions": 16
+      },
+      {
+        "id": "responsive-ipad",
+        "status": "passed",
+        "pass": true,
+        "elapsedMs": 1335,
+        "viewport": {
+          "width": 1024,
+          "height": 768,
+          "deviceScaleFactor": 2,
+          "hasTouch": true
+        },
+        "horizontalOverflowPx": 0,
+        "interactions": 4,
+        "businessAssertions": 16
+      },
+      {
+        "id": "responsive-mobile",
+        "status": "passed",
+        "pass": true,
+        "elapsedMs": 1193,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 3,
+          "isMobile": true,
+          "hasTouch": true
+        },
+        "horizontalOverflowPx": 0,
+        "interactions": 4,
+        "businessAssertions": 16
+      }
+    ]
+  },
+  "environment": {
+    "platform": "linux",
+    "arch": "x64",
+    "node": "v24.22.3",
+    "python": "3.12.16",
+    "pillow": "13.0.0",
+    "dependencies": [
+      {
+        "name": "playwright",
+        "version": "1.62.1"
+      },
+      {
+        "name": "pixelmatch",
+        "version": "7.2.0"
+      },
+      {
+        "name": "pngjs",
+        "version": "7.0.0"
+      }
+    ]
+  },
+  "sourceRecovery": {
+    "historicalManifestVerified": 34,
+    "releaseFilesChanged": [
+      "SKILL.md",
+      "assets/self-test/business-checks.mjs",
+      "assets/self-test/reference.html",
+      "assets/self-test/upgrade.html",
+      "scripts/self-test.mjs"
+    ],
+    "changes": [
+      "Clarify reference permissions.",
+      "Use fictional company labels throughout the synthetic fixtures.",
+      "Prevent non-interactive SVG markers from intercepting pointer events over interactive bars in the foundation fixture."
+    ]
+  },
+  "sourceManifest": {
+    ".gitignore": "007c021a6e07ed9aa52568e9e45578d68b5468f72457e192f5d97056e0caac6f",
+    "SKILL.md": "adfff9fd461fb6cc3df0084adc1e37fed06e54fa2f00eaceb7701aeb1f74c513",
+    "agents/openai.yaml": "51c631c34e7148e9843ff96e3565605b5d8b52a411b7a68c7cbb0243d9873432",
+    "assets/blueprint.example.json": "52c808eb546a64a87c47152016c2d2660c12833b419a0825977c025af78240d5",
+    "assets/config.example.json": "515143fa9eb479689c266eac6c71ca0cd10c8014eb5ae0c90a3ecde46e870b8b",
+    "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
+    "assets/review.example.json": "751e7953b13591e6c214f9e754055ed37ce6b7d4b5a24c613c667b5e69fda5f9",
+    "assets/runtime-package.json": "f685bcf7e321a98a397d51f4f2f4f8fd1af416368c074e17e8caacfc69dd6c4a",
+    "assets/self-test/business-checks.mjs": "e07bee46a19f75f1c9e0c8c4e8a290e0d985efa7e31bb44fdd5c2801b99479c1",
+    "assets/self-test/reference.html": "13bcc7c5acbb4c8f0ccdebb5d9099948edb6c45f43a0432471b391b9ae193037",
+    "assets/self-test/upgrade-checks.mjs": "f78c1aff701a503df7ecf4b427824f45e6e88cd704542167987430ae2eb4dcab",
+    "assets/self-test/upgrade.html": "746740e9bea3c5bccb15c803df5dc97bb5beff019f974916a1c57f91f1b4c5c4",
+    "references/blueprint.md": "26123262d192644d31c9e722d16d92bfa5e4797a93dcd5ed78cede7db014f552",
+    "references/changes-and-memory.md": "3e1a497a3743e530e327ca839a11d14ca953d901d98e590ff087fa0ab17aef87",
+    "references/configuration.md": "13200d4747dcc072b61437990c2a1df5fea02bd243bee10f9f5acd88b08fc416",
+    "references/diagnosis.md": "c871a8bd5a61475f1902d2c370636ac71ea96557203735234ef7aeb3551ec92b",
+    "references/financial-dashboards.md": "2f98e8891f2aaaa67fa97827d753944a46382d1882666b6ccbb311a1b279c8db",
+    "references/measurement-and-calibration.md": "27334ab8cb0d773e9f913b959f772d33432d9d8afb0f7209026089cbf3f3f9dc",
+    "references/provenance.md": "8394f28da961339f3e95a4663a6eceeb25fb43f949671d9135e5b90d21db22fd",
+    "references/runtime-and-privacy.md": "956efd3e429de7739449519b3262e811bcabd13436f6293beb557a6351cb71e1",
+    "scripts/blueprint.mjs": "d519b66dc5fa110880157ebfd0667d3c2ad03b7d268ff87baa2179fa65ba7fa4",
+    "scripts/browser-upgrade-test.mjs": "f6a3513faa6143e7a4bf145d59652f9d62ed2671b28eec5801f9a5973b00a47c",
+    "scripts/capture.mjs": "ffc262b46cd0fa558838be479d3830710e2ddb00ae6bb65d4702a113a475da32",
+    "scripts/changes.mjs": "8babec843d45d0b6ea066427c4e49800b1e4f88a9ae99a537426a61639127460",
+    "scripts/check-dependencies.mjs": "b238aef73ed21b27dfd35e53542818f9ac27539482418048a2040401a4bfa65f",
+    "scripts/compare.mjs": "d9cac9c7d720f358b5e724c92ae831f9a8c48709c55901f285faff698c0af082",
+    "scripts/diagnose.mjs": "4e0c8037bd1ded09a01e839f296a4c63bbb126c1701790c5e29de602deb9917f",
+    "scripts/measure.py": "a7d37eba8c9f3e78fad4f8b09a0228ddef5b0f20cab4414d63988a3182e3169f",
+    "scripts/pph.mjs": "51397c7c41a6586aad938f6547da41bc1b2567086eeacc78d8db79decb3b011f",
+    "scripts/prepare.py": "f8d18f7726cf79292f1bb4e7d83aa7328ca8c6bafd761a09faaf7748404e2528",
+    "scripts/report.mjs": "2d981d3c2e9f7ee11512944996ff8201747f57b60ea5b9324ecfa3a2c0c27914",
+    "scripts/runtime.mjs": "4180372832771326662bce808f6b3d4c1783e7ff704851ee5801b62c7f4eccac",
+    "scripts/self-test.mjs": "44cde83b58af3268ae0b9e0df78e3bd00c753dbc1d809c41d1a0993ac7e19e74",
+    "scripts/test-upgrade.mjs": "4755ec0733c00b4b660d191e594b9e8f4b45a35aba7070d23d7e0d48e3e21b31"
+  },
+  "reproduce": "node skills/pixel-perfect-ui-clone/scripts/pph.mjs test-upgrade --out ./artifacts/verification"
+}

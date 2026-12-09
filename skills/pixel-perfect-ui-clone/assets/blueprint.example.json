@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "notes": "Illustrative structure only. Measure and replace every selector, reference association and expectation before sealing a real task.",
+  "components": [
+    {"id": "heading", "selector": "h1", "region": "header", "kind": "text", "provenance": {"source": "reference", "note": "Example heading read directly from the supplied reference."}},
+    {"id": "table", "selector": "#positions", "region": "table-header", "kind": "table", "provenance": {"source": "reference", "note": "Example table container and header region measured from the reference."}},
+    {"id": "column-labels", "selector": "#positions thead th", "region": "table-header", "kind": "collection", "parentId": "table", "provenance": {"source": "reference", "note": "Example table column labels in the exact visible order."}}
+  ],
+  "constraints": [
+    {"id": "heading-table-align", "type": "align", "members": ["heading", "table"], "axis": "x", "edge": "start", "tolerance": 2, "provenance": {"source": "reference", "note": "Example title and table share the same left content edge."}}
+  ],
+  "facts": [
+    {"id": "heading-text", "componentId": "heading", "kind": "text", "expected": "信用风险", "provenance": {"source": "reference", "note": "Example heading text; replace with the exact supplied reference text."}},
+    {"id": "table-columns", "componentId": "column-labels", "kind": "texts", "expected": ["成员公司", "资产规模（亿）", "不良率"], "provenance": {"source": "reference", "note": "Example header text and order; replace before using this contract."}}
+  ],
+  "businessChecks": []
+}

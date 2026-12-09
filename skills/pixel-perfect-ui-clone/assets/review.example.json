@@ -1,0 +1,8 @@
+{
+  "evidenceDigest": "COPY_FROM_EXACT_RUN_SUMMARY",
+  "visual": {"passed": false, "notes": "Read reference/actual/diff/overlay and describe the inspected regions."},
+  "implementation": {"passed": false, "notes": "Inspect DOM/source for real text, tables, controls and data-driven charts."},
+  "business": {"passed": false, "notes": "Describe verified data, units, nulls, totals, filters and state transitions."},
+  "responsive": {"passed": false, "notes": "Name tested viewports/browser and any explicitly out-of-scope viewport."},
+  "unresolved": ["Replace with exact remaining issues; empty only when all required checks pass."]
+}

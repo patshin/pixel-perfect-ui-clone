@@ -1,0 +1,145 @@
+/** Repeatable v2 validation. Pure replay tests are never called browser E2E. */
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import os from 'node:os';
+import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+import {spawnSync} from 'node:child_process';
+import {Script} from 'node:vm';
+import {pathToFileURL} from 'node:url';
+import {SKILL_ROOT,loadDependency,pythonInfo,fontInventory} from './runtime.mjs';
+import {validateBlueprint,blueprintCoverage,evaluateBlueprintMeasurements} from './blueprint.mjs';
+import {diagnoseRun} from './diagnose.mjs';
+import {renderReport} from './report.mjs';
+import {assessRepair,auditChangeScope} from './changes.mjs';
+import {validateCaptureConfig,validateProbeProposals,runBusinessChecks} from './capture.mjs';
+import {validateConfig,composeView,sealConfig,verifyContract,runSession,readRunEvidence,finalizeSession,rememberAccepted,sourceSnapshot} from './pph.mjs';
+import {selfTest} from './self-test.mjs';
+import {browserUpgradeTest} from './browser-upgrade-test.mjs';
+import {collectCheckDependencies} from './check-dependencies.mjs';
+const copy=x=>structuredClone(x),sha=x=>crypto.createHash('sha256').update(x).digest('hex');
+const provenance={source:'reference',note:'Independent synthetic fixture expectation used only for tool verification.'};
+const region={id:'table',x:0,y:0,width:200,height:120,critical:true};
+const blueprint=()=>({schemaVersion:1,components:[
+  {id:'title',selector:'#title',region:'table',kind:'text',provenance},
+  ...Array.from({length:5},(_,i)=>({id:'row'+i,selector:'#row'+i,region:'table',kind:'text',provenance}))
+],facts:[{id:'exact-rate',componentId:'title',kind:'text',expected:'不良率 1.44%',provenance}],constraints:[{id:'row-pitch',type:'repeat',members:['row0','row1','row2','row3','row4'],axis:'y',expected:16,provenance}],businessChecks:[]});
+const snapshot=()=>({components:blueprint().components.map((c,i)=>({id:c.id,count:1,nodes:[{selector:c.selector,visible:true,box:{x:8,y:i===0?4:24+(i-1)*16,width:160,height:14},text:i===0?'不良率 1.44%':'行'+i,value:null,attributes:{}}]})),controls:[],truncated:false});
+const baselineRun=()=>({schemaVersion:2,status:'automated_pass_review_required',contractDigest:'contract',runId:'before',evidenceDigest:'before-evidence',source:{root:'/synthetic-project',digest:'before',files:[{path:'page.html',sha256:'before'}]},capture:{readiness:{pass:true},geometry:{pass:true,results:[{id:'anchor',maxErrorCssPx:0}]},blueprint:{facts:[{id:'amount',pass:true}],constraints:[]},business:{checks:[{id:'filter',pass:true}]}},compare:{overall:{diffPixels:100},regions:[{id:'table',passed:true}]},gates:{rendering:{passed:true},pixels:{passed:true},blueprint:{passed:true},business:{passed:true}},scenes:[],responsive:[]});
+
+export async function testUpgrade({outDir}={}){
+  const output=outDir?path.resolve(outDir):await fs.mkdtemp(path.join(os.tmpdir(),'pixel-perfect-v2-'));
+  await fs.mkdir(output,{recursive:true});
+  const report={schemaVersion:1,startedAt:new Date().toISOString(),output,status:'running',purpose:'Contract, mutation, diagnosis and synthetic integration tests; not a measured 100x benefit or unseen screenshot benchmark',tests:[],foundation:null,browser:null};
+  const check=async(id,fn)=>{try{const details=await fn();report.tests.push({id,pass:true,status:'passed',...(details||{})});}catch(error){report.tests.push({id,pass:false,status:'failed',error:String(error.stack||error).slice(0,2500)});}};
+  const base=blueprint(),snap=snapshot(),options={regions:[region],businessCheckIds:[]};
+  await check('exact-content-and-repeated-layout-pass',()=>assert.equal(evaluateBlueprintMeasurements(base,snap,options).pass,true));
+  await check('decimal-error-fails-even-with-correct-layout',()=>{const bad=copy(snap);bad.components[0].nodes[0].text='不良率 14.4%';const r=evaluateBlueprintMeasurements(base,bad,options);assert.equal(r.pass,false);assert.equal(r.facts[0].pass,false);});
+  await check('one-pixel-per-row-accumulation-fails',()=>{const bad=copy(snap);for(let i=1;i<bad.components.length;i++)bad.components[i].nodes[0].box.y+=i-1;const r=evaluateBlueprintMeasurements(base,bad,options);assert.equal(r.constraints[0].maxErrorCssPx,4);assert.equal(r.pass,false);});
+  await check('hidden-content-cannot-satisfy-exact-fact',()=>{const bad=copy(snap);bad.components[0].nodes[0].visible=false;assert.equal(evaluateBlueprintMeasurements(base,bad,options).pass,false);});
+  await check('missing-and-duplicate-mapping-fail',()=>{for(const count of [0,2]){const bad=copy(snap);bad.components[0].count=count;bad.components[0].nodes=count===0?[]:[bad.components[0].nodes[0],copy(bad.components[0].nodes[0])];assert.equal(evaluateBlueprintMeasurements(base,bad,options).pass,false);}});
+  await check('critical-fact-cannot-use-inferred-value',()=>{const b=copy(base);b.facts[0].provenance={source:'inferred',note:'This is an unconfirmed number.'};assert.throws(()=>validateBlueprint(b,{regions:[region]}),/inferred/);});
+  await check('layout-tolerance-cannot-be-loosened',()=>{const b=copy(base);b.constraints[0].tolerance=3;assert.throws(()=>validateBlueprint(b),/2 CSS/);});
+  await check('critical-region-coverage-is-required',()=>{const b=copy(base);b.facts=[];assert.throws(()=>validateBlueprint(b,{regions:[region]}),/uncovered/);});
+  await check('declared-business-is-not-executed-business',()=>{const b=copy(base);b.facts=[];b.businessChecks=[{id:'rate-check',componentIds:['title'],description:'Independently verify percentage.',provenance}];assert.equal(blueprintCoverage(b,{regions:[region]}).declarationPass,true);assert.equal(blueprintCoverage(b,{regions:[region],businessCheckIds:[]}).pass,false);assert.equal(blueprintCoverage(b,{regions:[region],businessCheckIds:['rate-check']}).pass,true);});
+  await check('measurement-truncation-cannot-pass',()=>{const bad=copy(snap);bad.truncated=true;assert.equal(evaluateBlueprintMeasurements(base,bad,options).pass,false);});
+  await check('unmapped-control-is-disclosed',()=>{const bad=copy(snap);bad.controls=[{selector:'#unknown',componentIds:[]}];assert.equal(evaluateBlueprintMeasurements(base,bad,options).uncoveredControls.length,1);});
+  const geometry=()=>base.components.slice(1).map((c,i)=>({id:c.id,selector:c.selector,expected:{x:8,y:24+i*16,width:160,height:14},actual:{x:8,y:24+i*17,width:160,height:14},maxErrorCssPx:i,pass:i<=2}));
+  const measured=()=>({components:[{selector:'#table',parentSelector:'main',style:{paddingTop:'12px'}},...base.components.slice(1).map(c=>({selector:c.selector,parentSelector:'#table',ancestors:['#table','main','body'],tag:'tr',style:{height:'14px',lineHeight:'14px',paddingTop:'0px',paddingBottom:'0px'}}))]});
+  await check('diagnose-cumulative-row-drift',()=>{const d=diagnoseRun({capture:{geometry:{results:geometry()}},measurements:measured(),blueprint:base});assert(d.hypotheses.some(h=>h.kind==='repeated-spacing-drift'));assert(d.hypotheses.every(h=>h.proven===false&&Array.isArray(h.evidence)));});
+  await check('diagnose-shared-parent-offset',()=>{const g=geometry();for(const a of g)a.actual={...a.expected,y:a.expected.y+8};const d=diagnoseRun({capture:{geometry:{results:g}},measurements:measured(),blueprint:base});const h=d.hypotheses.find(h=>h.kind==='shared-offset');assert(h);assert.equal(h.selectors[0],'#table');assert.equal(h.probes[0].value,'11px');});
+  await check('diagnose-existing-project-selector-aliases',()=>{
+    const b=copy(base),m=measured(),g=geometry();
+    for(let i=1;i<b.components.length;i++){b.components[i].selector=`.finance-row:nth-child(${i})`;m.components[i].componentIds=[b.components[i].id];g[i-1].selector=b.components[i].selector;g[i-1].actual={...g[i-1].expected,y:g[i-1].expected.y+8};}
+    const audit={components:b.components.map(c=>({...c,count:1}))};
+    const d=diagnoseRun({capture:{geometry:{results:g},blueprint:audit},measurements:m,blueprint:b,provenance:{components:[{selector:'#row0',status:'available',fonts:[{familyName:'Local CJK',glyphCount:5}]},{selector:b.components[1].selector,status:'unavailable'}]}});
+    const h=d.hypotheses.find(h=>h.kind==='shared-offset');assert(h);assert.equal(h.selectors[0],'#table');assert.equal(h.probes[0].value,'11px');assert(h.componentIds.includes('row0'));assert(h.sourceHints.some(h=>h.selector==='#row0'));assert.equal(h.sourceHints.length,1);
+    for(let i=0;i<g.length;i++)g[i].actual={...g[i].expected,y:g[i].expected.y+i};
+    assert(diagnoseRun({capture:{geometry:{results:g},blueprint:audit},measurements:m,blueprint:b}).hypotheses.some(h=>h.kind==='repeated-spacing-drift'&&h.probes.length));
+    const title={selector:'#title',componentIds:['title'],tag:'h1',text:'不良率 1.44%',style:{fontSize:'20px'}};b.components[0].selector='.summary .rate';
+    const textInput={capture:{geometry:{results:[{id:'title',selector:'.summary .rate',expected:{x:0,y:0,width:80,height:24},actual:{x:0,y:0,width:100,height:24}}]},blueprint:audit},measurements:{components:[title]},blueprint:b,provenance:{components:[{selector:'#title',fonts:[{familyName:'Local CJK',glyphCount:5}]}]}};
+    const text=diagnoseRun(textInput).hypotheses.find(h=>h.kind==='text-metrics');assert(text);assert.equal(text.evidence[1].platformFonts[0].familyName,'Local CJK');
+    for(const defect of ['collection','hidden-duplicate','truncated']){const bad=copy(textInput);if(defect==='collection')bad.blueprint.components[0].kind='collection';if(defect==='hidden-duplicate')bad.capture.blueprint.components[0].count=2;if(defect==='truncated')bad.measurements.componentsTruncated=true;assert(!diagnoseRun(bad).hypotheses.some(h=>h.kind==='text-metrics'),defect);}
+    const ambiguous=copy(m);ambiguous.components.push({...copy(m.components[1]),selector:'#another',componentIds:['row0','row1','row2','row3','row4']});
+    assert(!diagnoseRun({capture:{geometry:{results:g.map(a=>({...a,actual:{...a.expected,y:a.expected.y+8}}))},blueprint:audit},measurements:ambiguous,blueprint:b}).hypotheses.some(h=>h.kind==='shared-offset'));
+    const tri=g.map((a,i)=>({...a,selector:`[data-anchor="${i}"]`,measuredSelector:`#row${i}`,count:1,actual:{...a.expected,y:a.expected.y+8}}));
+    const linked=diagnoseRun({capture:{geometry:{results:tri},blueprint:audit},measurements:m,blueprint:b,compare:{regions:[{id:'table',passed:false,critical:true,matchPercent:90}]}});assert(linked.hypotheses.some(h=>h.kind==='shared-offset'&&h.componentIds.includes('row4')));assert(!linked.hypotheses.some(h=>h.kind==='regional-residual'));
+  });
+  await check('sparse-anchors-do-not-prove-drift',()=>{const d=diagnoseRun({capture:{geometry:{results:geometry().slice(0,2)}},measurements:measured(),blueprint:base});assert(!d.hypotheses.some(h=>h.kind==='repeated-spacing-drift'));});
+  await check('diagnostic-absence-does-not-certify-success',()=>{const d=diagnoseRun();assert.equal(d.status,'insufficient_evidence');assert.equal(d.diagnosticOnly,true);});
+  await check('probes-reject-concealment-and-injection',()=>{for(const p of [{property:'color',value:'transparent'},{property:'color',value:'#00000000'},{property:'color',value:'#1230'},{property:'color',value:'rgba(0,0,0,0)'},{property:'color',value:'rgb(0 0 0 / 0%)'},{property:'opacity',value:'0'},{property:'transform',value:'scale(0.1)'},{property:'font-family',value:'x;display:none'},{property:'background-color',value:'url(https://example.com/a)'}])assert.throws(()=>validateProbeProposals([{id:'p',selector:'#title',...p}]));});
+  await check('bounded-local-font-and-spacing-proposals',()=>assert.equal(validateProbeProposals([{id:'a',selector:'#table',property:'padding-top',value:'11px'},{id:'b',selector:'#title',property:'font-family',value:'"Noto Sans CJK SC", sans-serif'}]).length,2));
+  await check('new-failing-scene-prevents-keep-decision',()=>{const a=baselineRun(),b=copy(a);b.source.digest='after';b.source.files[0].sha256='after';b.compare.overall.diffPixels=0;b.scenes=[{id:'ipad',gates:{rendering:{passed:true},pixels:{passed:false}}}];const r=assessRepair({before:a,after:b});assert.notEqual(r.decision,'keep');assert(r.incomplete.includes('ipad/pixels'));});
+  await check('pixel-improvement-cannot-hide-business-regression',()=>{const a=baselineRun(),b=copy(a);b.source.digest='after';b.source.files[0].sha256='after';b.compare.overall.diffPixels=0;b.capture.business.checks[0].pass=false;b.gates.business.passed=false;assert.equal(assessRepair({before:a,after:b}).decision,'revert');});
+  await check('individual-fact-regression-cannot-hide-in-failed-group',()=>{const a=baselineRun(),b=copy(a);a.gates.blueprint.passed=false;b.gates.blueprint.passed=false;b.source.files[0].sha256='after';b.compare.overall.diffPixels=0;b.capture.blueprint.facts[0].pass=false;assert.equal(assessRepair({before:a,after:b}).decision,'revert');});
+  await check('unchanged-source-is-not-a-validated-repair',()=>{const a=baselineRun(),b=copy(a);b.compare.overall.diffPixels=0;assert.equal(assessRepair({before:a,after:b}).decision,'review_required');});
+  await check('different-contract-repair-is-rejected',()=>{const a=baselineRun(),b=copy(a);b.contractDigest='different';assert.throws(()=>assessRepair({before:a,after:b}),/unchanged/);});
+  const scope={baselineRun:'../old',reason:'User requested one specific title update.',allowedComponents:['title'],allowedFiles:['page.html']};
+  const scopeMeasure=()=>({components:base.components.map(c=>({selector:c.selector,componentIds:[c.id],box:{x:8,y:8,width:160,height:14},text:'same',style:{fontSize:'14px'}}))});
+  await check('protected-component-mapping-cannot-be-dropped',()=>{const a=baselineRun(),b=copy(a);a.capture.blueprint.components=base.components;const bp=copy(base);bp.components=bp.components.filter(c=>c.id!=='row4');const r=auditChangeScope({before:a,after:b,beforeMeasurements:scopeMeasure(),afterMeasurements:scopeMeasure(),blueprint:bp,scope});assert.equal(r.pass,false);assert(r.violations.some(v=>v.componentId==='row4'));});
+  await check('scoped-edit-cannot-drop-previous-scene',()=>{const a=baselineRun(),b=copy(a);a.capture.blueprint.components=base.components;a.scenes=[{id:'filtered',capture:{blueprint:{components:base.components}},gates:{pixels:{passed:true}}}];const r=auditChangeScope({before:a,after:b,beforeMeasurements:scopeMeasure(),afterMeasurements:scopeMeasure(),blueprint:base,scope});assert.equal(r.pass,false);assert(r.violations.some(v=>v.kind==='protected-scene-removed'));});
+  await check('unrelated-style-change-fails-scoped-edit',()=>{const a=baselineRun(),b=copy(a);a.capture.blueprint.components=base.components;const next=scopeMeasure();next.components[1].style.fontSize='16px';const r=auditChangeScope({before:a,after:b,beforeMeasurements:scopeMeasure(),afterMeasurements:next,blueprint:base,scope});assert.equal(r.pass,false);});
+  await check('expected-flow-impact-preserves-other-rules',()=>{const a=baselineRun(),b=copy(a);a.capture.blueprint.components=base.components;const next=scopeMeasure();next.components[1].box.y+=40;const plan={...scope,allowedImpacts:[{componentId:'row0',reason:'Content flow shifts after the resized title.',expectedBoxDelta:{y:40}}]};assert.equal(auditChangeScope({before:a,after:b,beforeMeasurements:scopeMeasure(),afterMeasurements:next,blueprint:base,scope:plan}).pass,true);});
+  await check('interactive-report-escapes-injected-content',async()=>{const payload='</script><script>globalThis.PWNED=true</script>';const html=renderReport({status:'blocked',error:payload,scenes:[{id:'bad',outputRelative:'../../secrets',gates:{}}]});assert(!html.includes('<script>globalThis.PWNED'));assert(html.includes('connect-src'));for(const match of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)){if(match[0].includes('application/json'))JSON.parse(match[1]);else new Script(match[1]);}await fs.writeFile(path.join(output,'hostile-report.html'),html);});
+  await check('font-inventory-is-local-evidence-only',()=>{const r=fontInventory();assert(Array.isArray(r.fonts));return {inventoryStatus:r.status,fontRecords:r.fonts.length};});
+  await check('python-candidates-require-3-11-and-pinned-pillow',()=>{
+    const source=`import assert from 'node:assert/strict';
+      import childProcess from 'node:child_process';
+      import {syncBuiltinESMExports} from 'node:module';
+      let response;
+      childProcess.spawnSync=()=>typeof response==='function'?response():response;
+      syncBuiltinESMExports();
+      const {pythonInfo,PILLOW_VERSION}=await import(${JSON.stringify(pathToFileURL(path.join(SKILL_ROOT,'scripts','runtime.mjs')).href)});
+      const candidate=(python,version=PILLOW_VERSION)=>({status:0,stdout:JSON.stringify({python,version,executable:'/fixture/python'})});
+      for(const version of ['3.9.25','3.10.99']){response=candidate(version);assert.throws(()=>pythonInfo(),/Python 3\\.11\\+/);}
+      for(const version of ['3.11.0','3.12.16']){response=candidate(version);assert.equal(pythonInfo().python,version);}
+      response=candidate('3.11.0','12.0.0');assert.throws(()=>pythonInfo(),/Pillow/);
+      response={status:0,stdout:'not JSON'};assert.throws(()=>pythonInfo(),/Python 3\\.11\\+/);
+      let calls=0;response=()=>candidate(++calls===1?'3.10.99':'3.11.0');assert.equal(pythonInfo().python,'3.11.0');
+      console.log('Seven interpreter selection boundaries passed.');`;
+    const result=spawnSync(process.execPath,['--input-type=module','-e',source],{encoding:'utf8',timeout:10000});assert.equal(result.status,0,result.stderr);return {boundaryCases:7};
+  });
+  const businessDir=await fs.mkdtemp(path.join(output,'business-unit-'));
+  const businessCase=async(source)=>{const file=path.join(businessDir,'case-'+sha(source).slice(0,12)+'.mjs');await fs.writeFile(file,source);return runBusinessChecks({page:{},config:{checksFile:file,capture:{timeoutMs:500},blueprint:{businessChecks:[{id:'check-one'}]}},configDir:businessDir});};
+  await check('named-business-check-counts-real-assertion',async()=>assert.equal((await businessCase("export default async({assert,check})=>{await check('check-one',async()=>{assert.equal('1.44%','1.44%')})}")).pass,true));
+  await check('empty-named-business-check-fails',async()=>assert.equal((await businessCase("export default async({check})=>{await check('check-one',async()=>{})}")).pass,false));
+  await check('swallowed-business-assertion-still-fails',async()=>assert.equal((await businessCase("export default async({assert,check})=>{await check('check-one',async()=>{try{assert.equal('14.4%','1.44%')}catch{}})}")).pass,false));
+  await check('unawaited-failed-async-assertion-still-fails',async()=>assert.equal((await businessCase("export default async({assert,check})=>{await check('check-one',async()=>{assert.rejects(Promise.resolve(1))})}")).pass,false));
+  await check('expected-exception-assertion-remains-valid',async()=>assert.equal((await businessCase("export default async({assert,check})=>{await check('check-one',async()=>{assert.throws(()=>{throw new Error('expected')})})}")).pass,true));
+  const project=await fs.mkdtemp(path.join(output,'contract-project-')),session=path.join(project,'.pph','main');await fs.mkdir(session,{recursive:true});
+  const {PNG}=await loadDependency('pngjs'),image=new PNG({width:200,height:120});image.data.fill(255);
+  await fs.writeFile(path.join(project,'original.png'),PNG.sync.write(image));
+  await fs.writeFile(path.join(project,'page.html'),'<!doctype html><meta charset="utf-8"><h1 id="title">不良率 1.44%</h1>');
+  const py=pythonInfo(),prepare=spawnSync(py.executable,[path.join(SKILL_ROOT,'scripts','prepare.py'),'--input',path.join(project,'original.png'),'--output',path.join(session,'reference.png'),'--width','200','--height','120','--dpr','1'],{encoding:'utf8'});assert.equal(prepare.status,0,prepare.stderr);
+  await fs.writeFile(path.join(session,'blueprint.json'),JSON.stringify(base));
+  const config={schemaVersion:2,blueprintFile:'blueprint.json',reference:{image:'reference.png',calibration:'reference.calibration.json'},target:{root:project,file:'page.html'},sourceRoot:project,viewport:{width:200,height:120,deviceScaleFactor:1},capture:{timeoutMs:500},regions:[region],geometry:[{id:'title',selector:'#title',box:{x:8,y:4,width:160,height:14},critical:true}],acceptance:{interactions:{mode:'not_applicable',reason:'Static instrument fixture contains no interactive controls.'},business:{mode:'not_applicable',reason:'Exact visible facts are checked without financial calculations.'}},scenes:[],responsive:[]};
+  const configFile=path.join(session,'config.json');await fs.writeFile(configFile,JSON.stringify(config));
+  await check('v2-config-and-scene-composition',()=>{validateConfig(config);const v=composeView(config,{id:'mid',viewport:{width:150,height:120},reason:'Intermediate width checks structure only.',state:{steps:[],assertions:[]}});assert.equal(v.reference,undefined);assert.equal(v.geometry.length,0);assert.equal(v.blueprintFile,'blueprint.json');assert.equal(v.viewport.width,150);});
+  await check('scene-cannot-override-hard-gates',()=>{const c=copy(config);c.scenes=[{id:'bad',reason:'Counterexample for a forbidden override.',policy:{threshold:1}}];assert.throws(()=>validateConfig(c),/override/);});
+  await check('scene-without-reference-must-explain-scope',()=>{const c=copy(config);c.scenes=[{id:'mid',viewport:{width:150,height:120}}];assert.throws(()=>validateConfig(c),/reason/);});
+  await check('state-external-target-is-rejected',()=>{const c=copy(config);c.target={url:'https://example.com'};assert.throws(()=>validateCaptureConfig(c),/loopback/);});
+  await check('actual-target-outside-source-inventory-is-rejected',async()=>{const narrow=path.join(project,'unrelated');await fs.mkdir(narrow);await fs.writeFile(path.join(narrow,'placeholder.js'),'export {};');await assert.rejects(sourceSnapshot({...config,sourceRoot:narrow},session),/inside sourceRoot/);});
+  await check('seal-and-verify-v2-blueprint-contract',async()=>{await sealConfig(configFile);assert((await verifyContract(configFile)).lock.digest);});
+  await check('changing-blueprint-after-seal-is-detected',async()=>{const file=path.join(session,'blueprint.json'),raw=await fs.readFile(file);try{const b=copy(base);b.facts[0].expected='不良率 14.4%';await fs.writeFile(file,JSON.stringify(b));await assert.rejects(verifyContract(configFile),/changed after sealing/);}finally{await fs.writeFile(file,raw);}});
+  await check('weakening-threshold-after-seal-is-rejected',async()=>{const raw=await fs.readFile(configFile);try{await fs.writeFile(configFile,JSON.stringify({...config,policy:{threshold:1}}));await assert.rejects(verifyContract(configFile),/fixed/);}finally{await fs.writeFile(configFile,raw);}});
+  await check('new-script-output-can-be-inspected-without-fake-pass',async()=>{const run=await runSession(configFile);const read=await readRunEvidence(run.output);assert.equal(read.evidenceDigest,run.evidenceDigest);assert.notEqual(run.status,'accepted');if(run.status==='blocked'){assert.equal(run.compare,undefined);await fs.writeFile(path.join(session,'review.json'),JSON.stringify({evidenceDigest:run.evidenceDigest}));await assert.rejects(finalizeSession(configFile,run.output,path.join(session,'review.json')),/gates did not pass/);}return {observedRunStatus:run.status};});
+  await check('unaccepted-run-cannot-enter-project-memory',async()=>{const dirs=await fs.readdir(path.join(session,'runs'));await assert.rejects(rememberAccepted(configFile,path.join(session,'runs',dirs[0]),'A concrete attempted but unaccepted lesson.'),/ENOENT|accepted/);});
+  const dependencyDir=path.join(project,'.pph','dependencies');await fs.mkdir(dependencyDir,{recursive:true});
+  await fs.writeFile(path.join(dependencyDir,'expected.mjs'),'export const expected="1.44%";');
+  await fs.writeFile(path.join(dependencyDir,'helper.mjs'),'export {expected} from "./expected.mjs";');
+  await fs.writeFile(path.join(dependencyDir,'checks.mjs'),'import {expected} from "./helper.mjs"; export default ({assert})=>assert.equal(expected,"1.44%");');
+  await fs.writeFile(path.join(dependencyDir,'data.json'),'{"rate":"1.44%"}');
+  const dependencyArgs={checksFile:'checks.mjs',configDir:dependencyDir,sourceRoot:project,declaredFiles:['data.json']};
+  await check('transitive-check-and-data-inputs-are-sealed',async()=>{const files=await collectCheckDependencies(dependencyArgs);assert.equal(files.length,4);const expected=files.find(f=>f.path.endsWith('/expected.mjs'));await fs.writeFile(path.join(dependencyDir,'expected.mjs'),'export const expected="14.4%";');const changed=await collectCheckDependencies(dependencyArgs);assert.notEqual(changed.find(f=>f.path.endsWith('/expected.mjs')).sha256,expected.sha256);});
+  await check('check-discovery-never-executes-module',async()=>{const marker=path.join(dependencyDir,'must-not-exist');await fs.writeFile(path.join(dependencyDir,'side-effect.mjs'),'import fs from "node:fs"; fs.writeFileSync('+JSON.stringify(marker)+',"bad"); export default ()=>{};');await collectCheckDependencies({...dependencyArgs,checksFile:'side-effect.mjs'});await assert.rejects(fs.stat(marker),/ENOENT/);});
+  await check('runtime-check-loading-is-rejected',async()=>{await fs.writeFile(path.join(dependencyDir,'dynamic.mjs'),'export default async()=>import("./expected.mjs");');await assert.rejects(collectCheckDependencies({...dependencyArgs,checksFile:'dynamic.mjs'}),/dynamic|loader|runtime/i);});
+  await check('v2-verification-detects-imported-expectation-change',async()=>{const cfg={...config,blueprintFile:path.join(session,'blueprint.json'),reference:{image:path.join(session,'reference.png'),calibration:path.join(session,'reference.calibration.json')},checksFile:'checks.mjs',checksDependencies:['data.json']};const file=path.join(dependencyDir,'config.json');await fs.writeFile(file,JSON.stringify(cfg));await sealConfig(file);await verifyContract(file);await fs.writeFile(path.join(dependencyDir,'expected.mjs'),'export const expected="0.00%";');await assert.rejects(verifyContract(file),/changed after sealing/);});
+  await check('legacy-duplicate-reference-order-remains-compatible',async()=>{const legacyDir=path.join(project,'.pph','legacy');await fs.mkdir(legacyDir);const cfg={...config,schemaVersion:1,reference:{image:path.join(session,'reference.png'),calibration:path.join(session,'reference.calibration.json')}};delete cfg.blueprintFile;cfg.responsive=[{id:'same-size',viewport:cfg.viewport,reference:cfg.reference,regions:cfg.regions,geometry:cfg.geometry}];const file=path.join(legacyDir,'config.json');await fs.writeFile(file,JSON.stringify(cfg));await sealConfig(file);const v=await verifyContract(file);assert.equal(v.lock.payload.files.length,6);assert.equal(v.lock.payload.files[0].path,v.lock.payload.files[3].path);});
+  report.foundation=await selfTest({outDir:path.join(output,'foundation')});
+  report.browser=await browserUpgradeTest({outDir:path.join(output,'browser')});
+  const failed=report.tests.filter(x=>!x.pass).length+(report.foundation.toolTests||[]).filter(x=>!x.pass).length+(report.browser.browserCases||[]).filter(x=>!x.pass).length+(report.foundation.browserE2E?.cases||[]).filter(x=>x.pass===false).length+Number(report.foundation.status==='failed'||report.browser.status==='failed');
+  report.summary={unitPassed:report.tests.filter(x=>x.pass).length,unitFailed:report.tests.filter(x=>!x.pass).length,foundationPassed:(report.foundation.toolTests||[]).filter(x=>x.pass).length,foundationFailed:(report.foundation.toolTests||[]).filter(x=>!x.pass).length,browserStatus:report.browser.status,browserPassed:(report.browser.browserCases||[]).filter(x=>x.pass).length};
+  report.status=failed?'failed':report.browser.status==='blocked'||report.foundation.browserE2E?.status==='blocked'?'blocked':'passed';report.pass=report.status==='passed';report.finishedAt=new Date().toISOString();
+  await fs.writeFile(path.join(output,'upgrade-test-results.json'),JSON.stringify(report,null,2)+'\n');
+  return report;
+}

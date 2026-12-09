@@ -1,0 +1,19 @@
+{
+  "state": "release_candidate_verified",
+  "historicalSourceFilesVerified": 34,
+  "releaseSourceFilesHashed": 34,
+  "license": "MIT",
+  "bilingualReadmes": true,
+  "topicsConfiguredInManifest": 18,
+  "runtimeTestPassed": true,
+  "browserCasesPassed": 17,
+  "cleanLocalInstaller": {
+    "provider": "skills",
+    "version": "1.10.1",
+    "agent": "codex",
+    "scope": "project",
+    "status": "passed"
+  },
+  "publicInstallerStatus": "pending_remote_verification",
+  "relativeDocumentationLinksChecked": 98
+}
