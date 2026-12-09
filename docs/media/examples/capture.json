@@ -1,0 +1,13 @@
+{
+  "browser": "158.0.8127.88",
+  "deviceScaleFactor": 1,
+  "images": {
+    "dashboard-reference.png": "eb08d8594e86d85436705a0786638f823a6d8f3107e970401ce80d43118be85d",
+    "dashboard-faulty.png": "9199431f1df01c45b2a84b5c4912a65b6bc1b5c3c751d68905913f6ec0933017",
+    "dispatch-reference.png": "b256827b6b402edcb25dde54ff233ef60f7c46542cda4ae9d7298596d8a84056",
+    "dispatch-reference-filtered.png": "1de7db36fc802affe066489ef21594646a3ea37584fbf892dc055c2f446962d4",
+    "dispatch-actual.png": "b256827b6b402edcb25dde54ff233ef60f7c46542cda4ae9d7298596d8a84056",
+    "dispatch-actual-filtered.png": "1de7db36fc802affe066489ef21594646a3ea37584fbf892dc055c2f446962d4",
+    "dashboard-card.png": "53c32afc2ce99ff48cbfd535763bc4f75e90f619f9286fc17c2bc50d32a7d31e"
+  }
+}
