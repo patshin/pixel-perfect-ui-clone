@@ -1,0 +1,30 @@
+:root{color-scheme:light;--ink:#18332d;--paper:#faf9f5;--line:#bdc8bf;--link:#155e4e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+.wrap{max-width:1220px;padding:0 clamp(18px,5vw,70px);margin:auto}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header,footer{font-size:14px;padding:22px 0;border-bottom:1px solid var(--line)}
+header strong{letter-spacing:-.02em}a{color:var(--link);font-weight:650;text-underline-offset:4px}
+a:focus-visible,input:focus-visible+label{outline:3px solid #a94a22;outline-offset:3px}
+main>section{padding:38px 0;border-bottom:1px solid var(--line)}.intro{padding:clamp(50px,6vw,84px) 0}
+h1,h2{line-height:1.08;letter-spacing:-.045em;font-family:Georgia,serif;margin:0}
+h1{font-size:clamp(44px,7.5vw,96px);font-weight:500}
+h2{font-size:clamp(27px,3.4vw,44px)}
+:lang(zh-CN) h1,:lang(zh-CN) h2{font-family:inherit;letter-spacing:-.025em;line-height:1.17}
+.intro p{max-width:710px;font-size:clamp(17px,2.1vw,23px);margin:22px 0}
+p{max-width:800px;color:#405851}
+.primary{display:inline-block;padding:10px 16px;margin:0 14px 8px 0;border-radius:4px;background:var(--ink);color:#fff;text-decoration:none}
+.case{border-top:2px solid var(--ink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,60px)}
+.tag,legend,.caption{font-size:13px}.tag{color:var(--link);font-weight:700;margin:0 0 10px}
+dl{display:grid;grid-template-columns:1fr auto;gap:8px;border-top:1px solid var(--line);padding-top:12px}
+dt{font-size:14px}dd{margin:0;font-weight:bold;font-variant-numeric:tabular-nums}
+fieldset{border:0;padding:0;margin:0;min-width:0}legend{padding:0;margin-bottom:6px}
+input[type=radio]{position:absolute;clip-path:inset(50%);width:1px;height:1px}
+label{display:inline-block;padding:8px 14px;background:#e5eae4;font-size:14px;cursor:pointer}
+input:checked+label{background:var(--ink);color:#fff}
+.screens{margin-top:8px}.screens iframe{display:none;width:100%;height:460px;border:1px solid var(--line);background:#fff}
+#ref:checked~.screens .ref,#bad:checked~.screens .bad{display:block}
+pre{padding:18px;border-radius:4px;color:#edfff0;background:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}
+blockquote{margin-left:0;padding-left:16px;border-left:3px solid var(--link)}
+footer{border:0}.caption{margin-top:8px}
+@media(max-width:760px){.case{grid-template-columns:1fr}.screens iframe{height:420px}nav{gap:12px}}

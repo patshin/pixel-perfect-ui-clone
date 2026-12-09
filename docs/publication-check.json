@@ -4,7 +4,7 @@
   "releaseSourceFilesHashed": 34,
   "license": "MIT",
   "bilingualReadmes": true,
-  "topicsConfiguredInManifest": 18,
+  "topicsConfiguredInManifest": 20,
   "runtimeTestPassed": true,
   "browserCasesPassed": 17,
   "cleanLocalInstaller": {
@@ -16,7 +16,7 @@
   },
   "publicInstallerStatus": "passed",
   "relativeDocumentationLinksChecked": 98,
-  "topicsVerifiedOnGitHub": 18,
+  "topicsVerifiedOnGitHub": 20,
   "remoteVerification": {
     "checkedAt": "2026-12-09T09:57:03.737Z",
     "status": "passed",
@@ -33,6 +33,7 @@
     "installCommand": "npx skills@1.10.1 add patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone --agent codex --copy --yes",
     "installedFilesMatchingSourceManifest": 34,
     "launchTest": "passed",
-    "chromium": "158.0.8127.0"
+    "chromium": "158.0.8127.0",
+    "scope": "Initial public installation verified on the commit listed below."
   }
 }

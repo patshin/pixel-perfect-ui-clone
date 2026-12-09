@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dispatch board</title>
+  <style>
+    :root { font-family: Arial, Helvetica, sans-serif; color: #202724; background: #f6f5f1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 880px; margin: 0 auto; padding: 30px 32px; }
+    header { padding-bottom: 22px; border-bottom: 2px solid #2f5847; }
+    .eyebrow { margin: 0; color: #476457; font-size: 11px; line-height: 13px; font-weight: 700; letter-spacing: 2px; }
+    h1 { margin: 8px 0 0; font-size: 38px; line-height: 42px; letter-spacing: -1.7px; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 16px; }
+    button { padding: 6px 13px; border: 1px solid #acb5aa; border-radius: 999px; background: transparent;
+      color: #294936; font: 700 13px/15px Arial, Helvetica, sans-serif; cursor: pointer; }
+    button[aria-pressed="true"] { border-color: #244739; background: #244739; color: white; }
+    button:focus-visible { outline: 2px solid #2f5847; outline-offset: 2px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; }
+    thead th { padding: 1px 0 7px; color: #536258; font-size: 10px; line-height: 12px; letter-spacing: 1.4px; font-weight: 700; }
+    tbody th, tbody td { padding: 12px 1px; border-top: 1px solid #c6ccc4; font-size: 15px; line-height: 17px; }
+    tr > :last-child { text-align: right; }
+    .total { margin: 12px 0 0; color: #58685c; font-size: 12px; line-height: 14px; }
+    @media (max-width: 420px) { main { padding-inline: 20px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">NORTHLINE / OPERATIONS</p><h1>Dispatch board</h1></header>
+    <div class="filters" role="group" aria-label="Filter shipments">
+      <button type="button" data-filter="all" aria-pressed="true" aria-controls="shipments">All shipments</button>
+      <button type="button" data-filter="In transit" aria-pressed="false" aria-controls="shipments">In transit</button>
+    </div>
+    <table id="shipments" aria-label="Shipments">
+      <thead><tr><th scope="col">SHIPMENT</th><th scope="col">STATUS</th><th scope="col">UNITS</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">NL–2041</th><td>In transit</td><td>128</td></tr>
+        <tr><th scope="row">NL–2046</th><td>At depot</td><td>36</td></tr>
+        <tr><th scope="row">NL–2052</th><td>In transit</td><td>84</td></tr>
+      </tbody>
+    </table>
+    <p class="total" role="status">3 shipments</p>
+  </main>
+  <script>
+    const buttons = document.querySelectorAll('[data-filter]');
+    const rows = document.querySelectorAll('#shipments tbody tr');
+    const total = document.querySelector('.total');
+    function showShipments(filter) {
+      let count = 0;
+      for (const row of rows) {
+        row.hidden = filter !== 'all' && row.cells[1].textContent !== filter;
+        if (!row.hidden) count += 1;
+      }
+      for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.filter === filter));
+      total.textContent = count + (count === 1 ? ' shipment' : ' shipments');
+    }
+    for (const button of buttons) button.addEventListener('click', () => showShipments(button.dataset.filter));
+  </script>
+</body></html>

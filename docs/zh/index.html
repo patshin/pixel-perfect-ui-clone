@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>截图转可编辑 HTML/CSS 与浏览器验收｜Pixel-Perfect UI Clone</title>
+  <meta name="description" content="从截图生成可编辑的前端，查看真实可操作的还原案例，以及整图匹配 99.27% 时仍被检出的十倍指标错误。">
+  <link rel="canonical" href="https://patshin.github.io/pixel-perfect-ui-clone/zh/">
+  <link rel="alternate" hreflang="en" href="https://patshin.github.io/pixel-perfect-ui-clone/">
+  <link rel="alternate" hreflang="zh-CN" href="https://patshin.github.io/pixel-perfect-ui-clone/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://patshin.github.io/pixel-perfect-ui-clone/">
+  <meta property="og:type" content="website"><meta property="og:url" content="https://patshin.github.io/pixel-perfect-ui-clone/zh/">
+  <meta property="og:title" content="截图转可编辑 HTML/CSS 与浏览器验收｜Pixel-Perfect UI Clone"><meta property="og:description" content="从截图生成可编辑的前端，查看真实可操作的还原案例，以及整图匹配 99.27% 时仍被检出的十倍指标错误。">
+  <meta property="og:image" content="https://patshin.github.io/pixel-perfect-ui-clone/media/pixel-gate.png">
+  <meta property="og:image:alt" content="合成样本的像素验收示意图">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Pixel-Perfect UI Clone","description":"从截图生成可编辑的前端，查看真实可操作的还原案例，以及整图匹配 99.27% 时仍被检出的十倍指标错误。","codeRepository":"https://github.com/patshin/pixel-perfect-ui-clone","url":"https://patshin.github.io/pixel-perfect-ui-clone/zh/","license":"https://opensource.org/license/mit","programmingLanguage":["JavaScript","Python"],"inLanguage":"zh-CN","sameAs":["https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone"]}</script>
+</head>
+<body><div class="wrap">
+<header><strong>Pixel-Perfect UI Clone</strong><nav><a href="../">English</a><a href="https://github.com/patshin/pixel-perfect-ui-clone">GitHub ↗</a></nav></header>
+<main>
+<section class="intro">
+  <h1>把截图做成网页。<br>把数字也核对清楚。</h1>
+  <p>把截图或导出的设计稿交给 Coding Agent，得到可编辑的前端代码，以及针对布局、指标数值和交互的本地验收报告。</p>
+  <a class="primary" href="#install">安装 Skill ↓</a>
+  <a href="../cases/dispatch-board/">试用可操作的看板 ↗</a>
+</section>
+<section id="case" class="case">
+  <div><p class="tag">浏览器实测案例</p>
+    <h2>整图匹配 99.27%，不良率却错了十倍。</h2>
+    <p>参考值是 1.44%，错误的格式化函数显示 14.40%。连指标区域都通过了像素检查，精确文本校验和独立业务断言检出了错误。</p>
+    <dl><dt>差异像素 / 总像素</dt><dd>3,946 / 537,600</dd>
+    <dt>表格匹配率，门槛 99%</dt><dd>97.30%</dd></dl>
+    <a href="../cases/wrong-decimal/result.json">查看原始测量值 ↗</a>
+  </div>
+  <div class="compare"><fieldset><legend>切换可操作的样例</legend>
+    <input type="radio" name="scene" id="ref" checked><label for="ref">参考页面</label>
+    <input type="radio" name="scene" id="bad"><label for="bad">错误页面</label>
+    <div class="screens"><iframe class="ref" title="参考看板" src="../cases/wrong-decimal/reference.html"></iframe>
+    <iframe class="bad" title="不良率错误的看板" src="../cases/wrong-decimal/faulty.html"></iframe></div>
+  </fieldset><p class="caption">上方样例可在当前浏览器中操作。记录分数是在 Chromium、840 × 640、DPR 1 下实测。</p></div>
+</section>
+<section><h2>从一张截图到可操作的物流看板。</h2>
+  <p>实现端只拿到初始截图和筛选要求。独立验收时，默认页与预留的筛选页在 640 × 384 下都逐一匹配了 245,760 个像素。这个系统字体的小样本也通过了键盘重置和窄屏检查。</p>
+  <a href="../cases/dispatch-board/">操作成品页面 ↗</a> · <a href="https://github.com/patshin/pixel-perfect-ui-clone/tree/main/docs/cases/dispatch-board">源码与复现方法 ↗</a>
+</section>
+<section id="install"><h2>在项目中试用</h2>
+  <p>在项目目录运行下方命令，安装到 Codex。使用其他客户端时可去掉 agent 选项，按提示选择。</p>
+  <pre><code>npx skills add patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone --agent codex --copy --yes</code></pre>
+  <blockquote>按附件截图修改这个项目，保留数值、筛选和图表提示。在参考视口渲染，并标出仍未对齐的地方。</blockquote>
+  <p>安装器需要 Node 22.20+。本地验收还需要 Python 3.11+ 和可运行的 Chromium。模型由当前 Agent 提供。</p>
+  <a href="https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone">skills.sh ↗</a> · <a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/installation.md">安装与排障</a>
+</section>
+</main><footer>Pixel-Perfect UI Clone · <a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/LICENSE">MIT</a></footer>
+</div></body></html>

@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-09",
+  "browser": "Chromium 158.0.8127.0",
+  "viewport": {
+    "width": 640,
+    "height": 384,
+    "dpr": 1
+  },
+  "states": {
+    "default": {
+      "totalPixels": 245760,
+      "diffPixels": 0,
+      "exactRgbaMatchPercent": 100,
+      "visibleUnits": [
+        128,
+        36,
+        84
+      ]
+    },
+    "filtered": {
+      "totalPixels": 245760,
+      "diffPixels": 0,
+      "exactRgbaMatchPercent": 100,
+      "visibleUnits": [
+        128,
+        84
+      ],
+      "withheldFromImplementer": true
+    }
+  },
+  "regions": {
+    "header": [
+      32,
+      26,
+      576,
+      97
+    ],
+    "table": [
+      32,
+      175,
+      576,
+      160
+    ]
+  },
+  "responsive": {
+    "width": 360,
+    "horizontalOverflow": false,
+    "keyboardResetRows": 3,
+    "filteredRows": 2,
+    "pixelScore": null
+  },
+  "scope": "One original system-font example; scores are limited to the captured viewport, environment and states."
+}

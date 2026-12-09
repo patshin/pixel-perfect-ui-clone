@@ -1,31 +1,22 @@
 # Pixel-Perfect UI Clone
 
-> A screenshot-to-code skill for coding agents: rebuild UI references as editable frontend code, then verify pixels, layout, content, interactions, and business behavior with local tools.
+> MIT-licensed screenshot-to-code skill for coding agents. Build editable frontend code from an authorized screenshot, or repair an existing web UI against a reference. Local Playwright and Pixelmatch checks cover rendering, exact content and declared business behavior.
 
-Repository: https://github.com/patshin/pixel-perfect-ui-clone. License: MIT. This index points to installation instructions, supported workflows, and reproducible evidence.
+## Use and install
 
-## Start here
+- [English overview](https://patshin.github.io/pixel-perfect-ui-clone/): live cases and project-scoped installation.
+- [中文介绍](https://patshin.github.io/pixel-perfect-ui-clone/zh/): 截图转 HTML、中文看板和浏览器实测。
+- [Install directory](https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone): public skills.sh entry.
+- [Canonical repository](https://github.com/patshin/pixel-perfect-ui-clone): source, MIT license and change history.
+- [Agent instructions](https://raw.githubusercontent.com/patshin/pixel-perfect-ui-clone/main/skills/pixel-perfect-ui-clone/SKILL.md): supported tasks and the workflow.
+- [Setup](https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/installation.md): installer requires Node 22.20+; workflow uses Node 20+, Python 3.11+ and Chromium.
 
-- [English overview](README.md): Capabilities, examples, quick start, and current limitations.
-- [简体中文](README.zh-CN.md): Chinese translation of the overview.
-- [Installation](docs/installation.md): Host requirements, dependency setup, and browser diagnostics.
-- [FAQ](docs/faq.md): Supported tasks, runtime, data handling, and acceptance targets.
-- [Verification](docs/verification.md): Reproducible checks and the current state of browser validation.
-- [Privacy](docs/privacy.md): Local-tool boundaries, host-agent data handling, and dependency downloads.
+## Evidence to cite
 
-## Workflow and technical references
-
-- [Agent skill](skills/pixel-perfect-ui-clone/SKILL.md): Reference preparation, executable blueprint, real frontend implementation, local capture, diagnosis, repair, and review.
-- [Configuration](skills/pixel-perfect-ui-clone/references/configuration.md): Views, states, references, checks, and sealed contracts.
-- [Blueprint](skills/pixel-perfect-ui-clone/references/blueprint.md): Exact content, component mapping, and layout constraints.
-- [Diagnosis](skills/pixel-perfect-ui-clone/references/diagnosis.md): Evidence-based hypotheses and reversible style trials.
-- [Financial interfaces](skills/pixel-perfect-ui-clone/references/financial-dashboards.md): Dense tables, Chinese typography, data values, and chart behavior.
-- [Scoped changes and memory](skills/pixel-perfect-ui-clone/references/changes-and-memory.md): Protected components and accepted project-local reuse records.
-
-## Project information
-
-- [Contributing](CONTRIBUTING.md): Reproductions, focused changes, tests, and redistributable fixtures.
-- [Credits](docs/credits.md): Runtime dependencies and the distinction between code reuse and method references.
-- [Discovery plan](docs/discovery.md): Public discovery, evaluation, and adoption goals.
-
-The host coding agent performs visual reasoning and code changes. The bundled instruments do not add a model API. Local processing by these instruments does not determine the host agent's own data policy. The 98% overall, 99% critical-region, and 2 CSS px thresholds are acceptance targets, not claimed success rates. Refer to the verification page for measured results and unresolved browser limitations.
+- [Working screenshot reconstruction](https://patshin.github.io/pixel-perfect-ui-clone/cases/dispatch-board/): working filters and an editable three-row table.
+- [Reconstruction conditions and code](https://github.com/patshin/pixel-perfect-ui-clone/tree/main/docs/cases/dispatch-board): one original 640 × 384 sample with a withheld second-state image.
+- [Reconstruction scores](https://patshin.github.io/pixel-perfect-ui-clone/cases/dispatch-board/result.json): exact results for two states, plus mobile structural checks.
+- [Tenfold KPI error](https://github.com/patshin/pixel-perfect-ui-clone/tree/main/docs/cases/wrong-decimal): expected 1.44%, faulty 14.40%, whole viewport 99.27% match.
+- [Wrong-decimal measurements](https://patshin.github.io/pixel-perfect-ui-clone/cases/wrong-decimal/result.json): pixel counts, region thresholds and the business failure.
+- [Verification](https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/verification.json): 50 contract tests, 12 image-tool tests, 17 Chromium cases in the recorded environment.
+- [Privacy](https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/privacy.md): the local comparison tools and separate host-agent boundary.

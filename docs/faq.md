@@ -2,6 +2,10 @@
 
 [English README](../README.md) · [中文首页](../README.zh-CN.md)
 
+## Where can I try it before installing?
+
+[Open the dispatch board](https://patshin.github.io/pixel-perfect-ui-clone/cases/dispatch-board/), filter to the two in-transit shipments and view its [code and results](cases/dispatch-board/). For a failing example, [compare the dashboard renders](https://patshin.github.io/pixel-perfect-ui-clone/#case). The synthetic reference shows 1.44%. A page showing 14.40% still matched 99.27% of the image. The [business assertion](cases/wrong-decimal/result.json) failed.
+
 ## Can I turn a screenshot into HTML, CSS, and JavaScript?
 
 Yes. The skill directs your coding agent to inspect the reference, implement editable frontend code, and run local checks. It supports creating a new page or modifying an existing project. Text, tables, controls, and data-driven charts are implemented as real interface elements.

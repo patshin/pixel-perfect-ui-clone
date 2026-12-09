@@ -1,52 +1,34 @@
-# Pixel-Perfect UI Clone
+# Pixel-Perfect UI Clone — screenshot to verified HTML/CSS
 
-**Screenshot to HTML, CSS, and JavaScript for coding agents, with local visual verification.**
+Rebuild a screenshot or exported mockup as editable frontend code. Give your coding agent an image and a project. Get a working page plus a local Playwright report on its layout, exact values, filters and tooltips.
 
-English · [简体中文](README.zh-CN.md) · [MIT License](LICENSE)
-
-[Quick start](#quick-start) · [What it checks](#what-it-checks) · [Examples](#examples) · [Validation](#validation)
-
-`pixel-perfect-ui-clone` turns screenshots, UI mockups, and screen photos into editable frontend code. Rebuild a page from scratch or match a visual reference inside an existing project.
-
-Your coding agent writes the code. Playwright renders it. Pixelmatch measures the difference. The workflow checks content, interactions, and layout before accepting a change.
-
-![Workflow diagram: reference analysis, frontend implementation, local rendering, measured comparison, repair, and review](docs/media/workflow.svg)
-
-*Workflow illustration. This is not a reconstruction result or a quality benchmark.*
-
-## Quick start
-
-### 1. Install the skill
-
-Install from GitHub and select your coding agent:
+[Live demo and browser evidence](https://patshin.github.io/pixel-perfect-ui-clone/) · [Install on skills.sh](https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone) · [简体中文](README.zh-CN.md) · [MIT](LICENSE)
 
 ```bash
-npx skills add patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone -g
+npx skills add patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone
 ```
 
-This installs the skill across projects for the coding agent you select. The external `skills` installer requires Node.js 22.20 or later. See [installation](docs/installation.md) for project-scoped and manual installation or runtime setup.
+Run this in a project, select your agent, then attach a screenshot you own or can reproduce:
 
-Already installed? Go straight to the next step.
+> Match this screenshot in the current app. Preserve numbers, units, filters and chart tooltips. Render it at the reference viewport, fix visible drift and show me what still differs.
 
-### 2. Attach a reference and describe the task
+## A dashboard can look right and still be wrong
 
-```text
-Use pixel-perfect-ui-clone to recreate the attached screenshot.
+The reference rate is **1.44%**. The broken dashboard shows **14.40%**. Yet its whole-page pixel match is **99.27%** and even its KPI region matches **99.12%**. Independent text and business checks reject the result. The table region also fails at **97.30%**.
 
-Target viewport: 1440 × 900, DPR 1.
-Keep the text, values, and composition in the reference.
-Build real controls, tables, and charts.
-Run visual, interaction, and business checks.
-Deliver editable code and the local verification report.
-```
+[Compare the working fixtures](https://patshin.github.io/pixel-perfect-ui-clone/#case) · [See the 3,946-pixel difference explained](docs/cases/wrong-decimal/) · [Inspect the raw numbers](docs/cases/wrong-decimal/result.json)
 
-Your agent prepares the measurements, component blueprint, test scenes, and checks. You do not need to write those files yourself. Clients may also offer an `@` or `$` skill picker; invocation syntax depends on the client.
+## Try a screenshot-to-code example
 
-### 3. Review the result
+An agent rebuilt an original dispatch board from a single screenshot, without the source or the second-state reference. Select **In transit** to keep two shipments, then **All shipments** to restore three. The implementation is editable HTML with real buttons and a semantic table.
 
-The agent returns the source changes and an HTML report with reference, actual, difference, and overlay views. It reports unresolved differences and runtime blockers instead of inventing a match score.
+| Measured on Chromium 158 | Result |
+| --- | --- |
+| Default, 640 × 384 | 0 differing pixels out of 245,760 |
+| Filtered, same viewport, reference withheld during implementation | 0 differing pixels out of 245,760 |
+| Narrow layout, 360 CSS px | No horizontal overflow. Filtering and keyboard reset passed. |
 
-**Runtime:** Node.js 20+, Python 3.11+, a working local Chrome/Chromium, and a coding agent that can inspect images, edit files, and execute commands. The installer and the skill runtime have different Node.js requirements.
+This is a single small, flat-color example using system fonts. Its scores apply to these captures. [Try the board](https://patshin.github.io/pixel-perfect-ui-clone/cases/dispatch-board/) · [View both implementations and reproduce](docs/cases/dispatch-board/) · [Measurements](docs/cases/dispatch-board/result.json)
 
 ## What it checks
 

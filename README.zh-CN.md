@@ -1,52 +1,34 @@
-# Pixel-Perfect UI Clone
+# Pixel-Perfect UI Clone｜截图转可编辑 HTML/CSS，附浏览器验收
 
-**面向 Coding Agent 的截图转 HTML、CSS 和 JavaScript Skill，支持本地视觉验收。**
+给 Coding Agent 一张截图或导出的设计稿，得到可编辑的前端代码，以及对页面布局、指标数值、筛选和图表提示的本地验收报告。可以从零开发，也可以把已有项目改到与参考图对齐。
 
-[English](README.md) · 简体中文 · [MIT 许可证](LICENSE)
-
-[快速开始](#快速开始) · [检查范围](#检查范围) · [使用示例](#使用示例) · [验收](#验收)
-
-`pixel-perfect-ui-clone` 将截图、UI 设计稿和屏幕照片复刻为可编辑的前端代码。可以从零构建页面，也可以在现有项目中匹配视觉参考。
-
-Coding Agent 编写代码，Playwright 渲染页面，Pixelmatch 测量像素差异。交付前还会分别检查内容、交互和布局。
-
-![工作流程示意：分析参考图、实现前端、本地渲染、测量差异、修复和复核](docs/media/workflow.svg)
-
-*这是流程示意图，不是页面复刻结果或质量基准测试。*
-
-## 快速开始
-
-### 1. 安装 Skill
-
-从 GitHub 安装，按提示选择你的 Coding Agent：
+[中文演示与案例](https://patshin.github.io/pixel-perfect-ui-clone/zh/) · [skills.sh 安装页](https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone) · [English](README.md) · [MIT](LICENSE)
 
 ```bash
-npx skills add patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone -g
+npx skills add patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone
 ```
 
-`-g` 表示跨项目使用。外部 `skills` 安装器要求 Node.js 22.20 或以上。项目级安装、手动安装和运行时配置见[安装说明](docs/installation.md)。
+在项目目录中运行，按提示选择 Agent。附上一张自有或获准复刻的参考图，然后告诉它：
 
-已经安装的用户可以直接进入下一步。
+> 按这张截图修改当前项目，保留数值、单位、筛选和图表提示。在参考视口渲染，修复偏差，最后把仍未对齐的地方标给我。
 
-### 2. 附上参考图，说明任务
+## 整图匹配 99.27%，不良率却错了十倍
 
-```text
-使用 pixel-perfect-ui-clone 复刻附件截图。
+参考图显示 **1.44%**，错误页面显示 **14.40%**。连指标区域的匹配率也达到 **99.12%**。精确文本检查和独立的业务断言均检出错误，表格区域匹配率也跌至 **97.30%**。
 
-目标视口：1440 × 900，DPR 1。
-保留参考图中的文字、数值和布局。
-实现真实的控件、表格和图表。
-执行视觉、交互和业务检查。
-交付可编辑代码与本地验收报告。
-```
+[切换参考页面与错误页面](https://patshin.github.io/pixel-perfect-ui-clone/zh/#case) · [复现这 3,946 个像素的差异](docs/cases/wrong-decimal/) · [原始测量值](docs/cases/wrong-decimal/result.json)
 
-Agent 会建立测量结果、组件蓝图、测试场景和检查脚本，不需要你手工填写。部分客户端提供 `@` 或 `$` 技能选择器，具体调用方式由客户端决定。
+## 试一次只给截图的前端还原
 
-### 3. 查看结果
+实现端只收到一张原创物流看板截图和筛选要求。原始 HTML 和筛选状态的参考图在实现完成前均未提供。成品使用真实按钮和表格，可以查看、修改源码。
 
-Agent 会返回源码改动与 HTML 验收报告，可切换参考图、实际图、差异图和叠加图。未解决的差异及运行环境阻塞会明确列出，不会生成虚构的匹配率。
+| Chromium 158 实测 | 结果 |
+| --- | --- |
+| 默认页，640 × 384 | 245,760 个像素中有 0 个差异 |
+| 同视口筛选页，参考图用于盲测 | 245,760 个像素中有 0 个差异 |
+| 360 CSS px 窄屏 | 无横向溢出，筛选保留两行，键盘重置恢复三行 |
 
-**运行条件：**Node.js 20+、Python 3.11+、可正常启动的本地 Chrome/Chromium，以及能够看图、编辑文件和执行命令的 Coding Agent。安装器与 Skill 运行时的 Node.js 最低版本不同。
+这是一个使用系统字体和纯色组件的小样本，结果仅适用于上述状态。[操作看板](https://patshin.github.io/pixel-perfect-ui-clone/cases/dispatch-board/) · [实现、验证脚本与复现说明](docs/cases/dispatch-board/) · [原始结果](docs/cases/dispatch-board/result.json)
 
 ## 检查范围
 

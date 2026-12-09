@@ -697,8 +697,8 @@
   },
   "sourceManifest": {
     ".gitignore": "007c021a6e07ed9aa52568e9e45578d68b5468f72457e192f5d97056e0caac6f",
-    "SKILL.md": "adfff9fd461fb6cc3df0084adc1e37fed06e54fa2f00eaceb7701aeb1f74c513",
-    "agents/openai.yaml": "51c631c34e7148e9843ff96e3565605b5d8b52a411b7a68c7cbb0243d9873432",
+    "SKILL.md": "2678113e955bedcc8be18a890ca9299f16336f6989cd3d2e15eea2c0c1211b2c",
+    "agents/openai.yaml": "661eb2448bd85fbf65dd993c1048d584f161b6d392fcddf30bcb34b061afd40b",
     "assets/blueprint.example.json": "52c808eb546a64a87c47152016c2d2660c12833b419a0825977c025af78240d5",
     "assets/config.example.json": "515143fa9eb479689c266eac6c71ca0cd10c8014eb5ae0c90a3ecde46e870b8b",
     "assets/icon.svg": "8936b24f674a1250d999e2c2b5901374fb4240426f32bd1ae340c352a90d617d",
@@ -731,5 +731,13 @@
     "scripts/self-test.mjs": "44cde83b58af3268ae0b9e0df78e3bd00c753dbc1d809c41d1a0993ac7e19e74",
     "scripts/test-upgrade.mjs": "4755ec0733c00b4b660d191e594b9e8f4b45a35aba7070d23d7e0d48e3e21b31"
   },
-  "reproduce": "node skills/pixel-perfect-ui-clone/scripts/pph.mjs test-upgrade --out ./artifacts/verification"
+  "reproduce": "node skills/pixel-perfect-ui-clone/scripts/pph.mjs test-upgrade --out ./artifacts/verification",
+  "discoveryRevisionRetest": {
+    "checkedAt": "2026-12-09T10:14:20.820Z",
+    "status": "passed",
+    "contract": 50,
+    "image": 12,
+    "chromium": 17,
+    "scope": "Retest with the revised skill and agent-picker descriptions in the Linux workspace."
+  }
 }

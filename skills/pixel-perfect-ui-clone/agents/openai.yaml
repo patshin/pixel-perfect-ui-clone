@@ -1,6 +1,6 @@
 interface:
-  display_name: "pixel-perfect-ui-clone"
-  short_description: "Turn screenshots into interactive UI with visual checks"
+  display_name: "Pixel-Perfect UI Clone"
+  short_description: "Turn screenshots into editable UI and verify the result"
   default_prompt: "Use $pixel-perfect-ui-clone to recreate this reference as interactive frontend code, then validate visual differences, content, interactions and business rules."
   icon_small: "assets/icon.svg"
   icon_large: "assets/icon.svg"

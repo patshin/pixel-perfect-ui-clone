@@ -1,0 +1,41 @@
+{
+  "case": "wrong-percentage-rejected",
+  "scope": "Original synthetic dashboard with an injected decimal-formatting error",
+  "date": "2026-12-09",
+  "browser": "Chromium 158.0.8127.0",
+  "viewport": {
+    "width": 840,
+    "height": 640,
+    "deviceScaleFactor": 1
+  },
+  "threshold": 0.1,
+  "includeAA": true,
+  "totalPixels": 537600,
+  "diffPixels": 3946,
+  "matchPercent": 99.26599702380953,
+  "regions": {
+    "summary": {
+      "matchPercent": 99.11966891133558,
+      "targetPercent": 99
+    },
+    "table": {
+      "matchPercent": 97.29907773386034,
+      "targetPercent": 99
+    }
+  },
+  "exactValue": {
+    "expected": "1.44%",
+    "actual": "14.40%",
+    "passed": false
+  },
+  "businessCheck": {
+    "id": "amount-and-rate",
+    "passed": false
+  },
+  "verdict": "rejected",
+  "captureSHA256": {
+    "reference": "5796ce34a1ba37c9eb0bb44a153414910ff62f6bd31632f711e27edbf2ad2374",
+    "actual": "242124fdbdaef67e3b5fb5c3338526ff5cf7e02c97787e065b4d582355ef3857"
+  },
+  "testSource": "https://github.com/patshin/pixel-perfect-ui-clone/blob/main/skills/pixel-perfect-ui-clone/scripts/browser-upgrade-test.mjs"
+}

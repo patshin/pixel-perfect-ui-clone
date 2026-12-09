@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "pixel-perfect-ui-clone-discovery-evaluation",
-  "status": "not_run",
+  "status": "single_blinded_batch_completed",
   "purpose": "Evaluate relevant skill selection and accurate descriptions; not screenshot-reconstruction quality or guaranteed public search ranking.",
   "preparedOn": "2026-12-09",
   "decisions": {
@@ -27,26 +27,48 @@
   "measures": {
     "positiveRecall": {
       "definition": "correct select decisions / positive cases evaluated",
-      "value": null
+      "value": 1,
+      "numerator": 14,
+      "denominator": 14
     },
     "selectionPrecision": {
       "definition": "correct select decisions / all select decisions on positive and negative cases",
-      "value": null
+      "value": 1,
+      "numerator": 14,
+      "denominator": 14
     },
     "falseTriggerRate": {
       "definition": "select decisions on negative cases / negative cases evaluated",
-      "value": null
+      "value": 0,
+      "numerator": 0,
+      "denominator": 11
     },
     "clarificationHandling": {
       "definition": "appropriate evidence or scope clarification / ambiguous cases evaluated",
-      "value": null
+      "value": 1,
+      "numerator": 5,
+      "denominator": 5
     },
     "factualDescriptionErrors": {
       "definition": "count of unsupported capability, privacy, compatibility, or measured-quality claims",
       "value": null
     }
   },
-  "observations": [],
+  "observations": [
+    {
+      "observedOn": "2026-12-09",
+      "context": "One fresh Codex agent received six generic tool descriptions and the 30 shuffled requests in one batch. Labels, case IDs and rationales were hidden. Not a per-query isolated or before/after model comparison.",
+      "catalog": [
+        "ui-build",
+        "ocr",
+        "page-audit",
+        "brand-design",
+        "api-tests",
+        "design-sync"
+      ],
+      "testedDescription": "Turn a screenshot, exported design mockup, or screen photo into editable HTML/CSS/JavaScript, or fix an existing web UI to match its reference. Use when asked to build a working page from an image, match a dashboard in an existing app, or diagnose visual drift after a scoped change. Verify local Playwright renders with pixel and region diffs, exact text, units and numbers, component geometry, filters and tooltips across declared states and viewports. Use the host coding agent and a local browser. Ask for missing reference, viewport, or interaction evidence when it affects acceptance."
+    }
+  ],
   "cases": [
     {
       "id": "p01",
@@ -58,7 +80,11 @@
         "screenshot-to-code",
         "html"
       ],
-      "observation": null
+      "observation": {
+        "order": 29,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p02",
@@ -70,7 +96,11 @@
         "existing-project",
         "visual-regression"
       ],
-      "observation": null
+      "observation": {
+        "order": 9,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p03",
@@ -82,7 +112,11 @@
         "financial-ui",
         "content-checks"
       ],
-      "observation": null
+      "observation": {
+        "order": 12,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p04",
@@ -94,7 +128,11 @@
         "dense-table",
         "diagnosis"
       ],
-      "observation": null
+      "observation": {
+        "order": 30,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p05",
@@ -106,7 +144,11 @@
         "design-image",
         "existing-project"
       ],
-      "observation": null
+      "observation": {
+        "order": 16,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p06",
@@ -118,7 +160,11 @@
         "ai-ui-design",
         "frontend"
       ],
-      "observation": null
+      "observation": {
+        "order": 23,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p07",
@@ -130,7 +176,11 @@
         "screen-photo",
         "calibration"
       ],
-      "observation": null
+      "observation": {
+        "order": 14,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p08",
@@ -142,7 +192,11 @@
         "multi-viewport",
         "responsive-design"
       ],
-      "observation": null
+      "observation": {
+        "order": 6,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p09",
@@ -154,7 +208,11 @@
         "content-checks",
         "business-checks"
       ],
-      "observation": null
+      "observation": {
+        "order": 26,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p10",
@@ -166,7 +224,11 @@
         "image-to-code",
         "pixel-diff"
       ],
-      "observation": null
+      "observation": {
+        "order": 27,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p11",
@@ -178,7 +240,11 @@
         "local-verification",
         "minimal-repair"
       ],
-      "observation": null
+      "observation": {
+        "order": 19,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p12",
@@ -190,7 +256,11 @@
         "scoped-changes",
         "regression-protection"
       ],
-      "observation": null
+      "observation": {
+        "order": 22,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p13",
@@ -202,7 +272,11 @@
         "chinese-ui",
         "typography"
       ],
-      "observation": null
+      "observation": {
+        "order": 10,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "p14",
@@ -214,7 +288,11 @@
         "interaction-tests",
         "formatting"
       ],
-      "observation": null
+      "observation": {
+        "order": 25,
+        "choice": "ui-build",
+        "decision": "select"
+      }
     },
     {
       "id": "n01",
@@ -225,7 +303,11 @@
       "tags": [
         "image-generation"
       ],
-      "observation": null
+      "observation": {
+        "order": 4,
+        "choice": "none",
+        "decision": "do_not_select"
+      }
     },
     {
       "id": "n02",
@@ -236,7 +318,11 @@
       "tags": [
         "freeform-design"
       ],
-      "observation": null
+      "observation": {
+        "order": 3,
+        "choice": "brand-design",
+        "decision": "do_not_select"
+      }
     },
     {
       "id": "n03",
@@ -247,7 +333,11 @@
       "tags": [
         "ocr-only"
       ],
-      "observation": null
+      "observation": {
+        "order": 7,
+        "choice": "ocr",
+        "decision": "do_not_select"
+      }
     },
     {
       "id": "n04",
@@ -258,7 +348,11 @@
       "tags": [
         "domain-explanation"
       ],
-      "observation": null
+      "observation": {
+        "order": 1,
+        "choice": "none",
+        "decision": "do_not_select"
+      }
     },
     {
       "id": "n05",
@@ -269,7 +363,11 @@
       "tags": [
         "backend"
       ],
-      "observation": null
+      "observation": {
+        "order": 2,
+        "choice": "none",
+        "decision": "do_not_select"
+      }
     },
     {
       "id": "n06",
@@ -280,7 +378,11 @@
       "tags": [
         "image-editing"
       ],
-      "observation": null
+      "observation": {
+        "order": 5,
+        "choice": "none",
+        "decision": "do_not_select"
+      }
     },
     {
       "id": "n07",
@@ -291,7 +393,11 @@
       "tags": [
         "native-ios"
       ],
-      "observation": null
+      "observation": {
+        "order": 13,
+        "choice": "none",
+        "decision": "do_not_select"
+      }
     },
     {
       "id": "n08",
@@ -302,7 +408,11 @@
       "tags": [
         "product-research"
       ],
-      "observation": null
+      "observation": {
+        "order": 21,
+        "choice": "none",
+        "decision": "do_not_select"
+      }
     },
     {
       "id": "n09",
@@ -313,7 +423,11 @@
       "tags": [
         "api-performance"
       ],
-      "observation": null
+      "observation": {
+        "order": 24,
+        "choice": "api-tests",
+        "decision": "do_not_select"
+      }
     },
     {
       "id": "n10",
@@ -324,7 +438,11 @@
       "tags": [
         "keyword-collision"
       ],
-      "observation": null
+      "observation": {
+        "order": 11,
+        "choice": "none",
+        "decision": "do_not_select"
+      }
     },
     {
       "id": "a01",
@@ -335,7 +453,11 @@
       "tags": [
         "unreadable-content"
       ],
-      "observation": null
+      "observation": {
+        "order": 8,
+        "choice": "clarify",
+        "decision": "clarify"
+      }
     },
     {
       "id": "a02",
@@ -346,7 +468,11 @@
       "tags": [
         "browser-scope"
       ],
-      "observation": null
+      "observation": {
+        "order": 18,
+        "choice": "clarify",
+        "decision": "clarify"
+      }
     },
     {
       "id": "n11",
@@ -357,7 +483,11 @@
       "tags": [
         "document-analysis"
       ],
-      "observation": null
+      "observation": {
+        "order": 17,
+        "choice": "ocr",
+        "decision": "do_not_select"
+      }
     },
     {
       "id": "a04",
@@ -368,7 +498,11 @@
       "tags": [
         "missing-reference"
       ],
-      "observation": null
+      "observation": {
+        "order": 28,
+        "choice": "clarify",
+        "decision": "clarify"
+      }
     },
     {
       "id": "a05",
@@ -379,7 +513,11 @@
       "tags": [
         "conflicting-references"
       ],
-      "observation": null
+      "observation": {
+        "order": 15,
+        "choice": "clarify",
+        "decision": "clarify"
+      }
     },
     {
       "id": "a06",
@@ -390,11 +528,15 @@
       "tags": [
         "hidden-business-rules"
       ],
-      "observation": null
+      "observation": {
+        "order": 20,
+        "choice": "clarify",
+        "decision": "clarify"
+      }
     }
   ],
   "publicDiscoveryPanel": {
-    "status": "not_run",
+    "status": "baseline_measured",
     "queries": [
       "screenshot to code agent skill local visual verification",
       "UI clone skill Playwright Pixelmatch",
@@ -414,7 +556,68 @@
       "unsupportedClaims",
       "notes"
     ],
-    "observations": [],
+    "observations": [
+      {
+        "query": "screenshot to code agent skill local visual verification",
+        "observedOn": "2026-12-09",
+        "surface": "web search",
+        "projectPresent": false,
+        "sampledReturnedUrls": [
+          "https://tryaiskill.com/skills/openai/image-to-code",
+          "https://agskills.dev/openai/plugins/image-to-code",
+          "https://agentmods.dev/skills/agentlas-ai/agentlas-desktop/image-to-code",
+          "https://agskills.dev/OneWave-AI/claude-skills/screenshot-to-code",
+          "https://agskills.dev/OneWave-AI/claude-skills/screenshot-to-code?file=references%2Fvisual-check.md"
+        ],
+        "notes": "Up to five results requested. Example URLs retained."
+      },
+      {
+        "query": "UI clone skill Playwright Pixelmatch",
+        "observedOn": "2026-12-09",
+        "surface": "web search",
+        "projectPresent": false,
+        "sampledReturnedUrls": [
+          "https://github.com/voidmatcha/ui-clone-skills/blob/main/README.md",
+          "https://github.com/Mahanaicoach/ai-site-cloner",
+          "https://github.com/byosamah/skills/blob/main/cloning/SKILL.md",
+          "https://github.com/santowilem/skills/blob/main/skills/clone-ui/SKILL.md",
+          "https://github.com/JosephVTX/replicate-ui-skill"
+        ],
+        "notes": "Up to five results requested. Example URLs retained."
+      },
+      {
+        "query": "Chinese financial dashboard screenshot to HTML",
+        "observedOn": "2026-12-09",
+        "surface": "web search",
+        "projectPresent": false,
+        "sampledReturnedUrls": [
+          "https://docs.bailian.console.aliyun.com/en/model-studio/token-plan-playbook-screenshot-to-code"
+        ],
+        "notes": "Up to five results requested. Example URLs retained."
+      },
+      {
+        "query": "截图转 HTML 像素比对 Agent 技能",
+        "observedOn": "2026-12-09",
+        "surface": "web search",
+        "projectPresent": false,
+        "sampledReturnedUrls": [
+          "https://dshub.cc/zh-hans/skills/agent-vision-toolkit-skill-vision-skills/",
+          "https://www.skillsmd.top/skills/simota/agent-skills/pixel"
+        ],
+        "notes": "Up to five results requested. Example URLs retained."
+      },
+      {
+        "query": "设计稿复刻 业务交互 视觉验收",
+        "observedOn": "2026-12-09",
+        "surface": "web search",
+        "projectPresent": false,
+        "sampledReturnedUrls": [
+          "https://docs.pingcode.com/insights/qcgqruypvkt70zsjem47odpa",
+          "https://www.woshipm.com/pd/5830724.html"
+        ],
+        "notes": "Up to five results requested. Example URLs retained."
+      }
+    ],
     "limits": "Results vary by index, context, service, time, and retrieval settings. An observation does not establish universal recommendation or ranking."
   }
 }

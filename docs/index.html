@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Screenshot to verified HTML/CSS | Pixel-Perfect UI Clone</title>
+  <meta name="description" content="Build an editable frontend from a screenshot. See a working reconstruction and the 10× dashboard error that passed a 99.27% whole-image check.">
+  <link rel="canonical" href="https://patshin.github.io/pixel-perfect-ui-clone/">
+  <link rel="alternate" hreflang="en" href="https://patshin.github.io/pixel-perfect-ui-clone/">
+  <link rel="alternate" hreflang="zh-CN" href="https://patshin.github.io/pixel-perfect-ui-clone/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://patshin.github.io/pixel-perfect-ui-clone/">
+  <meta property="og:type" content="website"><meta property="og:url" content="https://patshin.github.io/pixel-perfect-ui-clone/">
+  <meta property="og:title" content="Screenshot to verified HTML/CSS | Pixel-Perfect UI Clone"><meta property="og:description" content="Build an editable frontend from a screenshot. See a working reconstruction and the 10× dashboard error that passed a 99.27% whole-image check.">
+  <meta property="og:image" content="https://patshin.github.io/pixel-perfect-ui-clone/media/pixel-gate.png">
+  <meta property="og:image:alt" content="Pixel comparison from a synthetic verification fixture">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="./site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Pixel-Perfect UI Clone","description":"Build an editable frontend from a screenshot. See a working reconstruction and the 10× dashboard error that passed a 99.27% whole-image check.","codeRepository":"https://github.com/patshin/pixel-perfect-ui-clone","url":"https://patshin.github.io/pixel-perfect-ui-clone/","license":"https://opensource.org/license/mit","programmingLanguage":["JavaScript","Python"],"inLanguage":"en","sameAs":["https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone"]}</script>
+</head>
+<body><div class="wrap">
+<header><strong>Pixel-Perfect UI Clone</strong><nav><a href="zh/">简体中文</a><a href="https://github.com/patshin/pixel-perfect-ui-clone">GitHub ↗</a></nav></header>
+<main>
+<section class="intro">
+  <h1>Screenshot to code.<br>Check the numbers, too.</h1>
+  <p>Give your coding agent a screenshot or exported mockup. Get editable frontend code and a local browser report covering layout, exact values and interactions.</p>
+  <a class="primary" href="#install">Install the skill ↓</a>
+  <a href="./cases/dispatch-board/">Try the working board ↗</a>
+</section>
+<section id="case" class="case">
+  <div><p class="tag">Browser case study</p>
+    <h2>99.27% of pixels match. The rate is ten times too high.</h2>
+    <p>The reference says 1.44%. A broken formatter prints 14.40%. Even the KPI region passes its pixel check. An exact-text check and a separate business assertion catch the error.</p>
+    <dl><dt>Differing pixels</dt><dd>3,946 / 537,600</dd>
+    <dt>Table match · 99% required</dt><dd>97.30%</dd></dl>
+    <a href="./cases/wrong-decimal/result.json">Inspect the raw measurements ↗</a>
+  </div>
+  <div class="compare"><fieldset><legend>Explore the live fixture</legend>
+    <input type="radio" name="scene" id="ref" checked><label for="ref">Reference</label>
+    <input type="radio" name="scene" id="bad"><label for="bad">Broken page</label>
+    <div class="screens"><iframe class="ref" title="Reference dashboard" src="./cases/wrong-decimal/reference.html"></iframe>
+    <iframe class="bad" title="Dashboard with incorrect percentage" src="./cases/wrong-decimal/faulty.html"></iframe></div>
+  </fieldset><p class="caption">Live fixture in your browser. Recorded scores use Chromium at 840 × 640, DPR 1.</p></div>
+</section>
+<section><h2>One screenshot. A working dispatch board.</h2>
+  <p>The implementing agent had the default screenshot and filter requirements. In a separate evaluation the default and withheld filtered states each matched all 245,760 pixels at 640 × 384. This small system-font fixture also passed keyboard reset and narrow-layout checks.</p>
+  <a href="./cases/dispatch-board/">Open working HTML ↗</a> · <a href="https://github.com/patshin/pixel-perfect-ui-clone/tree/main/docs/cases/dispatch-board">Code and reproduction ↗</a>
+</section>
+<section id="install"><h2>Try it in your project</h2>
+  <p>Run this from your project to install for Codex. Omit the agent option to choose another client.</p>
+  <pre><code>npx skills add patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone --agent codex --copy --yes</code></pre>
+  <blockquote>Match the attached screenshot in this app. Preserve exact values, filters and tooltips. Render at the reference viewport and show me what still differs.</blockquote>
+  <p>The installer needs Node 22.20+. Local verification also needs Python 3.11+ and a working Chromium. Your agent supplies the coding model.</p>
+  <a href="https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone">skills.sh ↗</a> · <a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/installation.md">Setup and troubleshooting</a>
+</section>
+</main><footer>Pixel-Perfect UI Clone · <a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/LICENSE">MIT</a></footer>
+</div></body></html>

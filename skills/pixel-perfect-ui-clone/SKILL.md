@@ -1,6 +1,6 @@
 ---
 name: pixel-perfect-ui-clone
-description: Recreate screenshots, UI designs and screen photos as editable HTML/CSS/JavaScript, or visually match an existing frontend project. Use for screenshot-to-code, image-to-code, UI cloning, design-to-code, visual regression repair, Chinese dashboards, dense tables and data-driven charts. Build executable layout and content constraints, render local multi-state and multi-viewport scenes with Playwright, compare pixels and fixed regions with Pixelmatch, diagnose DOM/CSS/font discrepancies, and validate interactions and business rules. Use the active Coding Agent; do not introduce paid model APIs or upload local references or project data.
+description: Turn a screenshot, exported design mockup, or screen photo into editable HTML/CSS/JavaScript, or fix an existing web UI to match its reference. Use when asked to build a working page from an image, match a dashboard in an existing app, or diagnose visual drift after a scoped change. Verify local Playwright renders with pixel and region diffs, exact text, units and numbers, component geometry, filters and tooltips across declared states and viewports. Use the host coding agent and a local browser. Ask for missing reference, viewport, or interaction evidence when it affects acceptance.
 ---
 
 # pixel-perfect-ui-clone
