@@ -54,7 +54,11 @@
     "verification": "docs/verification.md",
     "privacy": "docs/privacy.md",
     "credits": "docs/credits.md",
-    "projectSite": "https://patshin.github.io/pixel-perfect-ui-clone/"
+    "projectSite": "https://patshin.github.io/pixel-perfect-ui-clone/",
+    "caseStudies": [
+      "docs/cases/dispatch-board/README.md",
+      "docs/cases/wrong-decimal/README.md"
+    ]
   },
   "discovery": {
     "evaluationSet": "docs/discovery-eval.json",
@@ -64,7 +68,14 @@
     "publicInstallCommandStatus": "see_publication_check",
     "llmsTxtRole": "Optional documentation index; no Google ranking or universal agent-discovery claim.",
     "externalPromotionsSent": false,
-    "skillsDirectoryUrl": "https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone"
+    "skillsDirectoryUrl": "https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone",
+    "skillsDirectorySearch": {
+      "status": "owner_not_returned",
+      "sampleTime": "2026-12-09T16:41:38Z",
+      "matchedOwnerEntries": 0,
+      "totalReturned": 1,
+      "verification": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48352137574"
+    }
   },
   "adoptionGoal": {
     "githubStars": 100000,

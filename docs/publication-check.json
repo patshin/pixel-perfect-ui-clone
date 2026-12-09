@@ -37,8 +37,8 @@
     "scope": "Initial public installation verified on the commit listed below."
   },
   "currentPublicInstallation": {
-    "sourceCommit": "51ed07a3e50da65e659049c68ab63ca180a6bc07",
-    "workflowRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48351508815",
+    "sourceCommit": "bff364cb006056d41ac88020fdc336d779100136",
+    "workflowRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48352292190",
     "agent": "codex",
     "filesMatchedBySHA256": 34,
     "contractChecks": 50,
@@ -47,6 +47,38 @@
     "failures": 0,
     "dispatchDefaultPercent": 100,
     "dispatchFilteredPercent": 100,
-    "environment": "GitHub-hosted Ubuntu 24.04; anonymous public CLI installation"
+    "environment": "GitHub-hosted Ubuntu 24.04; anonymous public CLI installation",
+    "captureRuntime": "158.0.8127.88",
+    "cjkFont": "Noto Sans CJK SC"
+  },
+  "publicDiscoverability": {
+    "site": "https://patshin.github.io/pixel-perfect-ui-clone/",
+    "chinese": "https://patshin.github.io/pixel-perfect-ui-clone/zh/",
+    "publicSmokeRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48352137574",
+    "checkedAt": "2026-12-09T16:41:38Z",
+    "pageLocales": [
+      "en",
+      "zh-CN"
+    ],
+    "checkedViewportWidths": [
+      360,
+      1280
+    ],
+    "tested": [
+      "canonical URL and alternate languages",
+      "machine-readable source metadata",
+      "switch live reference and wrong-value dashboard",
+      "install anchor",
+      "no horizontal overflow",
+      "sitemap, llms.txt, evidence card and two JSON results returned 200"
+    ],
+    "skillsDirectory": {
+      "url": "https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone",
+      "status": 200,
+      "ownerMatchesInExactNameSearch": 0,
+      "returnedCount": 1
+    },
+    "githubSocialPreview": "custom image on github.com not verified",
+    "projectSiteSocialPreview": "Open Graph image is served from /media/examples/dashboard-card.png"
   }
 }
