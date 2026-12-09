@@ -1,0 +1,74 @@
+name: Verify public skill installation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'skills/pixel-perfect-ui-clone/**'
+      - 'docs/cases/**'
+      - '.github/workflows/verify-public-install.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  public-install:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      DISABLE_TELEMETRY: '1'
+      SKILLS_NO_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the published skill into an empty Codex project
+        shell: bash
+        run: |
+          set -euo pipefail
+          project="$RUNNER_TEMP/public-project"
+          mkdir -p "$project"
+          cd "$project"
+          npx --yes skills@1.10.1 add https://github.com/patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone --agent codex --copy --yes
+          echo "INSTALLED_SKILL=$project/.agents/skills/pixel-perfect-ui-clone" >> "$GITHUB_ENV"
+      - name: Compare every installed file with the public checkout
+        run: |
+          python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          root = Path(os.environ['INSTALLED_SKILL'])
+          expected = json.loads(Path('docs/verification.json').read_text())['sourceManifest']
+          files = {str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in root.rglob('*') if p.is_file()}
+          assert files == expected, 'Public installation differed from the tested source manifest'
+          print(f'{len(files)} installed files match their SHA-256 digests')
+          PY
+      - name: Set up the local runtime and launch Chromium
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PPH_CACHE_DIR="$RUNNER_TEMP/pph-cache"
+          export PPH_BROWSER_EXECUTABLE="$(command -v google-chrome)"
+          echo "PPH_CACHE_DIR=$PPH_CACHE_DIR" >> "$GITHUB_ENV"
+          echo "PPH_BROWSER_EXECUTABLE=$PPH_BROWSER_EXECUTABLE" >> "$GITHUB_ENV"
+          node "$INSTALLED_SKILL/scripts/pph.mjs" setup
+          node "$INSTALLED_SKILL/scripts/pph.mjs" doctor --launch
+      - name: Run the shipped browser suite and independent reconstruction
+        shell: bash
+        run: |
+          set -euo pipefail
+          node "$INSTALLED_SKILL/scripts/pph.mjs" test-upgrade --out "$RUNNER_TEMP/full-suite" > "$RUNNER_TEMP/suite.log"
+          node docs/cases/dispatch-board/verify.mjs
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          result = json.loads((Path(os.environ['RUNNER_TEMP'])/'full-suite/upgrade-test-results.json').read_text())
+          assert result['status'] == 'passed' and result['browser']['status'] == 'passed'
+          print(result['summary'])
+          print(result['foundation']['summary'])
+          PY
