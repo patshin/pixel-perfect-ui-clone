@@ -14,6 +14,8 @@ Run this in a project, select your agent, then attach a screenshot you own or ca
 
 ## A dashboard can look right and still be wrong
 
+[![Browser captures. The reference shows 1.44% and the broken page shows 14.40%. The recorded full-image match is 99.27%.](docs/media/examples/dashboard-card.png)](https://patshin.github.io/pixel-perfect-ui-clone/#case)
+
 The reference rate is **1.44%**. The broken dashboard shows **14.40%**. Yet its whole-page pixel match is **99.27%** and even its KPI region matches **99.12%**. Independent text and business checks reject the result. The table region also fails at **97.30%**.
 
 [Compare the working fixtures](https://patshin.github.io/pixel-perfect-ui-clone/#case) · [See the 3,946-pixel difference explained](docs/cases/wrong-decimal/) · [Inspect the raw numbers](docs/cases/wrong-decimal/result.json)

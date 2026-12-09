@@ -14,6 +14,8 @@ npx skills add patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone
 
 ## 整图匹配 99.27%，不良率却错了十倍
 
+[![浏览器实测看板。参考页面不良率为 1.44%，错误页面为 14.40%。原始测试的全图匹配率为 99.27%。](docs/media/examples/dashboard-card.png)](https://patshin.github.io/pixel-perfect-ui-clone/zh/#case)
+
 参考图显示 **1.44%**，错误页面显示 **14.40%**。连指标区域的匹配率也达到 **99.12%**。精确文本检查和独立的业务断言均检出错误，表格区域匹配率也跌至 **97.30%**。
 
 [切换参考页面与错误页面](https://patshin.github.io/pixel-perfect-ui-clone/zh/#case) · [复现这 3,946 个像素的差异](docs/cases/wrong-decimal/) · [原始测量值](docs/cases/wrong-decimal/result.json)

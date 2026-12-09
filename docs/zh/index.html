@@ -10,8 +10,8 @@
   <link rel="alternate" hreflang="x-default" href="https://patshin.github.io/pixel-perfect-ui-clone/">
   <meta property="og:type" content="website"><meta property="og:url" content="https://patshin.github.io/pixel-perfect-ui-clone/zh/">
   <meta property="og:title" content="截图转可编辑 HTML/CSS 与浏览器验收｜Pixel-Perfect UI Clone"><meta property="og:description" content="从截图生成可编辑的前端，查看真实可操作的还原案例，以及整图匹配 99.27% 时仍被检出的十倍指标错误。">
-  <meta property="og:image" content="https://patshin.github.io/pixel-perfect-ui-clone/media/pixel-gate.png">
-  <meta property="og:image:alt" content="合成样本的像素验收示意图">
+  <meta property="og:image" content="https://patshin.github.io/pixel-perfect-ui-clone/media/examples/dashboard-card.png">
+  <meta property="og:image:alt" content="原始看板中的 1.44% 与错误页面的 14.40%">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../site.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Pixel-Perfect UI Clone","description":"从截图生成可编辑的前端，查看真实可操作的还原案例，以及整图匹配 99.27% 时仍被检出的十倍指标错误。","codeRepository":"https://github.com/patshin/pixel-perfect-ui-clone","url":"https://patshin.github.io/pixel-perfect-ui-clone/zh/","license":"https://opensource.org/license/mit","programmingLanguage":["JavaScript","Python"],"inLanguage":"zh-CN","sameAs":["https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone"]}</script>
@@ -38,7 +38,7 @@
     <input type="radio" name="scene" id="bad"><label for="bad">错误页面</label>
     <div class="screens"><iframe class="ref" title="参考看板" src="../cases/wrong-decimal/reference.html"></iframe>
     <iframe class="bad" title="不良率错误的看板" src="../cases/wrong-decimal/faulty.html"></iframe></div>
-  </fieldset><p class="caption">上方样例可在当前浏览器中操作。记录分数是在 Chromium、840 × 640、DPR 1 下实测。</p></div>
+  </fieldset><p class="caption"><a href="../media/examples/dashboard-reference.png">参考截图</a> · <a href="../media/examples/dashboard-faulty.png">错误截图</a></p><p class="caption">上方样例可在当前浏览器中操作。记录分数是在 Chromium、840 × 640、DPR 1 下实测。</p></div>
 </section>
 <section><h2>从一张截图到可操作的物流看板。</h2>
   <p>实现端只拿到初始截图和筛选要求。独立验收时，默认页与预留的筛选页在 640 × 384 下都逐一匹配了 245,760 个像素。这个系统字体的小样本也通过了键盘重置和窄屏检查。</p>

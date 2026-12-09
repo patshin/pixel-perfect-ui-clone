@@ -18,3 +18,9 @@ node docs/cases/dispatch-board/verify.mjs
 ```
 
 The evaluator prints the new output directory so the reference, actual PNGs, diffs and measurements can be inspected.
+
+## Inspect the captures
+
+[Reference](../../media/examples/dispatch-reference.png) · [Reconstruction](../../media/examples/dispatch-actual.png) · [Filtered reference](../../media/examples/dispatch-reference-filtered.png) · [Filtered reconstruction](../../media/examples/dispatch-actual-filtered.png) · [Capture runtime and checksums](../../media/examples/capture.json)
+
+These public PNGs are fresh renders of the two published implementations. The held-out evaluation was run separately in the recorded environment.

@@ -35,5 +35,18 @@
     "launchTest": "passed",
     "chromium": "158.0.8127.0",
     "scope": "Initial public installation verified on the commit listed below."
+  },
+  "currentPublicInstallation": {
+    "sourceCommit": "51ed07a3e50da65e659049c68ab63ca180a6bc07",
+    "workflowRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48351508815",
+    "agent": "codex",
+    "filesMatchedBySHA256": 34,
+    "contractChecks": 50,
+    "imageToolChecks": 12,
+    "chromiumCases": 17,
+    "failures": 0,
+    "dispatchDefaultPercent": 100,
+    "dispatchFilteredPercent": 100,
+    "environment": "GitHub-hosted Ubuntu 24.04; anonymous public CLI installation"
   }
 }

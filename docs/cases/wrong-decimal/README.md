@@ -22,3 +22,7 @@ node skills/pixel-perfect-ui-clone/scripts/pph.mjs test-upgrade --out ./pixel-ve
 ```
 
 Find `wrong-percentage-rejected` in the suite output for the reference, actual, diff and HTML report. [Business check](../../../skills/pixel-perfect-ui-clone/assets/self-test/upgrade-checks.mjs) · [Reference HTML](reference.html) · [Faulty HTML](faulty.html)
+
+[Public reference screenshot](../../media/examples/dashboard-reference.png) · [Public faulty screenshot](../../media/examples/dashboard-faulty.png) · [Capture runtime and image checksums](../../media/examples/capture.json)
+
+The PNGs are a fresh render of the fixture. The measured 99.27% belongs to the recorded Chromium 158 test above.

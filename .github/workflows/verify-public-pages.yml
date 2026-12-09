@@ -1,0 +1,27 @@
+name: Verify public site and directory
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['docs/index.html', 'docs/zh/index.html', 'docs/site.css', '.github/workflows/verify-public-pages.yml', 'scripts/check-public-pages.mjs']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Load Playwright for the public site check
+        run: npm install --prefix "$RUNNER_TEMP/public-browser" --no-audit --no-fund --ignore-scripts playwright@1.62.1
+      - name: Read the public pages, switch the live case, and report catalog search
+        shell: bash
+        run: |
+          export PPH_NODE_MODULES="$RUNNER_TEMP/public-browser/node_modules"
+          export PPH_BROWSER_EXECUTABLE="$(command -v google-chrome)"
+          node scripts/check-public-pages.mjs
