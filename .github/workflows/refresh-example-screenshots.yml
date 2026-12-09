@@ -1,0 +1,35 @@
+name: Refresh public example screenshots
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/refresh-example-screenshots.yml']
+permissions: {}
+jobs:
+  capture:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Render original fixtures and capture public evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PPH_BROWSER_EXECUTABLE="$(command -v google-chrome)"
+          export PPH_NODE_MODULES="$RUNNER_TEMP/renderer/node_modules"
+          npm install --prefix "$RUNNER_TEMP/renderer" --no-audit --no-fund --ignore-scripts playwright@1.62.1
+          node scripts/capture-public-examples.mjs
+      - name: Publish only the generated example images and their hashes
+        run: |
+          git add -- docs/media/examples
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh browser captures for the two public examples"
+          git push origin HEAD:main
