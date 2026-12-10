@@ -45,4 +45,4 @@ The Linux suite passed 50 contract checks, 12 image-tool checks and 17 real Chro
 
 ## How the browser checks catch mistakes
 
-One synthetic dashboard still matched 99.27% of its reference pixels after a displayed rate changed from 1.44% to 14.40%. A named business assertion and an exact-text check both rejected it. [Reproduce the case](docs/cases/wrong-decimal/)
+One synthetic dashboard still matched 99.27% of its reference pixels after a displayed rate changed from 1.44% to 14.40%. A named business assertion and an exact-text check both rejected it. [Trace and repair the regression](https://patshin.github.io/pixel-perfect-ui-clone/visual-regression/)

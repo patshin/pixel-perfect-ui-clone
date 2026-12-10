@@ -15,6 +15,8 @@ The GitHub cover now introduces the tool to a first-time visitor. Both language 
 
 Before publishing this edition, the exact-name query returned the project first out of two skills.sh results. Four non-branded queries returned 100 entries each and none contained this repository. The [raw query baseline](discovery-eval.json) records the phrases, result counts, lookup URLs and timestamp. Re-run the same four queries before attributing any change to the release.
 
+Each [public site verification](https://github.com/patshin/pixel-perfect-ui-clone/actions/workflows/verify-public-pages.yml) now publishes the current star count and a query-by-query comparison in its run summary. To repeat the observation from a checkout, run `python3 scripts/measure-discovery.py`. It reads public endpoints, does not install the skill and distinguishes a missing result from a failed lookup.
+
 For week one, give an independent developer the PNG and brief, and ask them to try their own agent. Count only voluntary reports that identify a host and an actual outcome. Compare the tutorial and installation guide as entry points using available GitHub referrals. First validate repeatable use, then share the strongest independently reproduced case.
 
 ## Baseline

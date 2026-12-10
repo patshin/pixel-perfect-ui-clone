@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visual regression testing for an existing UI — find a formatter bug</title><meta name="description" content="Diagnose a tenfold percentage error in an existing dashboard. Compare live renders, trace the one-line formatting change and reproduce the browser checks.">
+<link rel="canonical" href="https://patshin.github.io/pixel-perfect-ui-clone/visual-regression/">
+<link rel="alternate" hreflang="en" href="https://patshin.github.io/pixel-perfect-ui-clone/visual-regression/"><link rel="alternate" hreflang="zh-CN" href="https://patshin.github.io/pixel-perfect-ui-clone/zh/visual-regression/"><link rel="alternate" hreflang="x-default" href="https://patshin.github.io/pixel-perfect-ui-clone/visual-regression/">
+<meta property="og:type" content="website"><meta property="og:title" content="Visual regression testing for an existing UI — find a formatter bug"><meta property="og:description" content="Diagnose a tenfold percentage error in an existing dashboard. Compare live renders, trace the one-line formatting change and reproduce the browser checks."><meta property="og:url" content="https://patshin.github.io/pixel-perfect-ui-clone/visual-regression/">
+<meta property="og:image" content="https://patshin.github.io/pixel-perfect-ui-clone/media/identity/cover.jpg"><meta property="og:image:alt" content="Pixel-Perfect UI Clone. Orange, paper and glass interface plates.">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Visual regression testing for an existing UI — find a formatter bug", "url": "https://patshin.github.io/pixel-perfect-ui-clone/visual-regression/", "inLanguage": "en", "description": "Diagnose a tenfold percentage error in an existing dashboard. Compare live renders, trace the one-line formatting change and reproduce the browser checks.", "image": "https://patshin.github.io/pixel-perfect-ui-clone/media/identity/cover.jpg", "about": {"@type": "SoftwareSourceCode", "name": "Pixel-Perfect UI Clone", "codeRepository": "https://github.com/patshin/pixel-perfect-ui-clone"}, "isPartOf": {"@type": "WebSite", "url": "https://patshin.github.io/pixel-perfect-ui-clone/"}}</script>
+</head>
+<body><div class="wrap"><header><a class="wordmark" href="https://patshin.github.io/pixel-perfect-ui-clone/"><i aria-hidden="true"></i>Pixel-Perfect UI Clone</a><nav><a href="https://patshin.github.io/pixel-perfect-ui-clone/zh/visual-regression/" lang="zh-CN">简体中文</a><a href="https://github.com/patshin/pixel-perfect-ui-clone">GitHub ↗</a></nav></header>
+<main><section class="lab-head"><hgroup><h1>Trace a <em>visual regression.</em></h1><p>A refactored dashboard looks close to the reference. One displayed rate has changed by an order of magnitude. Toggle the two versions, then trace the value to its formatter.</p></hgroup></section>
+<section class="case">
+  <div><p class="tag">Browser case study</p>
+    <h2>99.27% of pixels match. The rate is ten times too high.</h2>
+    <p>The reference says 1.44%. A broken formatter prints 14.40%. Even the KPI region passes its pixel check. An exact-text check and a separate business assertion catch the error.</p>
+    <dl><dt>Differing pixels</dt><dd>3,946 / 537,600</dd>
+    <dt>Table match · 99% required</dt><dd>97.30%</dd></dl>
+    <a href="../cases/wrong-decimal/result.json">Inspect the raw measurements ↗</a>
+  </div>
+  <div class="compare"><fieldset><legend>Explore the live fixture</legend>
+    <input type="radio" name="scene" id="ref" checked><label for="ref">Reference</label>
+    <input type="radio" name="scene" id="bad"><label for="bad">Broken page</label>
+    <div class="screens"><iframe class="ref" title="Reference dashboard" src="../cases/wrong-decimal/reference.html"></iframe>
+    <iframe class="bad" title="Dashboard with incorrect percentage" src="../cases/wrong-decimal/faulty.html"></iframe></div>
+  </fieldset><p class="caption"><a href="../media/examples/dashboard-reference.png">Reference PNG</a> · <a href="../media/examples/dashboard-faulty.png">Faulty PNG</a></p><p class="caption">Live fixture in your browser. Recorded scores use Chromium at 840 × 640, DPR 1.</p></div>
+</section>
+<section><h2>Trace the displayed value</h2><p>The input already represents a percentage. The faulty implementation multiplies it by ten while formatting. Pass 1.44 to each function to isolate the change from layout and data loading.</p>
+<h3>Faulty implementation</h3><pre><code>function formatRate(rate) {
+  return (rate * 10).toFixed(2) + '%';
+}</code></pre>
+<h3>Repair</h3><pre><code>function formatRate(rate) {
+  return rate.toFixed(2) + '%';
+}</code></pre></section>
+<section><h2>Reproduce the checks</h2><p>Run these commands from the repository root. Open wrong-percentage-rejected in the output for the reference, actual render, diff and report. This test passes when the evaluator rejects the broken page.</p><pre><code>node skills/pixel-perfect-ui-clone/scripts/pph.mjs setup
+node skills/pixel-perfect-ui-clone/scripts/pph.mjs test-upgrade --out ./pixel-verification</code></pre>
+<p><a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/cases/wrong-decimal/faulty.html">Faulty source</a> · <a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/cases/wrong-decimal/reference.html">Reference source</a> · <a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/skills/pixel-perfect-ui-clone/assets/self-test/upgrade-checks.mjs">Independent business check</a> · <a href="https://patshin.github.io/pixel-perfect-ui-clone/#install">Install the skill</a></p></section></main><footer><span>Pixel-Perfect UI Clone</span><a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/LICENSE">MIT</a></footer></div></body></html>

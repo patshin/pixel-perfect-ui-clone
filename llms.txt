@@ -15,6 +15,8 @@
 
 - [Rebuild a screenshot as HTML/CSS](https://patshin.github.io/pixel-perfect-ui-clone/screenshot-to-html/): download the authored reference, paste the reproduction brief, operate the result and check the withheld filter state.
 - [中文实操：截图转可编辑 HTML](https://patshin.github.io/pixel-perfect-ui-clone/zh/screenshot-to-html/): 附原图、可操作成品与中文需求。
+- [Diagnose a UI visual regression](https://patshin.github.io/pixel-perfect-ui-clone/visual-regression/): isolate a faulty percentage formatter, compare the code and reproduce the rejection.
+- [中文实操：现有页面视觉回归](https://patshin.github.io/pixel-perfect-ui-clone/zh/visual-regression/): 从差异报告追溯到格式化函数并复测。
 - [Match an existing app to a reference](https://github.com/patshin/pixel-perfect-ui-clone/blob/main/skills/pixel-perfect-ui-clone/references/changes-and-memory.md): limit a repair to named components and recheck protected regions.
 - [Install and validate a local runtime](https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/installation.md): a host agent with vision, file editing and command execution runs the local tools.
 

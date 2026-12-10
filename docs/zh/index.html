@@ -12,7 +12,7 @@
 </head>
 <body><div class="wrap"><header><a class="wordmark" href="https://patshin.github.io/pixel-perfect-ui-clone/zh/"><i aria-hidden="true"></i>Pixel-Perfect UI Clone</a><nav><a href="https://patshin.github.io/pixel-perfect-ui-clone/" lang="en">English</a><a href="https://github.com/patshin/pixel-perfect-ui-clone">GitHub ↗</a></nav></header>
 <main><section class="intro">
-<div class="hero-copy"><h1>把一张截图<br>做成<em>可用的前端。</em></h1><p>给 Coding Agent 一张界面截图，拿到可编辑的组件、可操作的页面，以及一份标出剩余差异的浏览器报告。</p>
+<div class="hero-copy"><h1>把截图做成<br><em>可交互的前端。</em></h1><p>给 Coding Agent 一张界面截图，拿到可编辑的组件、可操作的页面，以及一份标出剩余差异的浏览器报告。</p>
 <div class="actions"><a class="primary" href="#install">安装 Skill ↓</a><a href="screenshot-to-html/">动手试一个例子 ↗</a></div></div>
 <img class="art" src="../media/identity/plates.jpg" width="1200" height="800" alt="" fetchpriority="high"></section>
 <section id="example" class="feature"><div><p class="tag">截图转 HTML</p><h2>让截图里的筛选真的可用。</h2>
@@ -26,19 +26,5 @@
   <p>安装器需要 Node 22.20+。本地验收还需要 Python 3.11+ 和可运行的 Chromium。模型由当前 Agent 提供。</p>
   <a href="https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone">skills.sh ↗</a> · <a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/installation.md">安装与排障</a>
 </section>
-<section id="case" class="case">
-  <div><p class="tag">浏览器实测案例</p>
-    <h2>整图匹配 99.27%，不良率却错了十倍。</h2>
-    <p>参考值是 1.44%，错误的格式化函数显示 14.40%。连指标区域都通过了像素检查，精确文本校验和独立业务断言检出了错误。</p>
-    <dl><dt>差异像素 / 总像素</dt><dd>3,946 / 537,600</dd>
-    <dt>表格匹配率，门槛 99%</dt><dd>97.30%</dd></dl>
-    <a href="../cases/wrong-decimal/result.json">查看原始测量值 ↗</a>
-  </div>
-  <div class="compare"><fieldset><legend>切换可操作的样例</legend>
-    <input type="radio" name="scene" id="ref" checked><label for="ref">参考页面</label>
-    <input type="radio" name="scene" id="bad"><label for="bad">错误页面</label>
-    <div class="screens"><iframe class="ref" title="参考看板" src="../cases/wrong-decimal/reference.html"></iframe>
-    <iframe class="bad" title="不良率错误的看板" src="../cases/wrong-decimal/faulty.html"></iframe></div>
-  </fieldset><p class="caption"><a href="../media/examples/dashboard-reference.png">参考截图</a> · <a href="../media/examples/dashboard-faulty.png">错误截图</a></p><p class="caption">上方样例可在当前浏览器中操作。记录分数是在 Chromium、840 × 640、DPR 1 下实测。</p></div>
-</section>
+<section id="case"><h2>已有界面如何按参考图修复</h2><p>一个百分比显示错了，应当从样式、数据还是格式化函数查起？用一个可复现的例子走完定位和修复。</p><a href="visual-regression/">打开视觉回归指南 →</a></section>
 </main><footer><span>Pixel-Perfect UI Clone</span><a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/LICENSE">MIT</a></footer></div></body></html>

@@ -26,19 +26,5 @@
   <p>The installer needs Node 22.20+. Local verification also needs Python 3.11+ and a working Chromium. Your agent supplies the coding model.</p>
   <a href="https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone">skills.sh ↗</a> · <a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/installation.md">Setup and troubleshooting</a>
 </section>
-<section id="case" class="case">
-  <div><p class="tag">Browser case study</p>
-    <h2>99.27% of pixels match. The rate is ten times too high.</h2>
-    <p>The reference says 1.44%. A broken formatter prints 14.40%. Even the KPI region passes its pixel check. An exact-text check and a separate business assertion catch the error.</p>
-    <dl><dt>Differing pixels</dt><dd>3,946 / 537,600</dd>
-    <dt>Table match · 99% required</dt><dd>97.30%</dd></dl>
-    <a href="./cases/wrong-decimal/result.json">Inspect the raw measurements ↗</a>
-  </div>
-  <div class="compare"><fieldset><legend>Explore the live fixture</legend>
-    <input type="radio" name="scene" id="ref" checked><label for="ref">Reference</label>
-    <input type="radio" name="scene" id="bad"><label for="bad">Broken page</label>
-    <div class="screens"><iframe class="ref" title="Reference dashboard" src="./cases/wrong-decimal/reference.html"></iframe>
-    <iframe class="bad" title="Dashboard with incorrect percentage" src="./cases/wrong-decimal/faulty.html"></iframe></div>
-  </fieldset><p class="caption"><a href="./media/examples/dashboard-reference.png">Reference PNG</a> · <a href="./media/examples/dashboard-faulty.png">Faulty PNG</a></p><p class="caption">Live fixture in your browser. Recorded scores use Chromium at 840 × 640, DPR 1.</p></div>
-</section>
+<section id="case"><h2>Fix an existing UI against a reference</h2><p>A percentage changed after a refactor. Follow the rendered value back to its formatter and test the repair at the original viewport.</p><a href="visual-regression/">Read the visual regression guide →</a></section>
 </main><footer><span>Pixel-Perfect UI Clone</span><a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/LICENSE">MIT</a></footer></div></body></html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视觉回归实战｜定位已有界面的百分比显示错误</title><meta name="description" content="用本地截图、区域差异和独立数值断言，定位并修复百分比被放大十倍的问题。附可操作页面、实际代码改动与复现命令。">
+<link rel="canonical" href="https://patshin.github.io/pixel-perfect-ui-clone/zh/visual-regression/">
+<link rel="alternate" hreflang="en" href="https://patshin.github.io/pixel-perfect-ui-clone/visual-regression/"><link rel="alternate" hreflang="zh-CN" href="https://patshin.github.io/pixel-perfect-ui-clone/zh/visual-regression/"><link rel="alternate" hreflang="x-default" href="https://patshin.github.io/pixel-perfect-ui-clone/visual-regression/">
+<meta property="og:type" content="website"><meta property="og:title" content="视觉回归实战｜定位已有界面的百分比显示错误"><meta property="og:description" content="用本地截图、区域差异和独立数值断言，定位并修复百分比被放大十倍的问题。附可操作页面、实际代码改动与复现命令。"><meta property="og:url" content="https://patshin.github.io/pixel-perfect-ui-clone/zh/visual-regression/">
+<meta property="og:image" content="https://patshin.github.io/pixel-perfect-ui-clone/media/identity/cover.jpg"><meta property="og:image:alt" content="Pixel-Perfect UI Clone。橙色金属、纸张与玻璃组成的界面印版。">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "视觉回归实战｜定位已有界面的百分比显示错误", "url": "https://patshin.github.io/pixel-perfect-ui-clone/zh/visual-regression/", "inLanguage": "zh-CN", "description": "用本地截图、区域差异和独立数值断言，定位并修复百分比被放大十倍的问题。附可操作页面、实际代码改动与复现命令。", "image": "https://patshin.github.io/pixel-perfect-ui-clone/media/identity/cover.jpg", "about": {"@type": "SoftwareSourceCode", "name": "Pixel-Perfect UI Clone", "codeRepository": "https://github.com/patshin/pixel-perfect-ui-clone"}, "isPartOf": {"@type": "WebSite", "url": "https://patshin.github.io/pixel-perfect-ui-clone/"}}</script>
+</head>
+<body><div class="wrap"><header><a class="wordmark" href="https://patshin.github.io/pixel-perfect-ui-clone/zh/"><i aria-hidden="true"></i>Pixel-Perfect UI Clone</a><nav><a href="https://patshin.github.io/pixel-perfect-ui-clone/visual-regression/" lang="en">English</a><a href="https://github.com/patshin/pixel-perfect-ui-clone">GitHub ↗</a></nav></header>
+<main><section class="lab-head"><hgroup><h1>定位已有界面的<br><em>数值回归。</em></h1><p>这个合成看板在目标视口与参考图高度接近，但不良率的数量级发生了变化。先比较两种状态，再追踪是哪一行代码影响了显示。</p></hgroup></section>
+<section class="case">
+  <div><p class="tag">浏览器实测案例</p>
+    <h2>整图匹配 99.27%，不良率却错了十倍。</h2>
+    <p>参考值是 1.44%，错误的格式化函数显示 14.40%。连指标区域都通过了像素检查，精确文本校验和独立业务断言检出了错误。</p>
+    <dl><dt>差异像素 / 总像素</dt><dd>3,946 / 537,600</dd>
+    <dt>表格匹配率，门槛 99%</dt><dd>97.30%</dd></dl>
+    <a href="../../cases/wrong-decimal/result.json">查看原始测量值 ↗</a>
+  </div>
+  <div class="compare"><fieldset><legend>切换可操作的样例</legend>
+    <input type="radio" name="scene" id="ref" checked><label for="ref">参考页面</label>
+    <input type="radio" name="scene" id="bad"><label for="bad">错误页面</label>
+    <div class="screens"><iframe class="ref" title="参考看板" src="../../cases/wrong-decimal/reference.html"></iframe>
+    <iframe class="bad" title="不良率错误的看板" src="../../cases/wrong-decimal/faulty.html"></iframe></div>
+  </fieldset><p class="caption"><a href="../../media/examples/dashboard-reference.png">参考截图</a> · <a href="../../media/examples/dashboard-faulty.png">错误截图</a></p><p class="caption">上方样例可在当前浏览器中操作。记录分数是在 Chromium、840 × 640、DPR 1 下实测。</p></div>
+</section>
+<section><h2>定位到格式化函数</h2><p>在错误版本中，传入的数值已经是百分数。格式化时又乘了十。把输入 1.44 沿着同一条路径跑一次，就能把问题缩小到显示函数。</p>
+<h3>错误实现</h3><pre><code>function formatRate(rate) {
+  return (rate * 10).toFixed(2) + '%';
+}</code></pre>
+<h3>修复后</h3><pre><code>function formatRate(rate) {
+  return rate.toFixed(2) + '%';
+}</code></pre></section>
+<section><h2>复现和验收</h2><p>从仓库根目录运行以下命令。在输出中打开 wrong-percentage-rejected，检查原图、实际截图、差异图和报告。该用例通过表示测试识别并拒绝了错误页面。</p><pre><code>node skills/pixel-perfect-ui-clone/scripts/pph.mjs setup
+node skills/pixel-perfect-ui-clone/scripts/pph.mjs test-upgrade --out ./pixel-verification</code></pre>
+<p><a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/cases/wrong-decimal/faulty.html">错误源码</a> · <a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/cases/wrong-decimal/reference.html">参考源码</a> · <a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/skills/pixel-perfect-ui-clone/assets/self-test/upgrade-checks.mjs">独立业务断言</a> · <a href="https://patshin.github.io/pixel-perfect-ui-clone/zh/#install">使用这个 Skill</a></p></section></main><footer><span>Pixel-Perfect UI Clone</span><a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/LICENSE">MIT</a></footer></div></body></html>

@@ -9,8 +9,8 @@ const versioned = url => url + '?revision=' + version;
 const expected = 'media/identity/cover.jpg';
 for (let attempt = 0; attempt < 24; attempt++) {
   const response = await fetch(versioned(site),{signal:AbortSignal.timeout(20000)});
-  if (response.ok && (await response.text()).includes(expected)) break;
-  if (attempt === 23) throw new Error('Public project site has not deployed the evidence card');
+  if (response.ok && (await response.text()).includes('href="visual-regression/"')) break;
+  if (attempt === 23) throw new Error('Public project site has not deployed the visual regression guide');
   await wait(10000);
 }
 const {chromium} = await loadDependency('playwright');
@@ -26,13 +26,6 @@ try {
       assert.equal(await page.locator('link[hreflang]').count(),3);
       const schema = JSON.parse(await page.locator('script[type="application/ld+json"]').innerText());
       assert.equal(schema.codeRepository,'https://github.com/patshin/pixel-perfect-ui-clone');
-      const ref = page.frameLocator('iframe.ref').locator('#npl-rate');
-      const bad = page.frameLocator('iframe.bad').locator('#npl-rate');
-      await ref.waitFor({state:'visible'});
-      assert.equal(await ref.innerText(),'1.44%');
-      await page.locator('label[for=bad]').click();
-      await bad.waitFor({state:'visible'});
-      assert.equal(await bad.innerText(),'14.40%');
       await page.locator('a[href="#install"]').click();
       assert.equal(new URL(page.url()).hash,'#install');
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),false);
@@ -40,6 +33,16 @@ try {
       const art = page.locator('.art');
       await art.evaluate(el => el.decode());
       assert.ok(await art.evaluate(el => el.naturalWidth >= 640));
+      await page.locator('#case a').click();
+      assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),url+'visual-regression/');
+      const ref = page.frameLocator('iframe.ref').locator('#npl-rate');
+      const bad = page.frameLocator('iframe.bad').locator('#npl-rate');
+      await ref.waitFor({state:'visible'});
+      assert.equal(await ref.innerText(),'1.44%');
+      await page.locator('label[for=bad]').click();
+      await bad.waitFor({state:'visible'});
+      assert.equal(await bad.innerText(),'14.40%');
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),false);
       await page.goto(versioned(url+'screenshot-to-html/'));
       assert.equal(await page.locator('html').getAttribute('lang'),lang);
       assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),url+'screenshot-to-html/');
@@ -54,7 +57,7 @@ try {
       await page.locator('label[for=original]').click();
       assert.ok(await page.locator('.board-views img').isVisible());
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),false);
-      console.log('PUBLIC PAGE AND TUTORIAL PASS',lang,width);
+      console.log('PUBLIC PAGE AND BOTH GUIDES PASS',lang,width);
       await page.close();
     }
   }

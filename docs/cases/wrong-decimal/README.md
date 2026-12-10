@@ -1,6 +1,6 @@
 # A tenfold rate error that passed a 98% whole-image check
 
-[Compare the two renders](https://patshin.github.io/pixel-perfect-ui-clone/#case) · [中文对照](https://patshin.github.io/pixel-perfect-ui-clone/zh/#case) · [Raw measurements](result.json)
+[Compare the two renders](https://patshin.github.io/pixel-perfect-ui-clone/visual-regression/) · [中文对照](https://patshin.github.io/pixel-perfect-ui-clone/zh/visual-regression/) · [Raw measurements](result.json)
 
 An original synthetic Chinese dashboard shows a loan delinquency rate of **1.44%**. We deliberately multiplied the display value by ten. The faulty page showed **14.40%**. This is the same defect exercised by the [browser suite](../../../skills/pixel-perfect-ui-clone/scripts/browser-upgrade-test.mjs).
 

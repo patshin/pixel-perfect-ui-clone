@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['docs/index.html', 'docs/zh/index.html', 'docs/site.css', 'docs/**/screenshot-to-html/**', 'docs/screenshot-to-html/**', 'docs/media/identity/**', '.github/workflows/verify-public-pages.yml', 'scripts/check-public-pages.mjs']
+    paths: ['docs/index.html', 'docs/zh/index.html', 'docs/site.css', 'docs/**/screenshot-to-html/**', 'docs/screenshot-to-html/**', 'docs/**/visual-regression/**', 'docs/visual-regression/**', 'docs/media/identity/**', '.github/workflows/verify-public-pages.yml', 'scripts/check-public-pages.mjs', 'scripts/measure-discovery.py']
 permissions:
   contents: read
 jobs:
@@ -25,3 +25,8 @@ jobs:
           export PPH_NODE_MODULES="$RUNNER_TEMP/public-browser/node_modules"
           export PPH_BROWSER_EXECUTABLE="$(command -v google-chrome)"
           node scripts/check-public-pages.mjs
+      - name: Measure branded and unbranded discovery against the launch baseline
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/measure-discovery.py

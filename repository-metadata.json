@@ -61,7 +61,9 @@
     ],
     "cover": "docs/media/identity/cover.jpg",
     "tutorial": "https://patshin.github.io/pixel-perfect-ui-clone/screenshot-to-html/",
-    "tutorialZh": "https://patshin.github.io/pixel-perfect-ui-clone/zh/screenshot-to-html/"
+    "tutorialZh": "https://patshin.github.io/pixel-perfect-ui-clone/zh/screenshot-to-html/",
+    "visualRegressionGuide": "https://patshin.github.io/pixel-perfect-ui-clone/visual-regression/",
+    "visualRegressionGuideZh": "https://patshin.github.io/pixel-perfect-ui-clone/zh/visual-regression/"
   },
   "discovery": {
     "evaluationSet": "docs/discovery-eval.json",

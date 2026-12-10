@@ -37,8 +37,8 @@
     "scope": "Initial public installation verified on the commit listed below."
   },
   "currentPublicInstallation": {
-    "sourceCommit": "bff364cb006056d41ac88020fdc336d779100136",
-    "workflowRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48352292190",
+    "sourceCommit": "0660100077e2e84d8c5528cd113fa6e053482073",
+    "workflowRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48502541855",
     "agent": "codex",
     "filesMatchedBySHA256": 34,
     "contractChecks": 50,
@@ -54,8 +54,8 @@
   "publicDiscoverability": {
     "site": "https://patshin.github.io/pixel-perfect-ui-clone/",
     "chinese": "https://patshin.github.io/pixel-perfect-ui-clone/zh/",
-    "publicSmokeRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48352137574",
-    "checkedAt": "2026-12-09T16:41:38Z",
+    "publicSmokeRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48502541731",
+    "checkedAt": "2026-12-10T08:14:03Z",
     "pageLocales": [
       "en",
       "zh-CN"
@@ -67,10 +67,10 @@
     "tested": [
       "canonical URL and alternate languages",
       "machine-readable source metadata",
-      "switch live reference and wrong-value dashboard",
-      "install anchor",
+      "install anchor and cover image decode",
+      "tutorial reference and editable states, real filter and reset",
       "no horizontal overflow",
-      "sitemap, llms.txt, evidence card and two JSON results returned 200"
+      "sitemap, llms.txt, cover and two JSON results returned 200"
     ],
     "skillsDirectory": {
       "url": "https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone",
