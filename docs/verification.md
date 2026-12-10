@@ -110,3 +110,5 @@ The hosted runner used Google Chrome 158.0.8127.88. Its original HTML reproduced
 ## Native images, messaging thumbnails and photographed iPads
 
 Four held-out Chromium dashboard pages were tested at native resolution and after two actual Matrix thumbnail transfers. The case also records an independently published native iPad Safari screenshot, three physical iPad displays, and a full-page HTML reconstruction from one received thumbnail. The [benchmark](cases/native-chat-tablet/README.md) includes source provenance, unanswered fields and regional measurements. [中文测试报告](cases/native-chat-tablet/README.zh-CN.md)
+
+[Verified source installation and browser comparison on GitHub Actions](https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48513287057) · [Same-renderer and hosted results](publication-check.json)

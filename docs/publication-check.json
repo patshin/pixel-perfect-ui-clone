@@ -1,7 +1,7 @@
 {
   "state": "public_release_verified",
   "historicalSourceFilesVerified": 34,
-  "releaseSourceFilesHashed": 36,
+  "releaseSourceFilesHashed": 39,
   "license": "MIT",
   "bilingualReadmes": true,
   "topicsConfiguredInManifest": 20,
@@ -37,10 +37,10 @@
     "scope": "Initial public installation verified on the commit listed below."
   },
   "currentPublicInstallation": {
-    "sourceCommit": "1b37d5fabcc95ae64365a43da1ccdb9bf6f6a41d",
-    "workflowRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48508717954",
+    "sourceCommit": "87bc7c35a36b9df1c3f2e7d80f9905b43da1ea03",
+    "workflowRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48513287057",
     "agent": "codex",
-    "filesMatchedBySHA256": 36,
+    "filesMatchedBySHA256": 39,
     "contractChecks": 50,
     "imageToolChecks": 12,
     "chromiumCases": 17,
@@ -61,7 +61,65 @@
         "originalHtml": 98.10151515151514,
         "previousWorkflow": 96.70946969696969,
         "revisedWorkflow": 98.10151515151514
-      }
+      },
+      "verifiedSourceCommit": "1b37d5fabcc95ae64365a43da1ccdb9bf6f6a41d",
+      "verificationRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48508717954"
+    },
+    "nativeChatTablet": {
+      "sourceCommit": "87bc7c35a36b9df1c3f2e7d80f9905b43da1ea03",
+      "localPageResults": "docs/cases/native-chat-tablet/records/page-pair.json",
+      "hostedPageResults": {
+        "browser": "158.0.8127.88",
+        "outputs": {
+          "before": {
+            "matchPercent": 98.89618360363042,
+            "exactRgbaPercent": 96.43433361850916,
+            "diffPixels": 9496,
+            "fieldsCorrect": 13,
+            "bodyRowCount": 8
+          },
+          "after": {
+            "matchPercent": 98.65731011010266,
+            "exactRgbaPercent": 96.28728983782175,
+            "diffPixels": 11551,
+            "fieldsCorrect": 13,
+            "bodyRowCount": 8
+          },
+          "refined": {
+            "matchPercent": 98.91292218419878,
+            "exactRgbaPercent": 97.75191563755394,
+            "diffPixels": 9352,
+            "fieldsCorrect": 13,
+            "bodyRowCount": 8
+          }
+        },
+        "receivedDecision": "prefer_baseline",
+        "refinedDecision": "prefer_proposal"
+      },
+      "hostedFieldResults": {
+        "480": {
+          "correct": 18,
+          "wrong": 8,
+          "unread": 26,
+          "total": 52
+        },
+        "800": {
+          "correct": 47,
+          "wrong": 1,
+          "unread": 4,
+          "total": 52
+        },
+        "native": {
+          "correct": 46,
+          "wrong": 0,
+          "unread": 6,
+          "total": 52
+        }
+      },
+      "referenceBrowser": "158.0.8127.0",
+      "hostedComparedTo": "same frozen PNG captured in the reference browser",
+      "allPublicInstallChecksPassed": true,
+      "transportControls": 24
     }
   },
   "publicDiscoverability": {
@@ -90,12 +148,12 @@
       "status": 200,
       "ownerMatchesInExactNameSearch": 1,
       "returnedCount": 2,
-      "checkedAt": "2026-12-10T08:01:05+00:00",
+      "checkedAt": "2026-12-10T09:20:00Z",
       "query": "pixel-perfect-ui-clone",
       "searchUrl": "https://www.skills.sh/api/search?q=pixel-perfect-ui-clone&limit=100",
       "position": 1,
       "matchedId": "patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone",
-      "freshPublicInstallMatchingFileDigests": 34
+      "freshPublicInstallMatchingFileDigests": 39
     },
     "githubSocialPreview": {
       "status": "verified_on_public_repository",
