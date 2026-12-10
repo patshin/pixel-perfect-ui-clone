@@ -41,6 +41,8 @@ node "$PPH" fonts
 
 Preprocessing sizes are physical pixels; viewport/DOM sizes are CSS pixels. A mismatch fails unless an independently justified explicit transform was requested. Inspect the actual image and enlarged crops with the Agent image viewer.
 
+For blurred, compressed or downsampled references, use [blurred-regions.md](references/blurred-regions.md) and `inspect-region` **before** transcribing small labels or freezing geometry. Measure isolated straight boundaries at subpixel precision. Compare plausible text renderings at the original observed resolution. Keep competing readings unresolved until evidence separates them, especially decimals, minus signs, units and Chinese glyphs.
+
 Build `blueprint.json` using [blueprint.md](references/blueprint.md) and `assets/blueprint.example.json`. This is executable, required in new version-2 contracts, and sealed before comparison:
 
 - Map reference regions to real components/selectors with source evidence and optional source hints. Critical geometry selectors must map to components.

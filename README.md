@@ -18,6 +18,12 @@ Start with a three-row dispatch board. Switch between the reference PNG and real
 
 [Open the tutorial](https://patshin.github.io/pixel-perfect-ui-clone/screenshot-to-html/) · [Download the reference PNG](https://patshin.github.io/pixel-perfect-ui-clone/media/examples/dispatch-reference.png) · [Inspect the measured result](docs/cases/dispatch-board/result.json)
 
+## Rebuild from a blurry screenshot
+
+Measure supported straight edges at subpixel resolution. Test candidate text, including decimals and units, against the original observed pixels. Inspect the editable output alongside the withheld clean reference.
+
+[Blurred reference case and measurements](docs/cases/blurred-reference/) · [Region inspection](skills/pixel-perfect-ui-clone/references/blurred-regions.md)
+
 ## When to use this skill
 
 | Starting point | What you can verify |

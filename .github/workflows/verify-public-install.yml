@@ -6,6 +6,8 @@ on:
     paths:
       - 'skills/pixel-perfect-ui-clone/**'
       - 'docs/cases/**'
+      - 'scripts/test-blurred-reference.py'
+      - 'scripts/render-blur-fixtures.mjs'
       - '.github/workflows/verify-public-install.yml'
 
 permissions:
@@ -79,3 +81,11 @@ jobs:
           print(result['summary'])
           print(result['foundation']['summary'])
           PY
+      - name: Measure blurred edges, challenge ambiguous readbacks and score the blind page
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/render-blur-fixtures.mjs "$RUNNER_TEMP/blur-crops"
+          runtime_python="$(node --input-type=module -e "import {pythonInfo} from './skills/pixel-perfect-ui-clone/scripts/runtime.mjs'; console.log(pythonInfo().executable)")"
+          PYTHONDONTWRITEBYTECODE=1 "$runtime_python" scripts/test-blurred-reference.py "$RUNNER_TEMP/blur-crops"
+          node docs/cases/blurred-reference/score.mjs

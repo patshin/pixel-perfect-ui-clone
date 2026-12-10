@@ -29,6 +29,12 @@ npx skills add patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone
 
 截图中不可见的计算规则需要项目代码或需求依据。宿主模型负责看图和修改代码，本地工具负责渲染与验收。
 
+## 输入是模糊截图时
+
+可以在原始分辨率测量表格和面板的直边，或将几种可能的数字、单位、中文标签渲染后与原图逐像素核对。候选无法区分时，报告会保留歧义。清晰原图仅供实验验收。
+
+[模糊输入、清晰还原与盲测结果](docs/cases/blurred-reference/) · [局部测量用法](skills/pixel-perfect-ui-clone/references/blurred-regions.md)
+
 ## 安装与本地验证
 
 安装器需要 Node.js 22.20+。本地工具需要 Node.js 20+、Python 3.11+ 和可启动的 Chrome 或 Chromium。若要安装到当前项目的 Codex，在上方命令末尾加上 `--agent codex --copy --yes`。从仓库根目录可以运行：

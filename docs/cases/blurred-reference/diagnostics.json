@@ -1,0 +1,117 @@
+{
+  "geometry": {
+    "clean": {
+      "attempted": 48,
+      "resolved": 48,
+      "unresolved": 0,
+      "integerPeak": {
+        "meanAbsoluteErrorPx": 0.25,
+        "p95AbsoluteErrorPx": 0.5
+      },
+      "subpixel": {
+        "meanAbsoluteErrorPx": 0.00094,
+        "p95AbsoluteErrorPx": 0.00216
+      }
+    },
+    "gaussian": {
+      "attempted": 48,
+      "resolved": 48,
+      "unresolved": 0,
+      "integerPeak": {
+        "meanAbsoluteErrorPx": 0.25,
+        "p95AbsoluteErrorPx": 0.5
+      },
+      "subpixel": {
+        "meanAbsoluteErrorPx": 0.00387,
+        "p95AbsoluteErrorPx": 0.01188
+      }
+    },
+    "gaussian+jpeg": {
+      "attempted": 48,
+      "resolved": 44,
+      "unresolved": 4,
+      "integerPeak": {
+        "meanAbsoluteErrorPx": 0.39489,
+        "p95AbsoluteErrorPx": 1.0
+      },
+      "subpixel": {
+        "meanAbsoluteErrorPx": 0.0349,
+        "p95AbsoluteErrorPx": 0.11064
+      }
+    }
+  },
+  "negativeControls": {
+    "flat": "unresolved",
+    "isolated stripe": "unresolved",
+    "two-step boundary": "unresolved",
+    "slanted edge": "unresolved"
+  },
+  "chromiumReadbacks": {
+    "0-mild": {
+      "status": "unique_among_supplied",
+      "compatible": [
+        "−1.48%"
+      ]
+    },
+    "0-truth-omitted": "unresolved",
+    "0-blurred": {
+      "status": "unique_among_supplied",
+      "compatible": [
+        "−1.48%"
+      ]
+    },
+    "0-collapsed": {
+      "status": "unresolved",
+      "compatible": [
+        "−1.48%",
+        "−1.43%",
+        "−14.8%",
+        "1.48%"
+      ]
+    },
+    "1-mild": {
+      "status": "unique_among_supplied",
+      "compatible": [
+        "0.08 bp"
+      ]
+    },
+    "1-truth-omitted": "unresolved",
+    "1-blurred": {
+      "status": "unique_among_supplied",
+      "compatible": [
+        "0.08 bp"
+      ]
+    },
+    "1-collapsed": {
+      "status": "unresolved",
+      "compatible": [
+        "0.08 bp",
+        "0.08 bps",
+        "0.08%",
+        "0.8 bp"
+      ]
+    },
+    "2-mild": {
+      "status": "unique_among_supplied",
+      "compatible": [
+        "较上月"
+      ]
+    },
+    "2-truth-omitted": "unresolved",
+    "2-blurred": {
+      "status": "unique_among_supplied",
+      "compatible": [
+        "较上月"
+      ]
+    },
+    "2-collapsed": {
+      "status": "unresolved",
+      "compatible": [
+        "较上月",
+        "较上年",
+        "较上季",
+        "较上周"
+      ]
+    }
+  }
+}

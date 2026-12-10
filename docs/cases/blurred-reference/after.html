@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delivery operations</title>
+  <style>
+    :root {
+      color: #172d36;
+      background: #fbfaf7;
+      font-family: "Liberation Sans", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { margin: 32px clamp(16px, 6vw, 32px) 0; }
+    h1 {
+      margin: 0 0 16px;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 28px;
+    }
+    dl { margin: 0; }
+    .row {
+      display: grid;
+      grid-template-columns: min(220px, 61%) 1fr;
+      align-items: center;
+      border-top: 1px solid #ccd2ce;
+      font-size: 16px;
+      line-height: 20px;
+    }
+    .arrival { min-height: 65px; }
+    .lane { min-height: 50px; }
+    dt, dd { margin: 0; }
+    .rate {
+      width: 96px;
+      max-width: 100%;
+      padding-right: 8px;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 32px;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <main aria-labelledby="title">
+    <h1 id="title">Delivery operations</h1>
+    <dl>
+      <div class="row arrival">
+        <dt>Change in on-time arrivals</dt>
+        <dd class="rate">−1.48%</dd>
+      </div>
+      <div class="row lane">
+        <dt>Inspection lane</dt>
+        <dd>South</dd>
+      </div>
+    </dl>
+  </main>
+</body>
+</html>

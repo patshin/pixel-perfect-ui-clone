@@ -1,0 +1,78 @@
+{
+  "browser": "158.0.8127.0",
+  "viewportCss": [
+    600,
+    220
+  ],
+  "dpr": 2,
+  "pixelmatchThreshold": 0.1,
+  "includeAA": true,
+  "outputs": {
+    "reference": {
+      "exactTexts": 5,
+      "totalTexts": 5,
+      "diffPixels": 0,
+      "matchPercent": 100,
+      "exactRgbaMatchPercent": 100,
+      "meanAbsoluteRgbaError": 0,
+      "regions": [
+        {
+          "id": "heading",
+          "matchPercent": 100
+        },
+        {
+          "id": "value",
+          "matchPercent": 100
+        },
+        {
+          "id": "second-row",
+          "matchPercent": 100
+        }
+      ]
+    },
+    "before": {
+      "exactTexts": 5,
+      "totalTexts": 5,
+      "diffPixels": 5717,
+      "matchPercent": 98.91723484848485,
+      "exactRgbaMatchPercent": 97.90662878787879,
+      "meanAbsoluteRgbaError": 1.1085359848484848,
+      "regions": [
+        {
+          "id": "heading",
+          "matchPercent": 90.78421052631579
+        },
+        {
+          "id": "value",
+          "matchPercent": 100
+        },
+        {
+          "id": "second-row",
+          "matchPercent": 96.40655418559378
+        }
+      ]
+    },
+    "after": {
+      "exactTexts": 5,
+      "totalTexts": 5,
+      "diffPixels": 0,
+      "matchPercent": 100,
+      "exactRgbaMatchPercent": 100,
+      "meanAbsoluteRgbaError": 0,
+      "regions": [
+        {
+          "id": "heading",
+          "matchPercent": 100
+        },
+        {
+          "id": "value",
+          "matchPercent": 100
+        },
+        {
+          "id": "second-row",
+          "matchPercent": 100
+        }
+      ]
+    }
+  }
+}
