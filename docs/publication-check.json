@@ -75,10 +75,23 @@
     "skillsDirectory": {
       "url": "https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone",
       "status": 200,
-      "ownerMatchesInExactNameSearch": 0,
-      "returnedCount": 1
+      "ownerMatchesInExactNameSearch": 1,
+      "returnedCount": 2,
+      "checkedAt": "2026-12-10T08:01:05+00:00",
+      "query": "pixel-perfect-ui-clone",
+      "searchUrl": "https://www.skills.sh/api/search?q=pixel-perfect-ui-clone&limit=100",
+      "position": 1,
+      "matchedId": "patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone",
+      "freshPublicInstallMatchingFileDigests": 34
     },
-    "githubSocialPreview": "custom image on github.com not verified",
+    "githubSocialPreview": {
+      "status": "verified_on_public_repository",
+      "verifiedOn": "2026-12-10",
+      "ogImage": "https://repository-images.githubusercontent.com/1489694919/2f792be7-9a40-457e-a13c-d8ed2e44dee4",
+      "httpStatus": 200,
+      "sha256": "e22a60f7a33aee970baefa6a963c58709f85d9bac573a19265b96928cf2f3a48",
+      "identicalTo": "docs/media/examples/dashboard-card.png"
+    },
     "projectSiteSocialPreview": "Open Graph image is served from /media/examples/dashboard-card.png"
   }
 }

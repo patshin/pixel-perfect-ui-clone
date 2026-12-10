@@ -64,17 +64,18 @@
     "evaluationSet": "docs/discovery-eval.json",
     "evaluationStatus": "single_batch_tested",
     "searchIndexingStatus": "no project in five pre-publication unbranded query result sets",
-    "skillsDirectoryStatus": "detail_page_live",
+    "skillsDirectoryStatus": "indexed_and_installable",
     "publicInstallCommandStatus": "see_publication_check",
     "llmsTxtRole": "Optional documentation index; no Google ranking or universal agent-discovery claim.",
     "externalPromotionsSent": false,
     "skillsDirectoryUrl": "https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone",
     "skillsDirectorySearch": {
-      "status": "owner_not_returned",
-      "sampleTime": "2026-12-09T16:41:38Z",
-      "matchedOwnerEntries": 0,
-      "totalReturned": 1,
-      "verification": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48352137574"
+      "status": "owner_returned",
+      "sampleTime": "2026-12-10T08:01:05+00:00",
+      "matchedOwnerEntries": 1,
+      "totalReturned": 2,
+      "position": 1,
+      "verification": "https://www.skills.sh/api/search?q=pixel-perfect-ui-clone&limit=100"
     }
   },
   "adoptionGoal": {
