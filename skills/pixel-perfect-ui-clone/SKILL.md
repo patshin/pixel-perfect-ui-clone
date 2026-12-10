@@ -3,9 +3,11 @@ name: pixel-perfect-ui-clone
 description: Turn a screenshot, exported design mockup, or screen photo into editable HTML/CSS/JavaScript, or fix an existing web UI to match its reference. Use when asked to build a working page from an image, match a dashboard in an existing app, or diagnose visual drift after a scoped change. Verify local Playwright renders with pixel and region diffs, exact text, units and numbers, component geometry, filters and tooltips across declared states and viewports. Use the host coding agent and a local browser. Ask for missing reference, viewport, or interaction evidence when it affects acceptance.
 ---
 
-# pixel-perfect-ui-clone
+# Pixel-Perfect UI Clone
 
-Complete reference → executable blueprint → real code → local render → measured diagnosis → reversible trial → minimal repair → full regression → review. Use the active Agent's vision and coding. The scripts are local instruments, not an extra model service. Carry routine reversible work through without asking for approval at each iteration.
+Turn a UI screenshot or exported mockup into editable frontend code. In an existing app, match the reference with the project's own components. Use the active coding agent for image understanding and implementation. The bundled tools render the page locally and measure what still differs.
+
+Record the reference and expected behavior before editing. Build the interface, capture it in the browser and use the report to choose a small repair. Rerun all affected checks before accepting a change. Carry routine reversible steps through without asking for approval at every iteration.
 
 ## Non-negotiable contract
 

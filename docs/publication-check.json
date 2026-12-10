@@ -87,11 +87,11 @@
     "githubSocialPreview": {
       "status": "verified_on_public_repository",
       "verifiedOn": "2026-12-10",
-      "ogImage": "https://repository-images.githubusercontent.com/1489694919/2f792be7-9a40-457e-a13c-d8ed2e44dee4",
+      "ogImage": "https://repository-images.githubusercontent.com/1489694919/4aa44ab8-02d3-434a-a256-001a7b324184",
       "httpStatus": 200,
-      "sha256": "e22a60f7a33aee970baefa6a963c58709f85d9bac573a19265b96928cf2f3a48",
-      "identicalTo": "docs/media/examples/dashboard-card.png"
+      "sha256": "36beb7932a223009e48e36454db565dd66e4745a28e2d0c390093a7a6c02f9b1",
+      "identicalTo": "docs/media/identity/cover.jpg"
     },
-    "projectSiteSocialPreview": "Open Graph image is served from /media/examples/dashboard-card.png"
+    "projectSiteSocialPreview": "Open Graph image: /media/identity/cover.jpg"
   }
 }

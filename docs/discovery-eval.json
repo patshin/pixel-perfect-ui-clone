@@ -619,5 +619,41 @@
       }
     ],
     "limits": "Results vary by index, context, service, time, and retrieval settings. An observation does not establish universal recommendation or ranking."
+  },
+  "directoryQueryBaseline": {
+    "checkedAt": "2026-12-10T08:08:32+00:00",
+    "surface": "skills.sh public search API, limit=100",
+    "results": [
+      {
+        "query": "pixel-perfect-ui-clone",
+        "url": "https://www.skills.sh/api/search?q=pixel-perfect-ui-clone&limit=100",
+        "returned": 2,
+        "position": 1
+      },
+      {
+        "query": "screenshot to code",
+        "url": "https://www.skills.sh/api/search?q=screenshot%20to%20code&limit=100",
+        "returned": 100,
+        "position": null
+      },
+      {
+        "query": "screenshot to html",
+        "url": "https://www.skills.sh/api/search?q=screenshot%20to%20html&limit=100",
+        "returned": 100,
+        "position": null
+      },
+      {
+        "query": "design to code",
+        "url": "https://www.skills.sh/api/search?q=design%20to%20code&limit=100",
+        "returned": 100,
+        "position": null
+      },
+      {
+        "query": "visual regression",
+        "url": "https://www.skills.sh/api/search?q=visual%20regression&limit=100",
+        "returned": 100,
+        "position": null
+      }
+    ]
   }
 }

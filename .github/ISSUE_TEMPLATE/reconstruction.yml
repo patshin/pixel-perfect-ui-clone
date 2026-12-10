@@ -1,0 +1,26 @@
+name: Share a reconstruction
+description: Show what your agent rebuilt and where it matched or diverged.
+title: "[Reconstruction] "
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: What did you try to rebuild?
+      description: Link an original or redistributable reference, or describe it if you cannot share it. Keep private screenshots and data local.
+      placeholder: "Example: a shipment table with a filtered state, 640 × 384 at DPR 1."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Agent and browser
+      placeholder: "Agent / model, browser version, operating system"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What worked and what differed?
+      description: A working interaction, a visible mismatch or an installation blocker is enough. Include a public demo or a redacted report excerpt if available.
+    validations:
+      required: true

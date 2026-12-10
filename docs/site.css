@@ -28,3 +28,36 @@ pre{padding:18px;border-radius:4px;color:#edfff0;background:var(--ink);white-spa
 blockquote{margin-left:0;padding-left:16px;border-left:3px solid var(--link)}
 footer{border:0}.caption{margin-top:8px}
 @media(max-width:760px){.case{grid-template-columns:1fr}.screens iframe{height:420px}nav{gap:12px}}
+
+/* The project identity uses paper, carbon black and a single orange accent. */
+:root{--ink:#1a1b17;--paper:#f7f4eb;--line:#c8c4b8;--link:#7e2b0e}
+header,footer{display:flex;align-items:center;justify-content:space-between}
+.wordmark{display:inline-flex;align-items:center;gap:9px;color:var(--ink);font-weight:750;text-decoration:none}
+.wordmark i{width:13px;height:13px;display:inline-block;background:#ec5417}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:stretch;padding:30px 0 34px;gap:clamp(24px,4vw,60px)}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+h1,h2{font-family:Arial,system-ui,sans-serif;letter-spacing:-.058em;font-weight:700}
+h1{font-size:clamp(44px,5.2vw,76px);line-height:1}
+h1 em{font-family:Georgia,serif;font-weight:400}
+:lang(zh-CN) h1 em{font:inherit}
+h2{font-size:clamp(30px,3.5vw,45px)}
+.intro p,.lab-head p{font-size:clamp(16px,1.45vw,20px);line-height:1.5;color:#414039}
+.art{width:100%;height:100%;min-height:360px;object-fit:cover}
+.actions{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px 18px}
+.primary{background:#b0380d;color:white;margin:0;padding:11px 16px;border-radius:0}
+.feature{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.25fr);gap:clamp(24px,4vw,60px);align-items:center}
+.live-board,.board-views iframe{width:100%;height:394px;display:block;border:1px solid var(--line);background:white}
+.tag{font:700 12px/1.5 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase}
+.lab-head{padding:clamp(32px,5vw,68px) 0}
+.lab-head h1{max-width:860px}
+.board-views{margin-top:8px;background:#f6f5f1}
+.board-views img,.board-views iframe{display:none}
+.board-views img{width:100%;height:auto;border:1px solid var(--line)}
+#original:checked~.board-views img,#built:checked~.board-views iframe{display:block}
+@media(max-width:760px){
+ .intro,.feature{grid-template-columns:1fr}
+ .intro{gap:20px;padding-top:30px}
+ .art{min-height:0;height:auto;aspect-ratio:2/1}
+ .feature{gap:18px}
+ .live-board,.board-views iframe{height:380px}
+}

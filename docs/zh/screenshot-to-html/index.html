@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>截图转 HTML 实例｜从一张 PNG 还原可操作的筛选表格</title><meta name="description" content="下载原创参考图，用自己的 Coding Agent 重建页面。在线对比截图和可操作 HTML，并用筛选态及窄屏验收结果复核。">
+<link rel="canonical" href="https://patshin.github.io/pixel-perfect-ui-clone/zh/screenshot-to-html/">
+<link rel="alternate" hreflang="en" href="https://patshin.github.io/pixel-perfect-ui-clone/screenshot-to-html/"><link rel="alternate" hreflang="zh-CN" href="https://patshin.github.io/pixel-perfect-ui-clone/zh/screenshot-to-html/"><link rel="alternate" hreflang="x-default" href="https://patshin.github.io/pixel-perfect-ui-clone/screenshot-to-html/">
+<meta property="og:type" content="website"><meta property="og:title" content="截图转 HTML 实例｜从一张 PNG 还原可操作的筛选表格"><meta property="og:description" content="下载原创参考图，用自己的 Coding Agent 重建页面。在线对比截图和可操作 HTML，并用筛选态及窄屏验收结果复核。"><meta property="og:url" content="https://patshin.github.io/pixel-perfect-ui-clone/zh/screenshot-to-html/">
+<meta property="og:image" content="https://patshin.github.io/pixel-perfect-ui-clone/media/identity/cover.jpg"><meta property="og:image:alt" content="Pixel-Perfect UI Clone。橙色金属、纸张与玻璃组成的界面印版。">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "截图转 HTML 实例｜从一张 PNG 还原可操作的筛选表格", "url": "https://patshin.github.io/pixel-perfect-ui-clone/zh/screenshot-to-html/", "inLanguage": "zh-CN", "description": "下载原创参考图，用自己的 Coding Agent 重建页面。在线对比截图和可操作 HTML，并用筛选态及窄屏验收结果复核。", "image": "https://patshin.github.io/pixel-perfect-ui-clone/media/identity/cover.jpg", "about": {"@type": "SoftwareSourceCode", "name": "Pixel-Perfect UI Clone", "codeRepository": "https://github.com/patshin/pixel-perfect-ui-clone"}, "isPartOf": {"@type": "WebSite", "url": "https://patshin.github.io/pixel-perfect-ui-clone/"}}</script>
+</head>
+<body><div class="wrap"><header><a class="wordmark" href="https://patshin.github.io/pixel-perfect-ui-clone/zh/"><i aria-hidden="true"></i>Pixel-Perfect UI Clone</a><nav><a href="https://patshin.github.io/pixel-perfect-ui-clone/screenshot-to-html/" lang="en">English</a><a href="https://github.com/patshin/pixel-perfect-ui-clone">GitHub ↗</a></nav></header>
+<main><section class="lab-head"><p class="tag">截图转 HTML 实例</p><h1>还原一张<em>物流看板。</em></h1>
+<p>一张原创 PNG，三批货物，两个筛选按钮。先切换原图和成品，再用同一份需求测试你自己的 Agent。</p></section>
+<section class="feature"><div><h2>对照原图与成品</h2><p>切换到「可编辑 HTML」，选择 In transit。表格应保留 NL–2041 和 NL–2052，件数分别为 128 和 84。</p>
+<a download="dispatch-reference.png" href="../../media/examples/dispatch-reference.png">下载参考图 PNG ↓</a><br><a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/cases/dispatch-board/index.html">查看成品源码 ↗</a></div>
+<fieldset class="workbench"><legend>选择视图</legend>
+<input id="original" type="radio" name="mode" checked><label for="original">参考图 PNG</label>
+<input id="built" type="radio" name="mode"><label for="built">可编辑 HTML</label>
+<div class="board-views"><img src="../../media/examples/dispatch-reference.png" alt="物流看板参考图，包含三行货物" width="640" height="384"><iframe title="可操作的物流看板" src="../../cases/dispatch-board/"></iframe></div></fieldset></section>
+<section><h2>交给你的 Agent 复现</h2><p>在空项目中安装 Skill，附上下载的 PNG，然后粘贴下面的需求。把筛选状态的参考图留到实现完成后再打开。</p>
+<pre><code>npx skills add patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone</code></pre><blockquote>使用 pixel-perfect-ui-clone，把附件截图做成可编辑的页面。目标视口 640 × 384，DPR 1。实现 All shipments 和 In transit 两个筛选按钮，切换时更新行数，支持键盘重置。对照原始视口，在 360px 宽度检查横向溢出，交付源码与浏览器报告。</blockquote>
+<p><a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/installation.md">运行环境与安装说明</a></p></section>
+<section><h2>验收第二种状态</h2>
+<p>在有记录的 Linux Chromium 环境中，默认和筛选两种状态在 640 × 384 下均逐一匹配 245,760 个像素。360px 窄屏另验横向溢出和键盘重置。样本采用系统字体，换字体或浏览器后要重新测量。</p>
+<a href="../../media/examples/dispatch-reference-filtered.png">查看预留的筛选态参考图</a> · <a href="../../cases/dispatch-board/result.json">原始测量值</a> · <a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/cases/dispatch-board/verify.mjs">验收脚本</a></section><p><a href="https://github.com/patshin/pixel-perfect-ui-clone/issues/new?template=reconstruction.yml">分享你的复现结果 ↗</a></p></main><footer><span>Pixel-Perfect UI Clone</span><a href="https://github.com/patshin/pixel-perfect-ui-clone/blob/main/LICENSE">MIT</a></footer></div></body></html>

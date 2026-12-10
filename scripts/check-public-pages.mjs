@@ -6,7 +6,7 @@ const site = 'https://patshin.github.io/pixel-perfect-ui-clone/';
 const catalog = 'https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone';
 const version = process.env.GITHUB_SHA || 'manual';
 const versioned = url => url + '?revision=' + version;
-const expected = 'media/examples/dashboard-card.png';
+const expected = 'media/identity/cover.jpg';
 for (let attempt = 0; attempt < 24; attempt++) {
   const response = await fetch(versioned(site),{signal:AbortSignal.timeout(20000)});
   if (response.ok && (await response.text()).includes(expected)) break;
@@ -36,7 +36,25 @@ try {
       await page.locator('a[href="#install"]').click();
       assert.equal(new URL(page.url()).hash,'#install');
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),false);
-      console.log('PUBLIC PAGE PASS',lang,width);
+      assert.equal(await page.locator('meta[property="og:image"]').getAttribute('content'),site+expected);
+      const art = page.locator('.art');
+      await art.evaluate(el => el.decode());
+      assert.ok(await art.evaluate(el => el.naturalWidth >= 640));
+      await page.goto(versioned(url+'screenshot-to-html/'));
+      assert.equal(await page.locator('html').getAttribute('lang'),lang);
+      assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),url+'screenshot-to-html/');
+      const download = page.locator('a[download]');
+      assert.match(await download.getAttribute('href'),/dispatch-reference\.png$/);
+      await page.locator('label[for=built]').click();
+      const board = page.frameLocator('.board-views iframe');
+      await board.getByRole('button',{name:'In transit'}).click();
+      assert.equal(await board.getByRole('status').innerText(),'2 shipments');
+      await board.getByRole('button',{name:'All shipments'}).click();
+      assert.equal(await board.getByRole('status').innerText(),'3 shipments');
+      await page.locator('label[for=original]').click();
+      assert.ok(await page.locator('.board-views img').isVisible());
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth),false);
+      console.log('PUBLIC PAGE AND TUTORIAL PASS',lang,width);
       await page.close();
     }
   }

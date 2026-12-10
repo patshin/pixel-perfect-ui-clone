@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['docs/index.html', 'docs/zh/index.html', 'docs/site.css', '.github/workflows/verify-public-pages.yml', 'scripts/check-public-pages.mjs']
+    paths: ['docs/index.html', 'docs/zh/index.html', 'docs/site.css', 'docs/**/screenshot-to-html/**', 'docs/screenshot-to-html/**', 'docs/media/identity/**', '.github/workflows/verify-public-pages.yml', 'scripts/check-public-pages.mjs']
 permissions:
   contents: read
 jobs:

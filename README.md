@@ -1,36 +1,22 @@
-# Pixel-Perfect UI Clone — screenshot to verified HTML/CSS
+[![Pixel-Perfect UI Clone. Orange, paper and glass interface plates.](docs/media/identity/cover.jpg)](https://patshin.github.io/pixel-perfect-ui-clone/)
 
-Rebuild a screenshot or exported mockup as editable frontend code. Give your coding agent an image and a project. Get a working page plus a local Playwright report on its layout, exact values, filters and tooltips.
+# Pixel-Perfect UI Clone — screenshot to code for coding agents
 
-[Live demo and browser evidence](https://patshin.github.io/pixel-perfect-ui-clone/) · [Install on skills.sh](https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone) · [简体中文](README.zh-CN.md) · [MIT](LICENSE)
+Give your coding agent a screenshot or exported mockup. It builds a working frontend, or adjusts the components in your existing app. A local browser compares the result with the reference and checks what happens when someone clicks, filters or changes the viewport.
+
+[Try the interactive example](https://patshin.github.io/pixel-perfect-ui-clone/screenshot-to-html/) · [Install on skills.sh](https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone) · [简体中文](README.zh-CN.md) · [MIT](LICENSE)
 
 ```bash
 npx skills add patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone
 ```
 
-Run this in a project, select your agent, then attach a screenshot you own or can reproduce:
+> Match the attached screenshot in this project. Keep the existing components and data flow. Render it at the reference viewport, exercise the controls and show me what still differs.
 
-> Match this screenshot in the current app. Preserve numbers, units, filters and chart tooltips. Render it at the reference viewport, fix visible drift and show me what still differs.
+## Try it on one screenshot
 
-## A dashboard can look right and still be wrong
+Start with a three-row dispatch board. Switch between the reference PNG and real HTML, filter the table and inspect the code. The tutorial includes the original image, the exact prompt and a second state to check after implementation.
 
-[![Browser captures. The reference shows 1.44% and the broken page shows 14.40%. The recorded full-image match is 99.27%.](docs/media/examples/dashboard-card.png)](https://patshin.github.io/pixel-perfect-ui-clone/#case)
-
-The reference rate is **1.44%**. The broken dashboard shows **14.40%**. Yet its whole-page pixel match is **99.27%** and even its KPI region matches **99.12%**. Independent text and business checks reject the result. The table region also fails at **97.30%**.
-
-[Compare the working fixtures](https://patshin.github.io/pixel-perfect-ui-clone/#case) · [See the 3,946-pixel difference explained](docs/cases/wrong-decimal/) · [Inspect the raw numbers](docs/cases/wrong-decimal/result.json)
-
-## Try a screenshot-to-code example
-
-An agent rebuilt an original dispatch board from a single screenshot, without the source or the second-state reference. Select **In transit** to keep two shipments, then **All shipments** to restore three. The implementation is editable HTML with real buttons and a semantic table.
-
-| Measured on Chromium 158 | Result |
-| --- | --- |
-| Default, 640 × 384 | 0 differing pixels out of 245,760 |
-| Filtered, same viewport, reference withheld during implementation | 0 differing pixels out of 245,760 |
-| Narrow layout, 360 CSS px | No horizontal overflow. Filtering and keyboard reset passed. |
-
-This is a single small, flat-color example using system fonts. Its scores apply to these captures. [Try the board](https://patshin.github.io/pixel-perfect-ui-clone/cases/dispatch-board/) · [View both implementations and reproduce](docs/cases/dispatch-board/) · [Measurements](docs/cases/dispatch-board/result.json)
+[Open the tutorial](https://patshin.github.io/pixel-perfect-ui-clone/screenshot-to-html/) · [Download the reference PNG](https://patshin.github.io/pixel-perfect-ui-clone/media/examples/dispatch-reference.png) · [Inspect the measured result](docs/cases/dispatch-board/result.json)
 
 ## When to use this skill
 
@@ -56,3 +42,7 @@ node docs/cases/dispatch-board/verify.mjs
 The Linux suite passed 50 contract checks, 12 image-tool checks and 17 real Chromium cases. Default acceptance gates are ≥98% whole-image match, ≥99% in critical regions, ≤2 CSS px of key geometry error and passing applicable content and behavior checks. The host agent has its own data policy.
 
 [Installation and troubleshooting](docs/installation.md) · [Test scope](docs/verification.md) · [Public install receipt](docs/publication-check.json) · [Privacy](docs/privacy.md) · [FAQ](docs/faq.md) · [Agent instructions](skills/pixel-perfect-ui-clone/SKILL.md) · [Contribute a case](CONTRIBUTING.md) · [Credits](docs/credits.md)
+
+## How the browser checks catch mistakes
+
+One synthetic dashboard still matched 99.27% of its reference pixels after a displayed rate changed from 1.44% to 14.40%. A named business assertion and an exact-text check both rejected it. [Reproduce the case](docs/cases/wrong-decimal/)

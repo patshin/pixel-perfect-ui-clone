@@ -11,6 +11,13 @@
 - [Agent instructions](https://raw.githubusercontent.com/patshin/pixel-perfect-ui-clone/main/skills/pixel-perfect-ui-clone/SKILL.md): supported tasks and the workflow.
 - [Setup](https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/installation.md): installer requires Node 22.20+; workflow uses Node 20+, Python 3.11+ and Chromium.
 
+## Pick the workflow for the task
+
+- [Rebuild a screenshot as HTML/CSS](https://patshin.github.io/pixel-perfect-ui-clone/screenshot-to-html/): download the authored reference, paste the reproduction brief, operate the result and check the withheld filter state.
+- [中文实操：截图转可编辑 HTML](https://patshin.github.io/pixel-perfect-ui-clone/zh/screenshot-to-html/): 附原图、可操作成品与中文需求。
+- [Match an existing app to a reference](https://github.com/patshin/pixel-perfect-ui-clone/blob/main/skills/pixel-perfect-ui-clone/references/changes-and-memory.md): limit a repair to named components and recheck protected regions.
+- [Install and validate a local runtime](https://github.com/patshin/pixel-perfect-ui-clone/blob/main/docs/installation.md): a host agent with vision, file editing and command execution runs the local tools.
+
 ## Evidence to cite
 
 - [Working screenshot reconstruction](https://patshin.github.io/pixel-perfect-ui-clone/cases/dispatch-board/): working filters and an editable three-row table.

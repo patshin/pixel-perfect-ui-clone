@@ -37,3 +37,7 @@ PixelClone-Skill had no root license in the revision originally reviewed, so its
 Public fixtures must use original synthetic data or assets with explicit redistribution rights. Identify the source of each reference and the method used to produce comparison images. Keep customer screenshots, business data, project-local memory, and private fonts out of public examples.
 
 A font found on a developer's computer is a rendering candidate, not permission to redistribute the font. A screenshot generated from a canonical fixture demonstrates the test instrument; it does not establish performance on unfamiliar designs.
+
+## Project artwork
+
+The orange registration-plate illustration is original AI-generated campaign artwork. The project cover combines it with separately typeset lettering. The interactive tutorial and verification examples use actual browser-rendered interfaces.

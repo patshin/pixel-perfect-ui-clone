@@ -697,7 +697,7 @@
   },
   "sourceManifest": {
     ".gitignore": "007c021a6e07ed9aa52568e9e45578d68b5468f72457e192f5d97056e0caac6f",
-    "SKILL.md": "2678113e955bedcc8be18a890ca9299f16336f6989cd3d2e15eea2c0c1211b2c",
+    "SKILL.md": "fb23602f84a0a5635b40ea437265a8654fde0fc83eaba2f1d167c46495912e67",
     "agents/openai.yaml": "661eb2448bd85fbf65dd993c1048d584f161b6d392fcddf30bcb34b061afd40b",
     "assets/blueprint.example.json": "52c808eb546a64a87c47152016c2d2660c12833b419a0825977c025af78240d5",
     "assets/config.example.json": "515143fa9eb479689c266eac6c71ca0cd10c8014eb5ae0c90a3ecde46e870b8b",

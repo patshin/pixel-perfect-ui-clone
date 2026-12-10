@@ -5,7 +5,7 @@
   "repository": {
     "name": "pixel-perfect-ui-clone",
     "canonicalUrl": "https://github.com/patshin/pixel-perfect-ui-clone",
-    "homepage": "https://www.skills.sh/patshin/pixel-perfect-ui-clone/pixel-perfect-ui-clone",
+    "homepage": "https://patshin.github.io/pixel-perfect-ui-clone/",
     "license": {
       "status": "selected_by_owner",
       "spdxIdentifier": "MIT",
@@ -15,7 +15,7 @@
     "owner": "patshin"
   },
   "github": {
-    "description": "Screenshot to editable HTML/CSS for coding agents. Rebuild a design or fix visual drift in an existing frontend. Playwright checks layout, exact numbers and interactions. Reproduce the dashboard bug that still matched 99.27% of pixels.",
+    "description": "Screenshot to code for coding agents. Turn a UI screenshot or exported design into editable HTML/CSS, or match an existing frontend to a reference. Verify layout, text and interactions locally with Playwright and Pixelmatch.",
     "topics": [
       "agent-skills",
       "chinese-ui",
@@ -58,7 +58,10 @@
     "caseStudies": [
       "docs/cases/dispatch-board/README.md",
       "docs/cases/wrong-decimal/README.md"
-    ]
+    ],
+    "cover": "docs/media/identity/cover.jpg",
+    "tutorial": "https://patshin.github.io/pixel-perfect-ui-clone/screenshot-to-html/",
+    "tutorialZh": "https://patshin.github.io/pixel-perfect-ui-clone/zh/screenshot-to-html/"
   },
   "discovery": {
     "evaluationSet": "docs/discovery-eval.json",

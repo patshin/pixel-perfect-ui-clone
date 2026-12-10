@@ -9,6 +9,14 @@ On December 9, 2026 the public repository started at **0 stars**. Reaching **100
 | Days 15–21 | With each community’s permission, share its most relevant case in the local language. Start with frontend testing, coding-agent workflows and data-heavy UI. | Compare qualified visits and successful reproductions by channel. |
 | Days 22–30 | Ship the most commonly reproduced fix. Repeat the original search panel and publish the before/after readout. | Report net stars, visits by consistent date window, independent installs and repeat use separately. |
 
+## December 10 discovery experiment
+
+The GitHub cover now introduces the tool to a first-time visitor. Both language editions link directly to an interactive screenshot-to-HTML tutorial with a downloadable input, editable output and a held-out state. Each tutorial can be shared independently. The decimal regression remains a technical case study.
+
+Before publishing this edition, the exact-name query returned the project first out of two skills.sh results. Four non-branded queries returned 100 entries each and none contained this repository. The [raw query baseline](discovery-eval.json) records the phrases, result counts, lookup URLs and timestamp. Re-run the same four queries before attributing any change to the release.
+
+For week one, give an independent developer the PNG and brief, and ask them to try their own agent. Count only voluntary reports that identify a host and an actual outcome. Compare the tutorial and installation guide as entry points using available GitHub referrals. First validate repeatable use, then share the strongest independently reproduced case.
+
 ## Baseline
 
 Five unbranded queries in English and Chinese returned no links to this project on December 9. The [question panel](discovery-eval.json) contains the exact queries. One separate blinded six-tool routing session selected the skill on 14/14 positive cases, triggered on 0/11 negative cases, and requested clarification on 5/5 ambiguous cases. All 30 were shuffled in one fresh session. Public retrieval, installed-agent selection and recommendation by other models require separate measurements. No A/B baseline was run.
