@@ -100,3 +100,9 @@ No measured 100× improvement, average reconstruction accuracy, broad client com
 ## Source provenance
 
 All 34 original source files were recovered and matched the historical SHA-256 manifest. This release clarifies permission to reproduce a reference, uses fictional company labels in the test fixtures, and fixes the fixture's chart hover. The verification record contains updated hashes for the tested release files.
+
+## Blurred input measurements
+
+The [new release](cases/blurred-reference/README.md) includes 144 straight-edge measurements, four invalid-geometry controls, local Chromium text-readback challenges and one independent pair of editable HTML reconstructions. Each version received the degraded image and the same calibrated alternatives. The hidden clean PNG was reserved for scoring. [Geometry and ambiguity results](cases/blurred-reference/diagnostics.json) · [Clean-page results](cases/blurred-reference/page-results.json) · [Public installation and rerun](https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48508717954)
+
+The hosted runner used Google Chrome 158.0.8127.88. Its original HTML reproduced 98.1015% of the captured Chromium 158.0.8127.0 PNG exactly. The prior and revised reconstructions reproduced 96.7095% and 98.1015%, respectively. These results quantify the environment difference as well as the implementation difference.

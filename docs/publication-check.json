@@ -1,7 +1,7 @@
 {
   "state": "public_release_verified",
   "historicalSourceFilesVerified": 34,
-  "releaseSourceFilesHashed": 34,
+  "releaseSourceFilesHashed": 36,
   "license": "MIT",
   "bilingualReadmes": true,
   "topicsConfiguredInManifest": 20,
@@ -37,10 +37,10 @@
     "scope": "Initial public installation verified on the commit listed below."
   },
   "currentPublicInstallation": {
-    "sourceCommit": "0660100077e2e84d8c5528cd113fa6e053482073",
-    "workflowRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48502541855",
+    "sourceCommit": "1b37d5fabcc95ae64365a43da1ccdb9bf6f6a41d",
+    "workflowRun": "https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48508717954",
     "agent": "codex",
-    "filesMatchedBySHA256": 34,
+    "filesMatchedBySHA256": 36,
     "contractChecks": 50,
     "imageToolChecks": 12,
     "chromiumCases": 17,
@@ -49,7 +49,20 @@
     "dispatchFilteredPercent": 100,
     "environment": "GitHub-hosted Ubuntu 24.04; anonymous public CLI installation",
     "captureRuntime": "158.0.8127.88",
-    "cjkFont": "Noto Sans CJK SC"
+    "cjkFont": "Noto Sans CJK SC",
+    "blurInstance": {
+      "geometryAndReadback": "docs/cases/blurred-reference/diagnostics.json",
+      "cleanPageHoldout": "docs/cases/blurred-reference/page-results.json",
+      "caseCountForIndependentPageBuilds": 1,
+      "hostedCleanPageReadback": {
+        "chrome": "158.0.8127.88",
+        "comparison": "each HTML against the frozen PNG captured in Chromium 158.0.8127.0",
+        "metric": "exactRgbaMatchPercent",
+        "originalHtml": 98.10151515151514,
+        "previousWorkflow": 96.70946969696969,
+        "revisedWorkflow": 98.10151515151514
+      }
+    }
   },
   "publicDiscoverability": {
     "site": "https://patshin.github.io/pixel-perfect-ui-clone/",
