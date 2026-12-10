@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>站点运营</title>
+<style>
+:root {
+  --ink: #1e2a2f;
+  --accent: #4b677d;
+  --rule: #bac5c2;
+  color: var(--ink);
+  font-family: "Noto Sans CJK SC","Microsoft YaHei",sans-serif;
+  background: #f5f6f2;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { margin: 0 auto; padding: 24px 40px 20px; }
+header { height: 42px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+h1,h2,p,dl,dd { margin: 0; }
+h1 { font-size: 29px; letter-spacing: .6px; line-height: 42px; font-weight: 700; }
+time,th { font-size: 13px; }
+td { font-size: 14px; }
+.summary,.trend,.detail { background: white; }
+.summary {
+  border-top: 3px solid var(--accent);
+  padding: 12px 18px;
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  height: 85px;
+}
+dt { color: #536775; font-size: 12px; letter-spacing:.6px; line-height: 20px; }
+dd { margin-top: 1px; font: bold 27px/34px Arial,sans-serif; color: var(--accent); }
+.trend { margin-top: 16px; height: 184px; padding: 12px 18px; }
+h2 { font-size: 17px; line-height: 26px; font-weight: 700; }
+svg { display: block; width: 100%; height: 128px; margin-top: 4px; overflow:visible; }
+svg text { fill:var(--ink); font:13px Arial,sans-serif; text-anchor:end; }
+.detail { margin-top: 12px; padding: 12px 18px; }
+table { width:100%; border-collapse:separate; border-spacing:0; table-layout:fixed; margin-top:6px; }
+th,td { padding:0 10px; text-align:left; font-weight:400; }
+th:nth-child(n+3),td:nth-child(n+3) { text-align:right; }
+thead tr { height:26px; background:#e9eeec; }
+tbody tr { height:34px; }
+td:nth-child(n+3) { font-size: 13.5px; letter-spacing:.25px; }
+tbody td { box-shadow: inset 0 -1px 0 var(--rule); }
+tbody tr:nth-child(even) { background:#f9faf8; }
+[contenteditable]:focus { outline: 1px dotted #708591; outline-offset:1px; }
+@media(max-width:700px) {
+  main { padding-left: 18px; padding-right:18px; }
+  th,td { padding-left:4px; padding-right:4px; }
+}
+</style>
+</head>
+<body><main>
+<header><h1 contenteditable="true">站点运营</h1><time datetime="2026-11-21" contenteditable="true">2026 / 11 / 21</time></header>
+<dl class="summary">
+ <div><dt contenteditable="true">已处理（万件）</dt><dd contenteditable="true">38.5</dd></div>
+ <div><dt contenteditable="true">较上月</dt><dd contenteditable="true">+2.16%</dd></div>
+ <div><dt contenteditable="true">在途占比</dt><dd contenteditable="true">26.3%</dd></div>
+</dl>
+<section class="trend" aria-labelledby="trend-title">
+<h2 id="trend-title" contenteditable="true">北区枢纽</h2>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="trend-title" viewBox="0 0 1028 128" preserveAspectRatio="none">
+ <g id="grid"></g><polyline id="series" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>
+</section>
+<section class="detail" aria-labelledby="detail-title">
+<h2 id="detail-title" contenteditable="true">作业明细</h2>
+<table><thead><tr><th>站点</th><th>状态</th><th>运单数</th><th>异常率</th><th>更新时间</th></tr></thead>
+<tbody>
+<tr><td>淞南站</td><td>在途</td><td>177</td><td>1.09%</td><td>15:25</td></tr>
+<tr><td>北苑站</td><td>已到达</td><td>194</td><td>1.18%</td><td>16:25</td></tr>
+<tr><td>东港站</td><td>待发运</td><td>211</td><td>1.27%</td><td>17:25</td></tr>
+<tr><td>南岭站</td><td>在途</td><td>228</td><td>1.36%</td><td>18:25</td></tr>
+<tr><td>河西站</td><td>已到达</td><td>245</td><td>1.45%</td><td>19:25</td></tr>
+<tr><td>城东站</td><td>待发运</td><td>262</td><td>1.54%</td><td>20:25</td></tr>
+<tr><td>临江站</td><td>在途</td><td>279</td><td>1.63%</td><td>21:25</td></tr>
+<tr><td>新桥站</td><td>已到达</td><td>296</td><td>1.72%</td><td>22:25</td></tr>
+</tbody></table></section>
+</main><script>
+const svgNamespace = 'http://www.w3.org/2000/svg';
+const chart = {
+  ticks: [0,23,46,69,92],
+  // Point positions recovered from the thumbnail, in plot coordinates.
+  samples: [[0,13],[118.5,39],[242,30],[385.5,56],[524,50],[683.5,74],[810,58],[988,86]]
+};
+function addSvgElement(tag, attributes) {
+  const node = document.createElementNS(svgNamespace,tag);
+  for (const [key,value] of Object.entries(attributes)) node.setAttribute(key,value);
+  document.getElementById('grid').appendChild(node);
+  return node;
+}
+for (const tick of chart.ticks) {
+  const y = 109 - tick;
+  addSvgElement('line',{x1:32,x2:1020,y1:y+.5,y2:y+.5,stroke:'#bdc6c6'});
+  addSvgElement('text',{x:26,y:y+4}).textContent = tick;
+}
+document.getElementById('series').setAttribute('points',chart.samples.map(([x,value]) => [32+x,109-value].join(',')).join(' '));
+for(const cell of document.querySelectorAll('th,td')) cell.contentEditable = 'true';
+</script></body></html>

@@ -103,6 +103,10 @@ All 34 original source files were recovered and matched the historical SHA-256 m
 
 ## Blurred input measurements
 
-The [new release](cases/blurred-reference/README.md) includes 144 straight-edge measurements, four invalid-geometry controls, local Chromium text-readback challenges and one independent pair of editable HTML reconstructions. Each version received the degraded image and the same calibrated alternatives. The hidden clean PNG was reserved for scoring. [Geometry and ambiguity results](cases/blurred-reference/diagnostics.json) · [Clean-page results](cases/blurred-reference/page-results.json) · [Public installation and rerun](https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48508717954)
+The [blurred-reference benchmark](cases/blurred-reference/README.md) includes 144 straight-edge measurements, four invalid-geometry controls, local Chromium text-readback challenges and one independent pair of editable HTML reconstructions. Each version received the degraded image and the same calibrated alternatives. The hidden clean PNG was reserved for scoring. [Geometry and ambiguity results](cases/blurred-reference/diagnostics.json) · [Clean-page results](cases/blurred-reference/page-results.json) · [Public installation and rerun](https://github.com/patshin/pixel-perfect-ui-clone/actions/runs/48508717954)
 
 The hosted runner used Google Chrome 158.0.8127.88. Its original HTML reproduced 98.1015% of the captured Chromium 158.0.8127.0 PNG exactly. The prior and revised reconstructions reproduced 96.7095% and 98.1015%, respectively. These results quantify the environment difference as well as the implementation difference.
+
+## Native images, messaging thumbnails and photographed iPads
+
+Four held-out Chromium dashboard pages were tested at native resolution and after two actual Matrix thumbnail transfers. The case also records an independently published native iPad Safari screenshot, three physical iPad displays, and a full-page HTML reconstruction from one received thumbnail. The [benchmark](cases/native-chat-tablet/README.md) includes source provenance, unanswered fields and regional measurements. [中文测试报告](cases/native-chat-tablet/README.zh-CN.md)

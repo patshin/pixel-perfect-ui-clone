@@ -1,0 +1,2075 @@
+[
+  {
+    "page": "page-03",
+    "kind": "native",
+    "sha256": "82fab5eefc207fef38d3a0ef24f541b7ed44f84c4db027cc4969c290071e9967",
+    "fields": [
+      {
+        "id": "name",
+        "kind": "text",
+        "truth": "运输时效",
+        "before": "运输时效",
+        "after": "运输时效",
+        "status": "agreement"
+      },
+      {
+        "id": "route",
+        "kind": "text",
+        "truth": "西区联运",
+        "before": "西区联运",
+        "after": "西区联运",
+        "status": "agreement"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "truth": "履约明细",
+        "before": "履约明细",
+        "after": "履约明细",
+        "status": "agreement"
+      },
+      {
+        "id": "volume",
+        "kind": "number",
+        "truth": "31.6",
+        "before": "31.6",
+        "after": "31.6",
+        "status": "agreement"
+      },
+      {
+        "id": "rate",
+        "kind": "number",
+        "truth": "-0.73%",
+        "before": "-0.73%",
+        "after": "-0.73%",
+        "status": "agreement"
+      },
+      {
+        "id": "share",
+        "kind": "number",
+        "truth": "17.4%",
+        "before": "17.4%",
+        "after": "17.4%",
+        "status": "agreement"
+      },
+      {
+        "id": "tick0",
+        "kind": "number",
+        "truth": "88",
+        "before": "88",
+        "after": "88",
+        "status": "agreement"
+      },
+      {
+        "id": "tick1",
+        "kind": "number",
+        "truth": "66",
+        "before": "66",
+        "after": "66",
+        "status": "agreement"
+      },
+      {
+        "id": "tick2",
+        "kind": "number",
+        "truth": "44",
+        "before": "44",
+        "after": "44",
+        "status": "agreement"
+      },
+      {
+        "id": "tick3",
+        "kind": "number",
+        "truth": "22",
+        "before": "22",
+        "after": "22",
+        "status": "agreement"
+      },
+      {
+        "id": "tick4",
+        "kind": "number",
+        "truth": "0",
+        "before": "oO",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "row-name",
+        "kind": "text",
+        "truth": "新桥站",
+        "before": "新桥站",
+        "after": "新桥站",
+        "status": "agreement"
+      },
+      {
+        "id": "row-rate",
+        "kind": "number",
+        "truth": "1.24%",
+        "before": "1.24%",
+        "after": "1.24%",
+        "status": "agreement"
+      }
+    ],
+    "grids": [
+      {
+        "id": "table",
+        "truth": [
+          480.640625,
+          512.640625,
+          544.640625,
+          576.640625,
+          608.640625,
+          640.640625,
+          672.640625,
+          704.640625
+        ],
+        "before": [
+          480.0,
+          513.0,
+          544.0,
+          577.0,
+          608.0,
+          641.0,
+          672.0,
+          705.0
+        ],
+        "after": [
+          480.5,
+          512.5,
+          544.5,
+          576.5,
+          608.5,
+          640.5,
+          672.5,
+          704.5
+        ],
+        "status": "regular_grid"
+      },
+      {
+        "id": "chart",
+        "truth": [
+          242.640625,
+          265.640625,
+          288.640625,
+          311.640625,
+          334.640625
+        ],
+        "before": [
+          242.0,
+          265.0,
+          288.0,
+          312.0,
+          334.0
+        ],
+        "after": [
+          242.5,
+          265.5,
+          288.5,
+          311.5,
+          334.5
+        ],
+        "status": "regular_grid"
+      }
+    ]
+  },
+  {
+    "page": "page-03",
+    "kind": "800",
+    "sha256": "3084c832722f6c298245b239855b98762c2b5ffa1efa828ed04389c39778e7fc",
+    "fields": [
+      {
+        "id": "name",
+        "kind": "text",
+        "truth": "运输时效",
+        "before": "运输时效",
+        "after": "运输时效",
+        "status": "agreement"
+      },
+      {
+        "id": "route",
+        "kind": "text",
+        "truth": "西区联运",
+        "before": "西区联运",
+        "after": "西区联运",
+        "status": "agreement"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "truth": "履约明细",
+        "before": "属约明细",
+        "after": "履约明细",
+        "status": "agreement"
+      },
+      {
+        "id": "volume",
+        "kind": "number",
+        "truth": "31.6",
+        "before": "31.6",
+        "after": "31.6",
+        "status": "agreement"
+      },
+      {
+        "id": "rate",
+        "kind": "number",
+        "truth": "-0.73%",
+        "before": "-0.73%",
+        "after": "-0.73%",
+        "status": "agreement"
+      },
+      {
+        "id": "share",
+        "kind": "number",
+        "truth": "17.4%",
+        "before": "17.4%",
+        "after": "17.4%",
+        "status": "agreement"
+      },
+      {
+        "id": "tick0",
+        "kind": "number",
+        "truth": "88",
+        "before": "88",
+        "after": "88",
+        "status": "agreement"
+      },
+      {
+        "id": "tick1",
+        "kind": "number",
+        "truth": "66",
+        "before": "",
+        "after": "66",
+        "status": "agreement"
+      },
+      {
+        "id": "tick2",
+        "kind": "number",
+        "truth": "44",
+        "before": "",
+        "after": "44",
+        "status": "agreement"
+      },
+      {
+        "id": "tick3",
+        "kind": "number",
+        "truth": "22",
+        "before": "22",
+        "after": "22",
+        "status": "agreement"
+      },
+      {
+        "id": "tick4",
+        "kind": "number",
+        "truth": "0",
+        "before": "o",
+        "after": "0",
+        "status": "agreement"
+      },
+      {
+        "id": "row-name",
+        "kind": "text",
+        "truth": "新桥站",
+        "before": "新桥站",
+        "after": "新桥站",
+        "status": "agreement"
+      },
+      {
+        "id": "row-rate",
+        "kind": "number",
+        "truth": "1.24%",
+        "before": "1.24%",
+        "after": "1.24%",
+        "status": "agreement"
+      }
+    ],
+    "grids": [
+      {
+        "id": "table",
+        "truth": [
+          480.640625,
+          512.640625,
+          544.640625,
+          576.640625,
+          608.640625,
+          640.640625,
+          672.640625,
+          704.640625
+        ],
+        "before": [
+          479.8181818181818,
+          511.1106719367589,
+          543.893280632411,
+          575.1857707509881,
+          609.4584980237154,
+          639.2608695652174,
+          673.5335968379446,
+          703.3359683794466
+        ],
+        "after": [
+          480.5632411067193,
+          512.421976284585,
+          544.6383399209486,
+          576.3869553359683,
+          608.7134387351779,
+          640.3784584980236,
+          672.6869114624506,
+          704.366385375494
+        ],
+        "status": "regular_grid"
+      },
+      {
+        "id": "chart",
+        "truth": [
+          242.640625,
+          265.640625,
+          288.640625,
+          311.640625,
+          334.640625
+        ],
+        "before": [
+          241.399209486166,
+          266.7312252964427,
+          287.59288537549406,
+          312.92490118577075,
+          335.2766798418972
+        ],
+        "after": [
+          242.44229249011855,
+          265.5391304347826,
+          288.4647537549407,
+          311.5207624505929,
+          334.5316205533597
+        ],
+        "status": "regular_grid"
+      }
+    ]
+  },
+  {
+    "page": "page-03",
+    "kind": "480",
+    "sha256": "a2cf993b0a36989b985a22aa62d73ca6b890311cb144e107d107ecf56b985a38",
+    "fields": [
+      {
+        "id": "name",
+        "kind": "text",
+        "truth": "运输时效",
+        "before": "运输时效",
+        "after": "运输时效",
+        "status": "agreement"
+      },
+      {
+        "id": "route",
+        "kind": "text",
+        "truth": "西区联运",
+        "before": "枯区联适",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "truth": "履约明细",
+        "before": "anne",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "volume",
+        "kind": "number",
+        "truth": "31.6",
+        "before": "31.6",
+        "after": "31.6",
+        "status": "agreement"
+      },
+      {
+        "id": "rate",
+        "kind": "number",
+        "truth": "-0.73%",
+        "before": "0.73%",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "share",
+        "kind": "number",
+        "truth": "17.4%",
+        "before": "17.4%",
+        "after": "17.4%",
+        "status": "agreement"
+      },
+      {
+        "id": "tick0",
+        "kind": "number",
+        "truth": "88",
+        "before": "oe",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "tick1",
+        "kind": "number",
+        "truth": "66",
+        "before": "“",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "tick2",
+        "kind": "number",
+        "truth": "44",
+        "before": "“a",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "tick3",
+        "kind": "number",
+        "truth": "22",
+        "before": "2",
+        "after": "2",
+        "status": "agreement"
+      },
+      {
+        "id": "tick4",
+        "kind": "number",
+        "truth": "0",
+        "before": "e",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "row-name",
+        "kind": "text",
+        "truth": "新桥站",
+        "before": "nee",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "row-rate",
+        "kind": "number",
+        "truth": "1.24%",
+        "before": "La",
+        "after": null,
+        "status": "review"
+      }
+    ],
+    "grids": [
+      {
+        "id": "table",
+        "truth": [
+          480.640625,
+          512.640625,
+          544.640625,
+          576.640625,
+          608.640625,
+          640.640625,
+          672.640625,
+          704.640625
+        ],
+        "before": [
+          482.7590759075908,
+          510.13201320132015,
+          542.4818481848184,
+          574.8316831683169,
+          607.1815181518152,
+          642.019801980198,
+          674.3696369636964,
+          706.7194719471947
+        ],
+        "after": [
+          480.8449610561056,
+          512.1419333333333,
+          544.614697689769,
+          576.0759075907591,
+          608.4257425742575,
+          640.499110891089,
+          673.1254125412541,
+          704.3596759075907
+        ],
+        "status": "regular_grid"
+      },
+      {
+        "id": "chart",
+        "truth": [
+          242.640625,
+          265.640625,
+          288.640625,
+          311.640625,
+          334.640625
+        ],
+        "before": [
+          243.86798679867988,
+          263.77557755775575,
+          281.19471947194717,
+          313.54455445544556,
+          335.94059405940595
+        ],
+        "after": [
+          242.62376237623764,
+          265.4488105610561,
+          288.49408646864686,
+          311.49755643564356,
+          334.6963696369637
+        ],
+        "status": "regular_grid"
+      }
+    ]
+  },
+  {
+    "page": "page-04",
+    "kind": "native",
+    "sha256": "10c82f7333f5ce74f607162aa0994efbd750171c35a78dd6d7f6ebe255df3719",
+    "fields": [
+      {
+        "id": "name",
+        "kind": "text",
+        "truth": "站点运营",
+        "before": "站点运营",
+        "after": "站点运营",
+        "status": "agreement"
+      },
+      {
+        "id": "route",
+        "kind": "text",
+        "truth": "北区枢纽",
+        "before": "北区枢纽",
+        "after": "北区枢纽",
+        "status": "agreement"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "truth": "作业明细",
+        "before": "作业明细",
+        "after": "作业明细",
+        "status": "agreement"
+      },
+      {
+        "id": "volume",
+        "kind": "number",
+        "truth": "38.5",
+        "before": "38.5",
+        "after": "38.5",
+        "status": "agreement"
+      },
+      {
+        "id": "rate",
+        "kind": "number",
+        "truth": "+2.16%",
+        "before": "+2.16%",
+        "after": "+2.16%",
+        "status": "agreement"
+      },
+      {
+        "id": "share",
+        "kind": "number",
+        "truth": "26.3%",
+        "before": "26.3%",
+        "after": "26.3%",
+        "status": "agreement"
+      },
+      {
+        "id": "tick0",
+        "kind": "number",
+        "truth": "92",
+        "before": "92",
+        "after": "92",
+        "status": "agreement"
+      },
+      {
+        "id": "tick1",
+        "kind": "number",
+        "truth": "69",
+        "before": "69",
+        "after": "69",
+        "status": "agreement"
+      },
+      {
+        "id": "tick2",
+        "kind": "number",
+        "truth": "46",
+        "before": "46",
+        "after": "46",
+        "status": "agreement"
+      },
+      {
+        "id": "tick3",
+        "kind": "number",
+        "truth": "23",
+        "before": "23",
+        "after": "23",
+        "status": "agreement"
+      },
+      {
+        "id": "tick4",
+        "kind": "number",
+        "truth": "0",
+        "before": "oO",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "row-name",
+        "kind": "text",
+        "truth": "新桥站",
+        "before": "新桥站",
+        "after": "新桥站",
+        "status": "agreement"
+      },
+      {
+        "id": "row-rate",
+        "kind": "number",
+        "truth": "1.27%",
+        "before": "1.27%",
+        "after": "1.27%",
+        "status": "agreement"
+      }
+    ],
+    "grids": [
+      {
+        "id": "table",
+        "truth": [
+          482.640625,
+          516.640625,
+          550.640625,
+          584.640625,
+          618.640625,
+          652.640625,
+          686.640625,
+          720.640625
+        ],
+        "before": [
+          482.0,
+          517.0,
+          550.0,
+          585.0,
+          618.0,
+          653.0,
+          686.0,
+          721.0
+        ],
+        "after": [
+          482.5,
+          516.5,
+          550.5,
+          584.5,
+          618.5,
+          652.5,
+          686.5,
+          720.5
+        ],
+        "status": "regular_grid"
+      },
+      {
+        "id": "chart",
+        "truth": [
+          242.640625,
+          265.640625,
+          288.640625,
+          311.640625,
+          334.640625
+        ],
+        "before": [
+          242.0,
+          265.0,
+          289.0,
+          312.0,
+          334.0
+        ],
+        "after": [
+          242.5,
+          265.5,
+          288.5,
+          311.5,
+          334.5
+        ],
+        "status": "regular_grid"
+      }
+    ]
+  },
+  {
+    "page": "page-04",
+    "kind": "800",
+    "sha256": "0b419a4ee477d4aca95ceca3c802ebd10b8b0bceaea169ce5a8b42264b1adeb9",
+    "fields": [
+      {
+        "id": "name",
+        "kind": "text",
+        "truth": "站点运营",
+        "before": "站点运营",
+        "after": "站点运营",
+        "status": "agreement"
+      },
+      {
+        "id": "route",
+        "kind": "text",
+        "truth": "北区枢纽",
+        "before": "北区枢纽",
+        "after": "北区枢纽",
+        "status": "agreement"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "truth": "作业明细",
+        "before": "作业明细",
+        "after": "作业明细",
+        "status": "agreement"
+      },
+      {
+        "id": "volume",
+        "kind": "number",
+        "truth": "38.5",
+        "before": "38.5",
+        "after": "38.5",
+        "status": "agreement"
+      },
+      {
+        "id": "rate",
+        "kind": "number",
+        "truth": "+2.16%",
+        "before": "+2.16%",
+        "after": "+2.16%",
+        "status": "agreement"
+      },
+      {
+        "id": "share",
+        "kind": "number",
+        "truth": "26.3%",
+        "before": "26.3%",
+        "after": "26.3%",
+        "status": "agreement"
+      },
+      {
+        "id": "tick0",
+        "kind": "number",
+        "truth": "92",
+        "before": "92",
+        "after": "92",
+        "status": "agreement"
+      },
+      {
+        "id": "tick1",
+        "kind": "number",
+        "truth": "69",
+        "before": "69",
+        "after": "69",
+        "status": "agreement"
+      },
+      {
+        "id": "tick2",
+        "kind": "number",
+        "truth": "46",
+        "before": "46",
+        "after": "46",
+        "status": "agreement"
+      },
+      {
+        "id": "tick3",
+        "kind": "number",
+        "truth": "23",
+        "before": "23",
+        "after": "23",
+        "status": "agreement"
+      },
+      {
+        "id": "tick4",
+        "kind": "number",
+        "truth": "0",
+        "before": "°",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "row-name",
+        "kind": "text",
+        "truth": "新桥站",
+        "before": "新桥站",
+        "after": "新桥站",
+        "status": "agreement"
+      },
+      {
+        "id": "row-rate",
+        "kind": "number",
+        "truth": "1.27%",
+        "before": "1.27%",
+        "after": "1.27%",
+        "status": "agreement"
+      }
+    ],
+    "grids": [
+      {
+        "id": "table",
+        "truth": [
+          482.640625,
+          516.640625,
+          550.640625,
+          584.640625,
+          618.640625,
+          652.640625,
+          686.640625,
+          720.640625
+        ],
+        "before": [
+          481.28000000000003,
+          517.0895238095238,
+          551.4666666666667,
+          585.8438095238096,
+          617.3561904761905,
+          653.1657142857143,
+          687.5428571428572,
+          719.0552380952381
+        ],
+        "after": [
+          482.5195824761905,
+          516.3733333333333,
+          550.6590902857143,
+          584.451964952381,
+          618.5131245714286,
+          652.4495238095238,
+          686.6476190476191,
+          720.4470826666667
+        ],
+        "status": "regular_grid"
+      },
+      {
+        "id": "chart",
+        "truth": [
+          242.640625,
+          265.640625,
+          288.640625,
+          311.640625,
+          334.640625
+        ],
+        "before": [
+          243.50476190476192,
+          266.42285714285714,
+          289.3409523809524,
+          312.25904761904764,
+          333.7447619047619
+        ],
+        "after": [
+          242.5406262857143,
+          265.5382186666667,
+          288.53710019047617,
+          311.54285714285714,
+          334.4609523809524
+        ],
+        "status": "regular_grid"
+      }
+    ]
+  },
+  {
+    "page": "page-04",
+    "kind": "480",
+    "sha256": "6db86b251f3deaf95eff092f0fe664354c8320c08c8b6f34c65adf5047a0d2ce",
+    "fields": [
+      {
+        "id": "name",
+        "kind": "text",
+        "truth": "站点运营",
+        "before": "站点运营",
+        "after": "站点运营",
+        "status": "agreement"
+      },
+      {
+        "id": "route",
+        "kind": "text",
+        "truth": "北区枢纽",
+        "before": "cee",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "truth": "作业明细",
+        "before": "ree",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "volume",
+        "kind": "number",
+        "truth": "38.5",
+        "before": "38.5",
+        "after": "38.5",
+        "status": "agreement"
+      },
+      {
+        "id": "rate",
+        "kind": "number",
+        "truth": "+2.16%",
+        "before": "+2.16%",
+        "after": "+2.16%",
+        "status": "agreement"
+      },
+      {
+        "id": "share",
+        "kind": "number",
+        "truth": "26.3%",
+        "before": "26.3%",
+        "after": "26.3%",
+        "status": "agreement"
+      },
+      {
+        "id": "tick0",
+        "kind": "number",
+        "truth": "92",
+        "before": "2",
+        "after": "2",
+        "status": "agreement"
+      },
+      {
+        "id": "tick1",
+        "kind": "number",
+        "truth": "69",
+        "before": "oo",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "tick2",
+        "kind": "number",
+        "truth": "46",
+        "before": "",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "tick3",
+        "kind": "number",
+        "truth": "23",
+        "before": "2",
+        "after": "2",
+        "status": "agreement"
+      },
+      {
+        "id": "tick4",
+        "kind": "number",
+        "truth": "0",
+        "before": "°",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "row-name",
+        "kind": "text",
+        "truth": "新桥站",
+        "before": "mee",
+        "after": "mee",
+        "status": "agreement"
+      },
+      {
+        "id": "row-rate",
+        "kind": "number",
+        "truth": "1.27%",
+        "before": "wm",
+        "after": null,
+        "status": "review"
+      }
+    ],
+    "grids": [
+      {
+        "id": "table",
+        "truth": [
+          482.640625,
+          516.640625,
+          550.640625,
+          584.640625,
+          618.640625,
+          652.640625,
+          686.640625,
+          720.640625
+        ],
+        "before": [
+          484.62222222222226,
+          518.0444444444445,
+          549.0793650793651,
+          582.5015873015873,
+          620.6984126984128,
+          654.120634920635,
+          685.1555555555556,
+          718.5777777777778
+        ],
+        "after": [
+          482.89811301587304,
+          516.5096482539683,
+          550.5286958730159,
+          584.062405079365,
+          618.8227098412698,
+          652.4330514285714,
+          686.3492063492064,
+          720.0469231746032
+        ],
+        "status": "regular_grid"
+      },
+      {
+        "id": "chart",
+        "truth": [
+          242.640625,
+          265.640625,
+          288.640625,
+          311.640625,
+          334.640625
+        ],
+        "before": [
+          241.1174603174603,
+          267.3777777777778,
+          286.4761904761905,
+          312.73650793650796,
+          336.6095238095238
+        ],
+        "after": [
+          242.31111111111113,
+          265.5128177777778,
+          288.49059555555556,
+          311.54285714285714,
+          334.5206349206349
+        ],
+        "status": "regular_grid"
+      }
+    ]
+  },
+  {
+    "page": "page-05",
+    "kind": "native",
+    "sha256": "37e0d0dd6bdcc771da8ab6a840afcd9c7def5123fe2599dafd2db45bc2d90d66",
+    "fields": [
+      {
+        "id": "name",
+        "kind": "text",
+        "truth": "补货进度",
+        "before": "补货进度",
+        "after": "补货进度",
+        "status": "agreement"
+      },
+      {
+        "id": "route",
+        "kind": "text",
+        "truth": "中区支线",
+        "before": "中区支线",
+        "after": "中区支线",
+        "status": "agreement"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "truth": "入仓记录",
+        "before": "入仓记录",
+        "after": "入仓记录",
+        "status": "agreement"
+      },
+      {
+        "id": "volume",
+        "kind": "number",
+        "truth": "54.3",
+        "before": "54.3",
+        "after": "54.3",
+        "status": "agreement"
+      },
+      {
+        "id": "rate",
+        "kind": "number",
+        "truth": "-1.06%",
+        "before": "-1.06%",
+        "after": "-1.06%",
+        "status": "agreement"
+      },
+      {
+        "id": "share",
+        "kind": "number",
+        "truth": "19.7%",
+        "before": "19.7%",
+        "after": "19.7%",
+        "status": "agreement"
+      },
+      {
+        "id": "tick0",
+        "kind": "number",
+        "truth": "96",
+        "before": "96",
+        "after": "96",
+        "status": "agreement"
+      },
+      {
+        "id": "tick1",
+        "kind": "number",
+        "truth": "72",
+        "before": "72",
+        "after": "72",
+        "status": "agreement"
+      },
+      {
+        "id": "tick2",
+        "kind": "number",
+        "truth": "48",
+        "before": "48",
+        "after": "48",
+        "status": "agreement"
+      },
+      {
+        "id": "tick3",
+        "kind": "number",
+        "truth": "24",
+        "before": "24",
+        "after": "24",
+        "status": "agreement"
+      },
+      {
+        "id": "tick4",
+        "kind": "number",
+        "truth": "0",
+        "before": "oO",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "row-name",
+        "kind": "text",
+        "truth": "石湖站",
+        "before": "石湖站",
+        "after": "石湖站",
+        "status": "agreement"
+      },
+      {
+        "id": "row-rate",
+        "kind": "number",
+        "truth": "1.30%",
+        "before": "1.30%",
+        "after": "1.30%",
+        "status": "agreement"
+      }
+    ],
+    "grids": [
+      {
+        "id": "table",
+        "truth": [
+          479.640625,
+          510.640625,
+          541.640625,
+          572.640625,
+          603.640625,
+          634.640625,
+          665.640625,
+          696.640625,
+          727.640625
+        ],
+        "before": [
+          479.0,
+          511.0,
+          541.0,
+          573.0,
+          603.0,
+          635.0,
+          665.0,
+          697.0,
+          727.0
+        ],
+        "after": [
+          479.5,
+          510.5,
+          541.5,
+          572.5,
+          603.5,
+          634.5,
+          665.5,
+          696.5,
+          727.5
+        ],
+        "status": "regular_grid"
+      },
+      {
+        "id": "chart",
+        "truth": [
+          242.640625,
+          265.640625,
+          288.640625,
+          311.640625,
+          334.640625
+        ],
+        "before": [
+          242.0,
+          266.0,
+          289.0,
+          311.0,
+          334.0
+        ],
+        "after": [
+          242.5,
+          265.5,
+          288.5,
+          311.5,
+          334.5
+        ],
+        "status": "regular_grid"
+      }
+    ]
+  },
+  {
+    "page": "page-05",
+    "kind": "800",
+    "sha256": "503767386220ca697cd254facae0b6497eb2ae830fc002945189e196d3da51ed",
+    "fields": [
+      {
+        "id": "name",
+        "kind": "text",
+        "truth": "补货进度",
+        "before": "补货进度",
+        "after": "补货进度",
+        "status": "agreement"
+      },
+      {
+        "id": "route",
+        "kind": "text",
+        "truth": "中区支线",
+        "before": "中区支线",
+        "after": "中区支线",
+        "status": "agreement"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "truth": "入仓记录",
+        "before": "入仓记录",
+        "after": "入仓记录",
+        "status": "agreement"
+      },
+      {
+        "id": "volume",
+        "kind": "number",
+        "truth": "54.3",
+        "before": "54.3",
+        "after": "54.3",
+        "status": "agreement"
+      },
+      {
+        "id": "rate",
+        "kind": "number",
+        "truth": "-1.06%",
+        "before": "-1.06%",
+        "after": "-1.06%",
+        "status": "agreement"
+      },
+      {
+        "id": "share",
+        "kind": "number",
+        "truth": "19.7%",
+        "before": "19.7%",
+        "after": "19.7%",
+        "status": "agreement"
+      },
+      {
+        "id": "tick0",
+        "kind": "number",
+        "truth": "96",
+        "before": "96",
+        "after": "96",
+        "status": "agreement"
+      },
+      {
+        "id": "tick1",
+        "kind": "number",
+        "truth": "72",
+        "before": "72",
+        "after": "72",
+        "status": "agreement"
+      },
+      {
+        "id": "tick2",
+        "kind": "number",
+        "truth": "48",
+        "before": "48",
+        "after": "48",
+        "status": "agreement"
+      },
+      {
+        "id": "tick3",
+        "kind": "number",
+        "truth": "24",
+        "before": "24",
+        "after": "24",
+        "status": "agreement"
+      },
+      {
+        "id": "tick4",
+        "kind": "number",
+        "truth": "0",
+        "before": "oO",
+        "after": "0",
+        "status": "agreement"
+      },
+      {
+        "id": "row-name",
+        "kind": "text",
+        "truth": "石湖站",
+        "before": "五湖站",
+        "after": "五湖站",
+        "status": "agreement"
+      },
+      {
+        "id": "row-rate",
+        "kind": "number",
+        "truth": "1.30%",
+        "before": "1.30%",
+        "after": "1.30%",
+        "status": "agreement"
+      }
+    ],
+    "grids": [
+      {
+        "id": "table",
+        "truth": [
+          479.640625,
+          510.640625,
+          541.640625,
+          572.640625,
+          603.640625,
+          634.640625,
+          665.640625,
+          696.640625,
+          727.640625
+        ],
+        "before": [
+          480.47227191413236,
+          511.0840787119857,
+          540.3649373881932,
+          573.6386404293381,
+          602.9194991055456,
+          633.5313059033989,
+          666.8050089445438,
+          697.4168157423971,
+          726.6976744186046
+        ],
+        "after": [
+          479.627652236136,
+          510.4186046511628,
+          541.5207327370305,
+          572.4828450805009,
+          603.5849731663685,
+          634.3759255813953,
+          665.555781037567,
+          696.5093753130591,
+          727.4778762075134
+        ],
+        "status": "regular_grid"
+      },
+      {
+        "id": "chart",
+        "truth": [
+          242.640625,
+          265.640625,
+          288.640625,
+          311.640625,
+          334.640625
+        ],
+        "before": [
+          243.5635062611807,
+          266.1896243291592,
+          287.48479427549194,
+          312.7728085867621,
+          335.3989266547406
+        ],
+        "after": [
+          242.51458604651165,
+          265.5241502683363,
+          288.47155921288015,
+          311.5084078711986,
+          334.51956923076926
+        ],
+        "status": "regular_grid"
+      }
+    ]
+  },
+  {
+    "page": "page-05",
+    "kind": "480",
+    "sha256": "fd007279f1dac74a787822a2e955c3b3469e662be8deb69683190c49b2cd7ebd",
+    "fields": [
+      {
+        "id": "name",
+        "kind": "text",
+        "truth": "补货进度",
+        "before": "补货进度",
+        "after": "补货进度",
+        "status": "agreement"
+      },
+      {
+        "id": "route",
+        "kind": "text",
+        "truth": "中区支线",
+        "before": "中区支线",
+        "after": "中区支线",
+        "status": "agreement"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "truth": "入仓记录",
+        "before": "人入仓记录",
+        "after": "入他记录",
+        "status": "agreement"
+      },
+      {
+        "id": "volume",
+        "kind": "number",
+        "truth": "54.3",
+        "before": "54.3",
+        "after": "54.3",
+        "status": "agreement"
+      },
+      {
+        "id": "rate",
+        "kind": "number",
+        "truth": "-1.06%",
+        "before": "1.06%",
+        "after": "1.06%",
+        "status": "agreement"
+      },
+      {
+        "id": "share",
+        "kind": "number",
+        "truth": "19.7%",
+        "before": "19.7%",
+        "after": "19.7%",
+        "status": "agreement"
+      },
+      {
+        "id": "tick0",
+        "kind": "number",
+        "truth": "96",
+        "before": "*",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "tick1",
+        "kind": "number",
+        "truth": "72",
+        "before": "",
+        "after": "72",
+        "status": "agreement"
+      },
+      {
+        "id": "tick2",
+        "kind": "number",
+        "truth": "48",
+        "before": "",
+        "after": "48",
+        "status": "agreement"
+      },
+      {
+        "id": "tick3",
+        "kind": "number",
+        "truth": "24",
+        "before": "TM-",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "tick4",
+        "kind": "number",
+        "truth": "0",
+        "before": "o",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "row-name",
+        "kind": "text",
+        "truth": "石湖站",
+        "before": "Bm",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "row-rate",
+        "kind": "number",
+        "truth": "1.30%",
+        "before": "130%",
+        "after": "130%",
+        "status": "agreement"
+      }
+    ],
+    "grids": [
+      {
+        "id": "table",
+        "truth": [
+          479.640625,
+          510.640625,
+          541.640625,
+          572.640625,
+          603.640625,
+          634.640625,
+          665.640625,
+          696.640625,
+          727.640625
+        ],
+        "before": [
+          477.4925373134328,
+          508.58507462686566,
+          539.6776119402986,
+          570.7701492537313,
+          601.8626865671642,
+          632.955223880597,
+          664.0477611940298,
+          697.3611940298507,
+          726.2328358208955
+        ],
+        "after": [
+          479.64414089552236,
+          510.1550256716418,
+          541.5516035820896,
+          572.1184549253732,
+          603.5283582089552,
+          634.065671641791,
+          665.516439402985,
+          696.2507462686567,
+          727.3432835820896
+        ],
+        "status": "regular_grid"
+      },
+      {
+        "id": "chart",
+        "truth": [
+          242.640625,
+          265.640625,
+          288.640625,
+          311.640625,
+          334.640625
+        ],
+        "before": [
+          244.2985074626866,
+          264.28656716417913,
+          286.4955223880597,
+          313.1462686567164,
+          333.13432835820896
+        ],
+        "after": [
+          242.5348943283582,
+          265.3970149253731,
+          288.4552405970149,
+          311.5132441791045,
+          334.4597588059702
+        ],
+        "status": "regular_grid"
+      }
+    ]
+  },
+  {
+    "page": "page-06",
+    "kind": "native",
+    "sha256": "c89c1bbd25cc6146e9e0b8376088dbaace11fedfee6bf674d9f5a6d5ea9c7018",
+    "fields": [
+      {
+        "id": "name",
+        "kind": "text",
+        "truth": "分拨概览",
+        "before": "SERA",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "route",
+        "kind": "text",
+        "truth": "东区速运",
+        "before": "",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "truth": "线路明细",
+        "before": "线路明细",
+        "after": "线路明细",
+        "status": "agreement"
+      },
+      {
+        "id": "volume",
+        "kind": "number",
+        "truth": "27.9",
+        "before": "27.9",
+        "after": "27.9",
+        "status": "agreement"
+      },
+      {
+        "id": "rate",
+        "kind": "number",
+        "truth": "+0.84%",
+        "before": "+0.84%",
+        "after": "+0.84%",
+        "status": "agreement"
+      },
+      {
+        "id": "share",
+        "kind": "number",
+        "truth": "21.6%",
+        "before": "21.6%",
+        "after": "21.6%",
+        "status": "agreement"
+      },
+      {
+        "id": "tick0",
+        "kind": "number",
+        "truth": "100",
+        "before": "100",
+        "after": "100",
+        "status": "agreement"
+      },
+      {
+        "id": "tick1",
+        "kind": "number",
+        "truth": "75",
+        "before": "75",
+        "after": "75",
+        "status": "agreement"
+      },
+      {
+        "id": "tick2",
+        "kind": "number",
+        "truth": "50",
+        "before": "50",
+        "after": "50",
+        "status": "agreement"
+      },
+      {
+        "id": "tick3",
+        "kind": "number",
+        "truth": "25",
+        "before": "25",
+        "after": "25",
+        "status": "agreement"
+      },
+      {
+        "id": "tick4",
+        "kind": "number",
+        "truth": "0",
+        "before": "oO",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "row-name",
+        "kind": "text",
+        "truth": "新桥站",
+        "before": "新桥站",
+        "after": "新桥站",
+        "status": "agreement"
+      },
+      {
+        "id": "row-rate",
+        "kind": "number",
+        "truth": "1.33%",
+        "before": "1.33%",
+        "after": "1.33%",
+        "status": "agreement"
+      }
+    ],
+    "grids": [
+      {
+        "id": "table",
+        "truth": [
+          484.640625,
+          520.640625,
+          556.640625,
+          592.640625,
+          628.640625,
+          664.640625,
+          700.640625,
+          736.640625
+        ],
+        "before": [
+          484.0,
+          521.0,
+          556.0,
+          593.0,
+          628.0,
+          665.0,
+          700.0,
+          737.0
+        ],
+        "after": [
+          484.5,
+          520.5,
+          556.5,
+          592.5,
+          628.5,
+          664.5,
+          700.5,
+          736.5
+        ],
+        "status": "regular_grid"
+      },
+      {
+        "id": "chart",
+        "truth": [
+          242.640625,
+          265.640625,
+          288.640625,
+          311.640625,
+          334.640625
+        ],
+        "before": [
+          242.0,
+          265.0,
+          288.0,
+          312.0,
+          334.0
+        ],
+        "after": [
+          242.5,
+          265.5,
+          288.5,
+          311.5,
+          334.5
+        ],
+        "status": "regular_grid"
+      }
+    ]
+  },
+  {
+    "page": "page-06",
+    "kind": "800",
+    "sha256": "a6383ba5cc960ae3a16f287b7e880ca5a3bca097909b3c243eb49b6f6a9a3110",
+    "fields": [
+      {
+        "id": "name",
+        "kind": "text",
+        "truth": "分拨概览",
+        "before": "分拨概览",
+        "after": "分拨概览",
+        "status": "agreement"
+      },
+      {
+        "id": "route",
+        "kind": "text",
+        "truth": "东区速运",
+        "before": "东区速运",
+        "after": "东区速运",
+        "status": "agreement"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "truth": "线路明细",
+        "before": "线路明细",
+        "after": "线路明细",
+        "status": "agreement"
+      },
+      {
+        "id": "volume",
+        "kind": "number",
+        "truth": "27.9",
+        "before": "27.9",
+        "after": "27.9",
+        "status": "agreement"
+      },
+      {
+        "id": "rate",
+        "kind": "number",
+        "truth": "+0.84%",
+        "before": "+0.84%",
+        "after": "+0.84%",
+        "status": "agreement"
+      },
+      {
+        "id": "share",
+        "kind": "number",
+        "truth": "21.6%",
+        "before": "21.6%",
+        "after": "21.6%",
+        "status": "agreement"
+      },
+      {
+        "id": "tick0",
+        "kind": "number",
+        "truth": "100",
+        "before": "100",
+        "after": "100",
+        "status": "agreement"
+      },
+      {
+        "id": "tick1",
+        "kind": "number",
+        "truth": "75",
+        "before": "7%",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "tick2",
+        "kind": "number",
+        "truth": "50",
+        "before": "so",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "tick3",
+        "kind": "number",
+        "truth": "25",
+        "before": "2",
+        "after": "25",
+        "status": "agreement"
+      },
+      {
+        "id": "tick4",
+        "kind": "number",
+        "truth": "0",
+        "before": "°",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "row-name",
+        "kind": "text",
+        "truth": "新桥站",
+        "before": "新桥站",
+        "after": "新桥站",
+        "status": "agreement"
+      },
+      {
+        "id": "row-rate",
+        "kind": "number",
+        "truth": "1.33%",
+        "before": "1.33%",
+        "after": "1.33%",
+        "status": "agreement"
+      }
+    ],
+    "grids": [
+      {
+        "id": "table",
+        "truth": [
+          484.640625,
+          520.640625,
+          556.640625,
+          592.640625,
+          628.640625,
+          664.640625,
+          700.640625,
+          736.640625
+        ],
+        "before": [
+          485.53934740882914,
+          519.236084452975,
+          557.5278310940498,
+          591.2245681381958,
+          629.5163147792706,
+          663.2130518234164,
+          701.5047984644913,
+          735.2015355086372
+        ],
+        "after": [
+          484.7735124760076,
+          520.3603301343569,
+          556.7619961612284,
+          592.3566253358924,
+          628.7504798464491,
+          664.3699220729366,
+          700.7389635316698,
+          736.3584057581573
+        ],
+        "status": "regular_grid"
+      },
+      {
+        "id": "chart",
+        "truth": [
+          242.640625,
+          265.640625,
+          288.640625,
+          311.640625,
+          334.640625
+        ],
+        "before": [
+          243.53550863723606,
+          266.510556621881,
+          289.4856046065259,
+          312.4606525911708,
+          335.4357005758157
+        ],
+        "after": [
+          242.5463562380038,
+          265.54912744721685,
+          288.55679999999995,
+          311.56156238003837,
+          334.53661036468327
+        ],
+        "status": "regular_grid"
+      }
+    ]
+  },
+  {
+    "page": "page-06",
+    "kind": "480",
+    "sha256": "c53de39dd40644cbc566c73f0fd981f378fa0c9e18814a2ca26cdbbec4b74a70",
+    "fields": [
+      {
+        "id": "name",
+        "kind": "text",
+        "truth": "分拨概览",
+        "before": "分拨概览",
+        "after": "分拨概览",
+        "status": "agreement"
+      },
+      {
+        "id": "route",
+        "kind": "text",
+        "truth": "东区速运",
+        "before": "EB",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "truth": "线路明细",
+        "before": "ame",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "volume",
+        "kind": "number",
+        "truth": "27.9",
+        "before": "27.9",
+        "after": "27.9",
+        "status": "agreement"
+      },
+      {
+        "id": "rate",
+        "kind": "number",
+        "truth": "+0.84%",
+        "before": "+0.84%",
+        "after": "+0.84%",
+        "status": "agreement"
+      },
+      {
+        "id": "share",
+        "kind": "number",
+        "truth": "21.6%",
+        "before": "21.6%",
+        "after": "21.6%",
+        "status": "agreement"
+      },
+      {
+        "id": "tick0",
+        "kind": "number",
+        "truth": "100",
+        "before": "we",
+        "after": "100",
+        "status": "agreement"
+      },
+      {
+        "id": "tick1",
+        "kind": "number",
+        "truth": "75",
+        "before": "",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "tick2",
+        "kind": "number",
+        "truth": "50",
+        "before": "",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "tick3",
+        "kind": "number",
+        "truth": "25",
+        "before": "s",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "tick4",
+        "kind": "number",
+        "truth": "0",
+        "before": "°",
+        "after": null,
+        "status": "review"
+      },
+      {
+        "id": "row-name",
+        "kind": "text",
+        "truth": "新桥站",
+        "before": "pee",
+        "after": "pee",
+        "status": "agreement"
+      },
+      {
+        "id": "row-rate",
+        "kind": "number",
+        "truth": "1.33%",
+        "before": "a",
+        "after": null,
+        "status": "review"
+      }
+    ],
+    "grids": [
+      {
+        "id": "table",
+        "truth": [
+          484.640625,
+          520.640625,
+          556.640625,
+          592.640625,
+          628.640625,
+          664.640625,
+          700.640625,
+          736.640625
+        ],
+        "before": [
+          483.4038461538462,
+          521.7692307692308,
+          555.0192307692308,
+          593.3846153846155,
+          626.6346153846155,
+          662.4423076923077,
+          698.25,
+          734.0576923076924
+        ],
+        "after": [
+          484.6826923076923,
+          520.4903846153846,
+          556.2980769230769,
+          592.1057692307693,
+          628.5766711538462,
+          663.7211538461539,
+          700.6250730769232,
+          736.155
+        ],
+        "status": "regular_grid"
+      },
+      {
+        "id": "chart",
+        "truth": [
+          242.640625,
+          265.640625,
+          288.640625,
+          311.640625,
+          334.640625
+        ],
+        "before": [
+          240.42307692307693,
+          263.4423076923077,
+          286.46153846153845,
+          309.4807692307692,
+          332.5
+        ],
+        "after": [
+          242.46923076923076,
+          265.48846153846154,
+          288.5076923076923,
+          311.4652826923077,
+          334.4845134615385
+        ],
+        "status": "regular_grid"
+      }
+    ]
+  }
+]

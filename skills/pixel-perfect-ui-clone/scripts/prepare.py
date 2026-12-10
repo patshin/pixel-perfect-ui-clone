@@ -128,9 +128,20 @@ def prepare(args: argparse.Namespace) -> dict:
     operations: list[dict] = []
     warnings: list[str] = []
     with Image.open(BytesIO(raw)) as original:
-        if original.format not in ("PNG", "JPEG"):
+        frame_count = getattr(original, "n_frames", 1)
+        use_primary = getattr(args, "mpo_primary", False)
+        if use_primary and (original.format != "MPO" or args.source_type != "photo"):
+            raise ValueError("--mpo-primary requires a JPEG/MPO screen photograph and --source-type photo")
+        if original.format == "MPO" and not use_primary:
+            raise ValueError("Multi-picture JPEG detected; inspect the capture, then select --source-type photo --mpo-primary for its primary frame")
+        if use_primary:
+            original.seek(0)
+            operations.append({"operation": "select_mpo_primary", "frameIndex": 0, "frames": frame_count,
+                               "otherFramesUsed": False})
+            warnings.append("Only the primary JPEG image is used; auxiliary images and gain maps are not composited.")
+        elif original.format not in ("PNG", "JPEG"):
             raise ValueError(f"Only local PNG and JPG/JPEG references are accepted; got {original.format}")
-        if getattr(original, "n_frames", 1) != 1:
+        if frame_count != 1 and not use_primary:
             raise ValueError("Animated/multiframe references are not supported; export the intended single frame")
         original.load()
         original_size = original.size
@@ -247,6 +258,7 @@ def main() -> int:
     parser.add_argument("--height", type=int, help="Expected final physical pixel height; validates without resizing")
     parser.add_argument("--dpr", type=float, default=1, help="Declared device-pixel ratio, for calibration metadata")
     parser.add_argument("--source-type", choices=("screenshot", "photo", "ai-design"), default="screenshot")
+    parser.add_argument("--mpo-primary", action="store_true", help="Use only frame zero of a multi-picture JPEG photo")
     parser.add_argument("--crop", help="Explicit x,y,width,height crop after EXIF orientation")
     parser.add_argument("--rotate", type=float, default=0, help="Explicit counterclockwise degrees; expands canvas")
     parser.add_argument("--quad", help="Eight physical coordinates in TL,TR,BR,BL order after crop/rotation")

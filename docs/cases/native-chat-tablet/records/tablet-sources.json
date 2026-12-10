@@ -1,0 +1,575 @@
+{
+  "sources": {
+    "pair": {
+      "commonsTitle": "File:Wikipedia 1st gen iPad & iPad Mini 03 2013 6246.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Wikipedia_1st_gen_iPad_%26_iPad_Mini_03_2013_6246.jpg",
+      "permalink": "https://commons.wikimedia.org/w/index.php?title=File:Wikipedia_1st_gen_iPad_%26_iPad_Mini_03_2013_6246.jpg&oldid=1289197539",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Wikipedia_1st_gen_iPad_%26_iPad_Mini_03_2013_6246.jpg",
+      "credit": "Mariordo (Mario Roberto Durán Ortiz), own work; explicit author on Commons",
+      "photoLicense": "CC BY-SA 3.0 Unported",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "underlyingMedia": "Commons separately notes Wikimedia project text, marks and other media may carry their own terms.",
+      "commonsSHA1": "e89d6bcface5b34a90700e1caa3adf5276bfb1cc",
+      "photoDate": "2013-03-29",
+      "equipment": "Sony NEX-5",
+      "sourceClassification": "real camera photograph of two separate portrait displays",
+      "descriptionCheck": "The photo-page description calls the Wikipedia content a main page; the actual visible UI shows a vehicle article on both devices with distinct tabs, status and sidebar states.",
+      "path": "originals/pair.jpg",
+      "byteLength": 2758110,
+      "dimensionsPhysicalPx": [
+        2700,
+        1800
+      ],
+      "sha256": "15c43085d27d644b5c91ada2e40a952d69ab7dc678d97d36db56b39d0c6d0075",
+      "sha1": "e89d6bcface5b34a90700e1caa3adf5276bfb1cc",
+      "decodedAs": "JPEG"
+    },
+    "m4": {
+      "commonsTitle": "File:IPad Pro M4 11-inch.jpeg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:IPad_Pro_M4_11-inch.jpeg",
+      "permalink": "https://commons.wikimedia.org/w/index.php?title=File:IPad_Pro_M4_11-inch.jpeg&oldid=1154011446",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/IPad_Pro_M4_11-inch.jpeg",
+      "credit": "Piperpet (original Commons uploader; separate photographer field absent on file page)",
+      "photoLicense": "CC BY-SA 4.0 International, chosen from rights-holder dual-license notice; GFDL 1.2+ also listed",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commonsSHA1": "28699b07ddf63971b05628dbf3fa43cef94cb1a3",
+      "photoDate": "2025-03-14",
+      "equipment": "iPhone 15",
+      "sourceClassification": "real camera photograph of one landscape display",
+      "photoFrames": [
+        {
+          "index": 0,
+          "pixels": [
+            5122,
+            3841
+          ],
+          "used": true
+        },
+        {
+          "index": 1,
+          "pixels": [
+            2561,
+            1921
+          ],
+          "used": false
+        }
+      ],
+      "path": "originals/m4.jpg",
+      "byteLength": 4724704,
+      "dimensionsPhysicalPx": [
+        5122,
+        3841
+      ],
+      "sha256": "53893f4496f9c867d8a6e954283c24a4164b3a2a4cc2391074ada79a3a419dd6",
+      "sha1": "28699b07ddf63971b05628dbf3fa43cef94cb1a3",
+      "decodedAs": "MPO"
+    }
+  },
+  "edits": "Decode and color-convert, projectively rectify the visible panel to native physical size, and cut ROI PNGs for local measurement. Raw files are unchanged. No external redistribution of photographs.",
+  "calibrationMethod": "Visually isolate each active panel and approximate its corner positions. Sample positive inward luminance-gradient peaks along four lines seeded at those corners. Robustly fit a line per side, then intersect adjacent lines. The dark status bar of each old device uses a narrow search band to exclude the visibly brighter tabs row. Extrapolate the straight edges past the M4 rounded corners. Coordinates are estimates, especially at the first iPad top edge. No candidate page or content anchor influenced these coordinates.",
+  "absoluteLayoutTruth": null,
+  "devices": {
+    "d01": {
+      "identifiedDevice": "iPad (1st generation)",
+      "sourceId": "pair",
+      "split": "development",
+      "nativePanelSpecUrl": "https://support.apple.com/en-hk/112438",
+      "targetPhysicalRaster": [
+        768,
+        1024
+      ],
+      "cornersTLTRBRBL_originalFramePixels": [
+        [
+          361.3,
+          255.1
+        ],
+        [
+          1337.6,
+          245.0
+        ],
+        [
+          1345.7,
+          1569.5
+        ],
+        [
+          353.2,
+          1569.8
+        ]
+      ],
+      "fields": [
+        {
+          "id": "d01-01",
+          "box": [
+            349,
+            0,
+            419,
+            20
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d01-02",
+          "box": [
+            710,
+            0,
+            741,
+            20
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d01-03",
+          "box": [
+            137,
+            173,
+            272,
+            197
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d01-04",
+          "box": [
+            13,
+            330,
+            105,
+            346
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d01-05",
+          "box": [
+            596,
+            392,
+            684,
+            406
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d01-06",
+          "box": [
+            611,
+            463,
+            687,
+            478
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d01-07",
+          "box": [
+            611,
+            737,
+            722,
+            753
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d01-08",
+          "box": [
+            611,
+            836,
+            714,
+            852
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d01-09",
+          "box": [
+            163,
+            885,
+            246,
+            900
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d01-10",
+          "box": [
+            163,
+            898,
+            330,
+            914
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d01-11",
+          "box": [
+            14,
+            973,
+            94,
+            987
+          ],
+          "scorable": true
+        }
+      ]
+    },
+    "d02": {
+      "identifiedDevice": "iPad mini (original)",
+      "sourceId": "pair",
+      "split": "development",
+      "nativePanelSpecUrl": "https://support.apple.com/en-us/111978",
+      "targetPhysicalRaster": [
+        768,
+        1024
+      ],
+      "cornersTLTRBRBL_originalFramePixels": [
+        [
+          1658.1,
+          337.4
+        ],
+        [
+          2468.5,
+          325.4
+        ],
+        [
+          2493.2,
+          1413.5
+        ],
+        [
+          1670.0,
+          1413.5
+        ]
+      ],
+      "fields": [
+        {
+          "id": "d02-01",
+          "box": [
+            349,
+            0,
+            420,
+            22
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d02-02",
+          "box": [
+            710,
+            0,
+            742,
+            22
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d02-03",
+          "box": [
+            137,
+            175,
+            273,
+            199
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d02-04",
+          "box": [
+            170,
+            31,
+            286,
+            49
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d02-05",
+          "box": [
+            20,
+            399,
+            105,
+            412
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d02-06",
+          "box": [
+            596,
+            394,
+            685,
+            408
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d02-07",
+          "box": [
+            611,
+            739,
+            722,
+            754
+          ],
+          "scorable": false
+        },
+        {
+          "id": "d02-08",
+          "box": [
+            611,
+            838,
+            715,
+            853
+          ],
+          "scorable": false
+        },
+        {
+          "id": "d02-09",
+          "box": [
+            163,
+            899,
+            328,
+            914
+          ],
+          "scorable": true
+        },
+        {
+          "id": "d02-10",
+          "box": [
+            20,
+            659,
+            67,
+            672
+          ],
+          "scorable": false
+        },
+        {
+          "id": "d02-11",
+          "box": [
+            67,
+            895,
+            118,
+            908
+          ],
+          "scorable": true
+        }
+      ]
+    },
+    "h01": {
+      "identifiedDevice": "iPad Pro 11-inch (M4)",
+      "sourceId": "m4",
+      "split": "holdout",
+      "nativePanelSpecUrl": "https://support.apple.com/en-au/119892",
+      "targetPhysicalRaster": [
+        2420,
+        1668
+      ],
+      "cornersTLTRBRBL_originalFramePixels": [
+        [
+          396.1,
+          414.3
+        ],
+        [
+          4608.0,
+          397.2
+        ],
+        [
+          4861.1,
+          3347.8
+        ],
+        [
+          279.8,
+          3490.1
+        ]
+      ],
+      "fields": [
+        {
+          "id": "h01-01",
+          "box": [
+            38,
+            8,
+            158,
+            42
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-02",
+          "box": [
+            166,
+            8,
+            294,
+            42
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-03",
+          "box": [
+            2246,
+            8,
+            2310,
+            42
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-04",
+          "box": [
+            1052,
+            404,
+            1368,
+            450
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-05",
+          "box": [
+            818,
+            546,
+            1072,
+            586
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-06",
+          "box": [
+            1370,
+            544,
+            1576,
+            584
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-07",
+          "box": [
+            710,
+            676,
+            966,
+            718
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-08",
+          "box": [
+            1460,
+            676,
+            1704,
+            718
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-09",
+          "box": [
+            680,
+            804,
+            950,
+            846
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-10",
+          "box": [
+            1482,
+            804,
+            1724,
+            846
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-11",
+          "box": [
+            692,
+            934,
+            978,
+            978
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-12",
+          "box": [
+            1478,
+            934,
+            1698,
+            976
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-13",
+          "box": [
+            820,
+            1062,
+            1066,
+            1106
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-14",
+          "box": [
+            1422,
+            1020,
+            1522,
+            1060
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-15",
+          "box": [
+            984,
+            1326,
+            1450,
+            1378
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-16",
+          "box": [
+            1488,
+            1568,
+            1656,
+            1612
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-17",
+          "box": [
+            1998,
+            1610,
+            2198,
+            1656
+          ],
+          "scorable": true
+        },
+        {
+          "id": "h01-18",
+          "box": [
+            1384,
+            1060,
+            1562,
+            1104
+          ],
+          "scorable": false
+        },
+        {
+          "id": "h01-19",
+          "box": [
+            208,
+            1542,
+            664,
+            1584
+          ],
+          "scorable": false
+        }
+      ]
+    }
+  },
+  "readerCriteria": "NFC; trim and collapse whitespace including nonbreaking group separators to single U+0020; preserve letter case, punctuation, decimals, digits, units, slash order, and diacritics. Permit visually indistinguishable dash/apostrophe variants only. No guessing or formatting changes.",
+  "mpoDecodedRgbSha256": "7bc991e688300df2e687571b786d5ece550266d3500dfbccd8530d908171ceb2"
+}

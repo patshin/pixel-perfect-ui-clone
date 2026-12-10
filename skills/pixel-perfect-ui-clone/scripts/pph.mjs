@@ -471,6 +471,8 @@ async function initialize(opts){
 
 export async function main(args=process.argv.slice(2)){
   const [command,...rest]=args,opts=options(rest);
+  if(command==='compare-thumbnail'){process.stdout.write(pythonScript('compare_thumbnail.py',rest));return;}
+  if(command==='read-panel'){process.stdout.write(pythonScript('read_panel.py',rest));return;}
   if(command==='inspect-region'){process.stdout.write(pythonScript('inspect_region.py',rest));return;}
   if(command==='prepare'||command==='measure'){process.stdout.write(pythonScript(command+'.py',rest));return;}
   let result;
@@ -489,7 +491,7 @@ export async function main(args=process.argv.slice(2)){
   else if(command==='compare')result=await compareImages({reference:requireOpt(opts,'reference'),actual:requireOpt(opts,'actual'),outDir:requireOpt(opts,'out'),regions:opts.regions?await readJSON(String(opts.regions)):[]});
   else if(command==='test-upgrade'){const {testUpgrade}=await import('./test-upgrade.mjs');result=await testUpgrade({outDir:opts.out?path.resolve(String(opts.out)):undefined});}
   else if(command==='self-test'){const {selfTest}=await import('./self-test.mjs');result=await selfTest({outDir:opts.out?path.resolve(String(opts.out)):undefined});}
-  else{console.log('pixel-perfect-ui-clone: doctor [--launch] | setup [--skip-browser] | prepare ... | measure ... | inspect-region --input PNG --region X,Y,W,H --out DIR [--axis x|y] [--candidates JSON] | init --dir DIR --reference IMG --file HTML --width W --height H [--dpr 1] | seal --config FILE | verify --config FILE | run --config FILE | compare --reference PNG --actual PNG --out DIR [--regions JSON] | finalize --config FILE --run DIR --review JSON | probe --config FILE --run DIR --plan JSON [--scene ID] | record-repair --config FILE --before RUN --after RUN --plan JSON | fonts | memory --config FILE | remember --config FILE --run DIR --note TEXT | self-test [--out DIR] | test-upgrade [--out DIR]');return;}
+  else{console.log('pixel-perfect-ui-clone: doctor [--launch] | setup [--skip-browser] | prepare ... | measure ... | compare-thumbnail --received PNG --baseline PNG --proposal PNG --plan JSON --out FILE | read-panel --input PNG --plan JSON --out FILE | inspect-region --input PNG --region X,Y,W,H --out DIR [--axis x|y] [--candidates JSON] | init --dir DIR --reference IMG --file HTML --width W --height H [--dpr 1] | seal --config FILE | verify --config FILE | run --config FILE | compare --reference PNG --actual PNG --out DIR [--regions JSON] | finalize --config FILE --run DIR --review JSON | probe --config FILE --run DIR --plan JSON [--scene ID] | record-repair --config FILE --before RUN --after RUN --plan JSON | fonts | memory --config FILE | remember --config FILE --run DIR --note TEXT | self-test [--out DIR] | test-upgrade [--out DIR]');return;}
   if(command==='run')console.log(JSON.stringify({status:result.status,output:result.output,overall:result.compare?.overall.matchPercent,remaining:result.remaining,error:result.error},null,2));
   else console.log(JSON.stringify(result,null,2));
   if(result.ready===false||['failed','blocked'].includes(result.status)||result.visualPassed===false)process.exitCode=2;

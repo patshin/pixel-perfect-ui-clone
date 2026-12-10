@@ -1,0 +1,894 @@
+{
+  "schema": 1,
+  "started_utc": "2026-12-10T09:01:07.973734+00:00",
+  "finished_utc": "2026-12-10T09:01:13.100753+00:00",
+  "scope": "Self-hosted Matrix Synapse on IPv4 loopback. Two temporary accounts. CLIs use Matrix client-server HTTP API; no graphical client or third-party service.",
+  "source_attribution": "Project-created webpage screenshots supplied as page-01.png through page-06.png; a single sender uploaded each file.",
+  "derivative_attribution": "Authenticated Synapse media repository generated scale thumbnails from the uploaded image. Output files preserve the received HTTP response bytes.",
+  "python_version": "3.12.16",
+  "packages": {
+    "matrix-synapse": "1.167.0",
+    "Pillow": "13.0.0",
+    "Twisted": "26.10.0",
+    "requests": "2.34.2",
+    "PyYAML": "6.0.3"
+  },
+  "sqlite_version": "3.53.1",
+  "matrix_api_versions": [
+    "r0.0.1",
+    "r0.1.0",
+    "r0.2.0",
+    "r0.3.0",
+    "r0.4.0",
+    "r0.5.0",
+    "r0.6.0",
+    "r0.6.1",
+    "v1.1",
+    "v1.2",
+    "v1.3",
+    "v1.4",
+    "v1.5",
+    "v1.6",
+    "v1.7",
+    "v1.8",
+    "v1.9",
+    "v1.10",
+    "v1.11",
+    "v1.12",
+    "v1.13",
+    "v1.14",
+    "v1.15",
+    "v1.16",
+    "v1.17"
+  ],
+  "server_name": "matrix-test.localhost",
+  "room_id": "!O3Y1uaZCuHqRSfzSplgp_6mA8b9TN4qkQmIKUshKjrs",
+  "room_federation_enabled": false,
+  "sender": "@sender:matrix-test.localhost",
+  "receiver": "@receiver:matrix-test.localhost",
+  "receive_method": "Receiver-authenticated incremental /_matrix/client/v3/sync",
+  "config": {
+    "bind_addresses": [
+      "127.0.0.1"
+    ],
+    "dynamic_thumbnails": true,
+    "thumbnail_method": "scale",
+    "width_bounds": [
+      480,
+      800,
+      1200
+    ],
+    "height_bounds": "ceil(width_bound * source_height / source_width)",
+    "database": "SQLite"
+  },
+  "images": [
+    {
+      "source": {
+        "file": "page-01.png",
+        "sha256": "da1fdb4d48c2b8c6bef2d04e56f17c4bb6e300a6cb485ffdf93074f67992df03",
+        "bytes": 56439,
+        "width": 1096,
+        "height": 724,
+        "format": "PNG",
+        "detected_mime": "image/png"
+      },
+      "upload_status": 200,
+      "received_event": {
+        "event_id": "$bBPsuBNxe_zdk_qeIYJkpNZts1_m1LCiS8OZrgc_K00",
+        "sender": "@sender:matrix-test.localhost",
+        "origin_server_ts": 1796893271667,
+        "type": "m.room.message",
+        "content": {
+          "body": "page-01.png",
+          "info": {
+            "h": 724,
+            "mimetype": "image/png",
+            "size": 56439,
+            "w": 1096
+          },
+          "msgtype": "m.image",
+          "url": "mxc://matrix-test.localhost/bIFrxKVgdUoAHYWJuwZBidul"
+        }
+      },
+      "original": {
+        "file": "page-01-original.png",
+        "requested_path": "/_matrix/client/v1/media/download/matrix-test.localhost/bIFrxKVgdUoAHYWJuwZBidul",
+        "http_status": 200,
+        "http_mime": "image/png",
+        "sha256": "da1fdb4d48c2b8c6bef2d04e56f17c4bb6e300a6cb485ffdf93074f67992df03",
+        "bytes": 56439,
+        "width": 1096,
+        "height": 724,
+        "format": "PNG",
+        "detected_mime": "image/png"
+      },
+      "original_verified_bitwise": true,
+      "thumbnails": {
+        "480": {
+          "file": "page-01-480.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/bIFrxKVgdUoAHYWJuwZBidul?width=480&height=318&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "29cb21ece432145b0eeb7d549346c1aee9fa2459b913db6021092f0bed5c313b",
+          "bytes": 33861,
+          "width": 480,
+          "height": 317,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        },
+        "800": {
+          "file": "page-01-800.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/bIFrxKVgdUoAHYWJuwZBidul?width=800&height=529&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "9a788c9270ed387f2811ffff4694e2033abd79ab93071c05f924861121f93610",
+          "bytes": 69372,
+          "width": 800,
+          "height": 528,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        },
+        "1200": {
+          "file": "page-01-1200.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/bIFrxKVgdUoAHYWJuwZBidul?width=1200&height=793&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "b5a8b985f546a7996c4a58f33a24d3cf972deff6391ac3438a96cf2b545f093d",
+          "bytes": 59363,
+          "width": 1096,
+          "height": 724,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        }
+      },
+      "synapse_thumbnail_database_rows": [
+        {
+          "thumbnail_width": 32,
+          "thumbnail_height": 32,
+          "thumbnail_length": 926,
+          "thumbnail_method": "crop",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 96,
+          "thumbnail_height": 96,
+          "thumbnail_length": 3407,
+          "thumbnail_method": "crop",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 320,
+          "thumbnail_height": 211,
+          "thumbnail_length": 18590,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 480,
+          "thumbnail_height": 318,
+          "thumbnail_length": 33861,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 640,
+          "thumbnail_height": 422,
+          "thumbnail_length": 50373,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 800,
+          "thumbnail_height": 528,
+          "thumbnail_length": 69372,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 800,
+          "thumbnail_height": 529,
+          "thumbnail_length": 69372,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 1200,
+          "thumbnail_height": 793,
+          "thumbnail_length": 59363,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        }
+      ]
+    },
+    {
+      "source": {
+        "file": "page-02.png",
+        "sha256": "c3f578df09192d2ab017c0fc2c532a8224dc0aac67279e78e7d27c06b85519e0",
+        "bytes": 56977,
+        "width": 1032,
+        "height": 740,
+        "format": "PNG",
+        "detected_mime": "image/png"
+      },
+      "upload_status": 200,
+      "received_event": {
+        "event_id": "$HGoiBYG7YwdFlu98amWW4qnJf4c7zeCiW75GRFXjQxs",
+        "sender": "@sender:matrix-test.localhost",
+        "origin_server_ts": 1796893271913,
+        "type": "m.room.message",
+        "content": {
+          "body": "page-02.png",
+          "info": {
+            "h": 740,
+            "mimetype": "image/png",
+            "size": 56977,
+            "w": 1032
+          },
+          "msgtype": "m.image",
+          "url": "mxc://matrix-test.localhost/SDcreWzbQMeJZbDeKNIXMkgh"
+        }
+      },
+      "original": {
+        "file": "page-02-original.png",
+        "requested_path": "/_matrix/client/v1/media/download/matrix-test.localhost/SDcreWzbQMeJZbDeKNIXMkgh",
+        "http_status": 200,
+        "http_mime": "image/png",
+        "sha256": "c3f578df09192d2ab017c0fc2c532a8224dc0aac67279e78e7d27c06b85519e0",
+        "bytes": 56977,
+        "width": 1032,
+        "height": 740,
+        "format": "PNG",
+        "detected_mime": "image/png"
+      },
+      "original_verified_bitwise": true,
+      "thumbnails": {
+        "480": {
+          "file": "page-02-480.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/SDcreWzbQMeJZbDeKNIXMkgh?width=480&height=345&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "4f9fd4f760379ce8daeae2cbbde84b28028a07488a2a52ffe6f55c3c85061719",
+          "bytes": 36095,
+          "width": 480,
+          "height": 344,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        },
+        "800": {
+          "file": "page-02-800.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/SDcreWzbQMeJZbDeKNIXMkgh?width=800&height=574&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "7c6f99a4dd607e8bc8d719143b939fa109d0fe2061aa7bb54f8f35c557a86a20",
+          "bytes": 74884,
+          "width": 800,
+          "height": 573,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        },
+        "1200": {
+          "file": "page-02-1200.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/SDcreWzbQMeJZbDeKNIXMkgh?width=1200&height=861&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "6e6c7ee4d2b7b31c7859baf1e54a38c30384c6dbb6d9e80346f73b90ca21fe82",
+          "bytes": 59950,
+          "width": 1032,
+          "height": 740,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        }
+      },
+      "synapse_thumbnail_database_rows": [
+        {
+          "thumbnail_width": 32,
+          "thumbnail_height": 32,
+          "thumbnail_length": 989,
+          "thumbnail_method": "crop",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 96,
+          "thumbnail_height": 96,
+          "thumbnail_length": 3455,
+          "thumbnail_method": "crop",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 320,
+          "thumbnail_height": 229,
+          "thumbnail_length": 20192,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 480,
+          "thumbnail_height": 345,
+          "thumbnail_length": 36095,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 640,
+          "thumbnail_height": 458,
+          "thumbnail_length": 55141,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 800,
+          "thumbnail_height": 573,
+          "thumbnail_length": 74884,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 800,
+          "thumbnail_height": 574,
+          "thumbnail_length": 74884,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 1200,
+          "thumbnail_height": 861,
+          "thumbnail_length": 59950,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        }
+      ]
+    },
+    {
+      "source": {
+        "file": "page-03.png",
+        "sha256": "82fab5eefc207fef38d3a0ef24f541b7ed44f84c4db027cc4969c290071e9967",
+        "bytes": 62375,
+        "width": 1192,
+        "height": 754,
+        "format": "PNG",
+        "detected_mime": "image/png"
+      },
+      "upload_status": 200,
+      "received_event": {
+        "event_id": "$GU-gBBohkx_0URBf9B9PnFLRGLBp5T4voJa6TBnyp20",
+        "sender": "@sender:matrix-test.localhost",
+        "origin_server_ts": 1796893272197,
+        "type": "m.room.message",
+        "content": {
+          "body": "page-03.png",
+          "info": {
+            "h": 754,
+            "mimetype": "image/png",
+            "size": 62375,
+            "w": 1192
+          },
+          "msgtype": "m.image",
+          "url": "mxc://matrix-test.localhost/ppZgXOHEkwmAopxNHaYqXWuy"
+        }
+      },
+      "original": {
+        "file": "page-03-original.png",
+        "requested_path": "/_matrix/client/v1/media/download/matrix-test.localhost/ppZgXOHEkwmAopxNHaYqXWuy",
+        "http_status": 200,
+        "http_mime": "image/png",
+        "sha256": "82fab5eefc207fef38d3a0ef24f541b7ed44f84c4db027cc4969c290071e9967",
+        "bytes": 62375,
+        "width": 1192,
+        "height": 754,
+        "format": "PNG",
+        "detected_mime": "image/png"
+      },
+      "original_verified_bitwise": true,
+      "thumbnails": {
+        "480": {
+          "file": "page-03-480.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/ppZgXOHEkwmAopxNHaYqXWuy?width=480&height=304&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "a2cf993b0a36989b985a22aa62d73ca6b890311cb144e107d107ecf56b985a38",
+          "bytes": 32040,
+          "width": 480,
+          "height": 303,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        },
+        "800": {
+          "file": "page-03-800.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/ppZgXOHEkwmAopxNHaYqXWuy?width=800&height=507&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "3084c832722f6c298245b239855b98762c2b5ffa1efa828ed04389c39778e7fc",
+          "bytes": 67662,
+          "width": 800,
+          "height": 506,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        },
+        "1200": {
+          "file": "page-03-1200.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/ppZgXOHEkwmAopxNHaYqXWuy?width=1200&height=760&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "78ebec01633b7fafe0855a28d80c3e27c92b0414eee91d126fe688192a8d0c05",
+          "bytes": 65730,
+          "width": 1192,
+          "height": 754,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        }
+      },
+      "synapse_thumbnail_database_rows": [
+        {
+          "thumbnail_width": 32,
+          "thumbnail_height": 32,
+          "thumbnail_length": 936,
+          "thumbnail_method": "crop",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 96,
+          "thumbnail_height": 96,
+          "thumbnail_length": 3604,
+          "thumbnail_method": "crop",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 320,
+          "thumbnail_height": 202,
+          "thumbnail_length": 17644,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 480,
+          "thumbnail_height": 304,
+          "thumbnail_length": 32040,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 640,
+          "thumbnail_height": 404,
+          "thumbnail_length": 48572,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 800,
+          "thumbnail_height": 506,
+          "thumbnail_length": 67662,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 800,
+          "thumbnail_height": 507,
+          "thumbnail_length": 67662,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 1200,
+          "thumbnail_height": 760,
+          "thumbnail_length": 65730,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        }
+      ]
+    },
+    {
+      "source": {
+        "file": "page-04.png",
+        "sha256": "10c82f7333f5ce74f607162aa0994efbd750171c35a78dd6d7f6ebe255df3719",
+        "bytes": 60622,
+        "width": 1144,
+        "height": 752,
+        "format": "PNG",
+        "detected_mime": "image/png"
+      },
+      "upload_status": 200,
+      "received_event": {
+        "event_id": "$coniC-Ih-cfUAe0geyQGyjGirPE4Atx7wm-6H9WnBmE",
+        "sender": "@sender:matrix-test.localhost",
+        "origin_server_ts": 1796893272436,
+        "type": "m.room.message",
+        "content": {
+          "body": "page-04.png",
+          "info": {
+            "h": 752,
+            "mimetype": "image/png",
+            "size": 60622,
+            "w": 1144
+          },
+          "msgtype": "m.image",
+          "url": "mxc://matrix-test.localhost/AgvUedTkpcGYtRnSgiNSYdQx"
+        }
+      },
+      "original": {
+        "file": "page-04-original.png",
+        "requested_path": "/_matrix/client/v1/media/download/matrix-test.localhost/AgvUedTkpcGYtRnSgiNSYdQx",
+        "http_status": 200,
+        "http_mime": "image/png",
+        "sha256": "10c82f7333f5ce74f607162aa0994efbd750171c35a78dd6d7f6ebe255df3719",
+        "bytes": 60622,
+        "width": 1144,
+        "height": 752,
+        "format": "PNG",
+        "detected_mime": "image/png"
+      },
+      "original_verified_bitwise": true,
+      "thumbnails": {
+        "480": {
+          "file": "page-04-480.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/AgvUedTkpcGYtRnSgiNSYdQx?width=480&height=316&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "6db86b251f3deaf95eff092f0fe664354c8320c08c8b6f34c65adf5047a0d2ce",
+          "bytes": 33936,
+          "width": 480,
+          "height": 315,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        },
+        "800": {
+          "file": "page-04-800.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/AgvUedTkpcGYtRnSgiNSYdQx?width=800&height=526&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "0b419a4ee477d4aca95ceca3c802ebd10b8b0bceaea169ce5a8b42264b1adeb9",
+          "bytes": 70542,
+          "width": 800,
+          "height": 525,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        },
+        "1200": {
+          "file": "page-04-1200.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/AgvUedTkpcGYtRnSgiNSYdQx?width=1200&height=789&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "a84892da610cde038a12b2ca663ae7f3dc43c7d43aa9ec678e1813ea412c7f92",
+          "bytes": 63836,
+          "width": 1144,
+          "height": 752,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        }
+      },
+      "synapse_thumbnail_database_rows": [
+        {
+          "thumbnail_width": 32,
+          "thumbnail_height": 32,
+          "thumbnail_length": 965,
+          "thumbnail_method": "crop",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 96,
+          "thumbnail_height": 96,
+          "thumbnail_length": 3463,
+          "thumbnail_method": "crop",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 320,
+          "thumbnail_height": 210,
+          "thumbnail_length": 18523,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 480,
+          "thumbnail_height": 316,
+          "thumbnail_length": 33936,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 640,
+          "thumbnail_height": 420,
+          "thumbnail_length": 51420,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 800,
+          "thumbnail_height": 525,
+          "thumbnail_length": 70542,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 800,
+          "thumbnail_height": 526,
+          "thumbnail_length": 70542,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 1200,
+          "thumbnail_height": 789,
+          "thumbnail_length": 63836,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        }
+      ]
+    },
+    {
+      "source": {
+        "file": "page-05.png",
+        "sha256": "37e0d0dd6bdcc771da8ab6a840afcd9c7def5123fe2599dafd2db45bc2d90d66",
+        "bytes": 64681,
+        "width": 1064,
+        "height": 744,
+        "format": "PNG",
+        "detected_mime": "image/png"
+      },
+      "upload_status": 200,
+      "received_event": {
+        "event_id": "$gPKdd-AwPGzpoCQa7aqoJpz11z05tedpkfrSr0nvM7o",
+        "sender": "@sender:matrix-test.localhost",
+        "origin_server_ts": 1796893272677,
+        "type": "m.room.message",
+        "content": {
+          "body": "page-05.png",
+          "info": {
+            "h": 744,
+            "mimetype": "image/png",
+            "size": 64681,
+            "w": 1064
+          },
+          "msgtype": "m.image",
+          "url": "mxc://matrix-test.localhost/MRKwHWrftuhUZAbQlPekjstE"
+        }
+      },
+      "original": {
+        "file": "page-05-original.png",
+        "requested_path": "/_matrix/client/v1/media/download/matrix-test.localhost/MRKwHWrftuhUZAbQlPekjstE",
+        "http_status": 200,
+        "http_mime": "image/png",
+        "sha256": "37e0d0dd6bdcc771da8ab6a840afcd9c7def5123fe2599dafd2db45bc2d90d66",
+        "bytes": 64681,
+        "width": 1064,
+        "height": 744,
+        "format": "PNG",
+        "detected_mime": "image/png"
+      },
+      "original_verified_bitwise": true,
+      "thumbnails": {
+        "480": {
+          "file": "page-05-480.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/MRKwHWrftuhUZAbQlPekjstE?width=480&height=336&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "fd007279f1dac74a787822a2e955c3b3469e662be8deb69683190c49b2cd7ebd",
+          "bytes": 39257,
+          "width": 480,
+          "height": 335,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        },
+        "800": {
+          "file": "page-05-800.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/MRKwHWrftuhUZAbQlPekjstE?width=800&height=560&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "503767386220ca697cd254facae0b6497eb2ae830fc002945189e196d3da51ed",
+          "bytes": 82246,
+          "width": 800,
+          "height": 559,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        },
+        "1200": {
+          "file": "page-05-1200.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/MRKwHWrftuhUZAbQlPekjstE?width=1200&height=840&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "2a1dc38cc4d456502fc9ff5e00d612330a22c0a4685e7e6aecbe271ec4d39eca",
+          "bytes": 68244,
+          "width": 1064,
+          "height": 744,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        }
+      },
+      "synapse_thumbnail_database_rows": [
+        {
+          "thumbnail_width": 32,
+          "thumbnail_height": 32,
+          "thumbnail_length": 1017,
+          "thumbnail_method": "crop",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 96,
+          "thumbnail_height": 96,
+          "thumbnail_length": 3271,
+          "thumbnail_method": "crop",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 320,
+          "thumbnail_height": 223,
+          "thumbnail_length": 21821,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 480,
+          "thumbnail_height": 336,
+          "thumbnail_length": 39257,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 640,
+          "thumbnail_height": 447,
+          "thumbnail_length": 58930,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 800,
+          "thumbnail_height": 559,
+          "thumbnail_length": 82246,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 800,
+          "thumbnail_height": 560,
+          "thumbnail_length": 82246,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 1200,
+          "thumbnail_height": 840,
+          "thumbnail_length": 68244,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        }
+      ]
+    },
+    {
+      "source": {
+        "file": "page-06.png",
+        "sha256": "c89c1bbd25cc6146e9e0b8376088dbaace11fedfee6bf674d9f5a6d5ea9c7018",
+        "bytes": 63540,
+        "width": 1224,
+        "height": 798,
+        "format": "PNG",
+        "detected_mime": "image/png"
+      },
+      "upload_status": 200,
+      "received_event": {
+        "event_id": "$r0tURkOXMKLg0q708YaA-4q82L3DKYqdZX5QUEOj-uw",
+        "sender": "@sender:matrix-test.localhost",
+        "origin_server_ts": 1796893272921,
+        "type": "m.room.message",
+        "content": {
+          "body": "page-06.png",
+          "info": {
+            "h": 798,
+            "mimetype": "image/png",
+            "size": 63540,
+            "w": 1224
+          },
+          "msgtype": "m.image",
+          "url": "mxc://matrix-test.localhost/EQuWUsYJYKbBwkjBvmKXjLSB"
+        }
+      },
+      "original": {
+        "file": "page-06-original.png",
+        "requested_path": "/_matrix/client/v1/media/download/matrix-test.localhost/EQuWUsYJYKbBwkjBvmKXjLSB",
+        "http_status": 200,
+        "http_mime": "image/png",
+        "sha256": "c89c1bbd25cc6146e9e0b8376088dbaace11fedfee6bf674d9f5a6d5ea9c7018",
+        "bytes": 63540,
+        "width": 1224,
+        "height": 798,
+        "format": "PNG",
+        "detected_mime": "image/png"
+      },
+      "original_verified_bitwise": true,
+      "thumbnails": {
+        "480": {
+          "file": "page-06-480.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/EQuWUsYJYKbBwkjBvmKXjLSB?width=480&height=313&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "c53de39dd40644cbc566c73f0fd981f378fa0c9e18814a2ca26cdbbec4b74a70",
+          "bytes": 31433,
+          "width": 480,
+          "height": 312,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        },
+        "800": {
+          "file": "page-06-800.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/EQuWUsYJYKbBwkjBvmKXjLSB?width=800&height=522&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "a6383ba5cc960ae3a16f287b7e880ca5a3bca097909b3c243eb49b6f6a9a3110",
+          "bytes": 64934,
+          "width": 800,
+          "height": 521,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        },
+        "1200": {
+          "file": "page-06-1200.png",
+          "requested_path": "/_matrix/client/v1/media/thumbnail/matrix-test.localhost/EQuWUsYJYKbBwkjBvmKXjLSB?width=1200&height=783&method=scale",
+          "http_status": 200,
+          "http_mime": "image/png",
+          "sha256": "f0e567f010154e15a600e6c514211a1b6aece315356136a1c56ce9a9da6e5907",
+          "bytes": 113414,
+          "width": 1200,
+          "height": 782,
+          "format": "PNG",
+          "detected_mime": "image/png"
+        }
+      },
+      "synapse_thumbnail_database_rows": [
+        {
+          "thumbnail_width": 32,
+          "thumbnail_height": 32,
+          "thumbnail_length": 959,
+          "thumbnail_method": "crop",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 96,
+          "thumbnail_height": 96,
+          "thumbnail_length": 3282,
+          "thumbnail_method": "crop",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 320,
+          "thumbnail_height": 208,
+          "thumbnail_length": 17255,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 480,
+          "thumbnail_height": 313,
+          "thumbnail_length": 31433,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 640,
+          "thumbnail_height": 417,
+          "thumbnail_length": 47484,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 800,
+          "thumbnail_height": 521,
+          "thumbnail_length": 64934,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 800,
+          "thumbnail_height": 522,
+          "thumbnail_length": 64934,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        },
+        {
+          "thumbnail_width": 1200,
+          "thumbnail_height": 783,
+          "thumbnail_length": 113414,
+          "thumbnail_method": "scale",
+          "thumbnail_type": "image/png"
+        }
+      ]
+    }
+  ]
+}

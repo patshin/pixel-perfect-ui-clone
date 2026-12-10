@@ -1,0 +1,1077 @@
+{
+  "title": "Public CC0 photo originals and app-received files measured locally",
+  "source": {
+    "publication": "https://pypi.org/project/faintmark/",
+    "release": "https://github.com/matchalatteguy/FaintMark/releases/tag/evidence-2026-10-07",
+    "releaseDate": "2026-10-07",
+    "archiveUrl": "https://github.com/matchalatteguy/FaintMark/releases/download/evidence-2026-10-07/evidence-2026-10-07.zip",
+    "archiveSha256": "327232ee163bc07d282578d53f0962e83c2475e2d5d1259767452c8622d395d9",
+    "manifestUrl": "https://raw.githubusercontent.com/matchalatteguy/FaintMark/f303cd4cf2857e252533711d8c54196c72c3a210/docs/evidence-2026-10-07.json",
+    "manifestSha256": "7ca6eb2107a7e4a4ce7017d732268c5bb41eeb949d2f29aa9992fcacb3eed050",
+    "memberSourceList": "received/SOURCES.txt",
+    "sourceUrls": {
+      "sunset": "https://commons.wikimedia.org/wiki/File:Sun_Sunset_Sky.jpg",
+      "portrait": "https://commons.wikimedia.org/wiki/File:Stockholm_man_with_headphones_(Unsplash).jpg"
+    },
+    "provenance": "The publisher documents sending the per-recipient watermarked copies at default photo quality and collecting the received files. This is an independent remeasurement of their archived bytes. The original sending/receiving sessions were not witnessed here."
+  },
+  "sampleCounts": {
+    "sourceImages": 2,
+    "WeChatReceived": 2,
+    "WhatsAppReceived": 2,
+    "independentUIExamples": 0
+  },
+  "reproduction": {
+    "script": "reproduce.py",
+    "scriptSha256": "bae1bfc58d3c150b5d911473f019f7909514af1c1e88e9a89989a815e7414727",
+    "command": "python reproduce.py --pph /path/to/installed/skills/pixel-perfect-ui-clone/scripts/pph.mjs",
+    "skillRepository": "https://github.com/patshin/pixel-perfect-ui-clone",
+    "skillCommit": "1b37d5fabcc95ae64365a43da1ccdb9bf6f6a41d",
+    "instrumentHashes": {
+      "pph.mjs": "1f3b07b47f3b1c1301fc086eb6f8db644df520a9512279e41e19822463428ee4",
+      "runtime.mjs": "4180372832771326662bce808f6b3d4c1783e7ff704851ee5801b62c7f4eccac",
+      "prepare.py": "f8d18f7726cf79292f1bb4e7d83aa7328ca8c6bafd761a09faaf7748404e2528",
+      "measure.py": "a7d37eba8c9f3e78fad4f8b09a0228ddef5b0f20cab4414d63988a3182e3169f"
+    },
+    "python": "3.12.16",
+    "pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "node": "v24.22.3"
+  },
+  "metricDefinitions": {
+    "coordinates": "Source-image physical pixels and received-image physical pixels. DPR 1 is a helper convention; no CSS viewport is observed.",
+    "preparation": "Prepare preserved native dimensions. Color handling uses the source ICC profile when present, and assumes sRGB otherwise.",
+    "fixedRegions": "Three fixed diagonal squares in fractional image coordinates. Centers at (1/4,1/4), (1/2,1/2), (3/4,3/4); each spans 1/8 of image width and 1/8 of image height. Independently floor all bounds and centers in each native raster. Units are physical pixels.",
+    "colorComparison": "For this separate diagnostic only, the prepared unwatermarked source is downsampled with Pillow LANCZOS to the exact independent file dimensions of each recipient. Read every received pixel in each predetermined corresponding region. Mean absolute error averages all three 8-bit sRGB channels equally. Signed channel change is received minus resampled source. No fitted alignment, denoise or image shift.",
+    "contrastCentroid": "In each fixed crop compute the center of gradient magnitude from sRGB-weighted luminance (0.2126,0.7152,0.0722). The statistic measures change in the distribution of contrast within the crop after the full route. It is sensitive to compression, color, watermarking and resampling. It does not estimate UI boundary displacement."
+  },
+  "files": {
+    "sunset": {
+      "source": {
+        "member": "hard.jpg",
+        "manifestKind": "original",
+        "markerIdInUpstreamManifest": null,
+        "sha256": "2456ed05f94374b358c47227d21dce25a2ccd9d498bdd4c46e29e80b9d46c3e4",
+        "bytes": 1311524,
+        "nativeDimensions": [
+          4209,
+          2458
+        ],
+        "widthOverHeight": 1.71236778,
+        "chromaSubsampling": "4:4:4",
+        "jpegQuantizationTableMeans": {
+          "0": 11.5,
+          "1": 17.3438
+        },
+        "jpegQuantizationTableSHA256": {
+          "0": "c49dc6c5160868dffa8d823af346f85980c4d67efd1817013d9302b68866477e",
+          "1": "533d2542da5da08b11c15e538f805f2a4652eae77f4d7f3345337c452c5d9c50"
+        },
+        "preparedPixelFileSha256": "88a3f4217e2fea19df842db6cde14c9c18b320965737a1202e6a9ccc7dfcacb4",
+        "preparationOperations": [
+          {
+            "operation": "exif_transpose",
+            "orientation": 1,
+            "applied": false,
+            "size": [
+              4209,
+              2458
+            ]
+          },
+          {
+            "operation": "icc_to_srgb",
+            "embeddedProfileSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e"
+          }
+        ],
+        "fixedRegionsObservedPixels": [
+          {
+            "id": "quarter",
+            "x": 789,
+            "y": 460,
+            "width": 526,
+            "height": 308
+          },
+          {
+            "id": "center",
+            "x": 1841,
+            "y": 1075,
+            "width": 526,
+            "height": 307
+          },
+          {
+            "id": "three_quarters",
+            "x": 2893,
+            "y": 1689,
+            "width": 526,
+            "height": 308
+          }
+        ],
+        "observedCenterSamples": [
+          {
+            "x": 1052,
+            "y": 614,
+            "rgb": [
+              64,
+              149,
+              214
+            ],
+            "median5x5Rgb": [
+              66,
+              151,
+              216
+            ]
+          },
+          {
+            "x": 2104,
+            "y": 1229,
+            "rgb": [
+              204,
+              209,
+              212
+            ],
+            "median5x5Rgb": [
+              205,
+              210,
+              213
+            ]
+          },
+          {
+            "x": 3156,
+            "y": 1843,
+            "rgb": [
+              254,
+              165,
+              47
+            ],
+            "median5x5Rgb": [
+              255,
+              166,
+              48
+            ]
+          }
+        ],
+        "skillCommands": [
+          [
+            "prepare",
+            "--input",
+            "artifacts/sunset/source/input.jpg",
+            "--output",
+            "artifacts/sunset/source/native.png",
+            "--width",
+            "4209",
+            "--height",
+            "2458",
+            "--source-type",
+            "photo",
+            "--dpr",
+            "1"
+          ],
+          [
+            "measure",
+            "--input",
+            "artifacts/sunset/source/native.png",
+            "--out",
+            "artifacts/sunset/source/measure",
+            "--grid",
+            "400",
+            "--points",
+            "1052,614;2104,1229;3156,1843",
+            "--regions",
+            "artifacts/sunset/source/regions.json"
+          ]
+        ]
+      },
+      "WeChat": {
+        "member": "received/wechat-hard.JPG",
+        "manifestKind": "received file",
+        "markerIdInUpstreamManifest": "10fbd24e1e",
+        "sha256": "3b75289440711eb03d9351cb6cae66f336669abc3878bd185e63d4672e3c76d4",
+        "bytes": 67074,
+        "nativeDimensions": [
+          1644,
+          960
+        ],
+        "widthOverHeight": 1.7125,
+        "chromaSubsampling": "4:2:0",
+        "jpegQuantizationTableMeans": {
+          "0": 27.7031,
+          "1": 41.7031
+        },
+        "jpegQuantizationTableSHA256": {
+          "0": "f2db926d1d412baaae81318ac6571c4abcae0c68f73d7fa056f791ef2de0bb4b",
+          "1": "578fa62505fa5f0d05af2d55c3b32f6f46bf7732f7fea9118fad3dc8007eaf9f"
+        },
+        "preparedPixelFileSha256": "3d9b1157c761680664e9358ac48b256e6019be2969031da7484730e7a7de39d7",
+        "preparationOperations": [
+          {
+            "operation": "exif_transpose",
+            "orientation": 1,
+            "applied": false,
+            "size": [
+              1644,
+              960
+            ]
+          },
+          {
+            "operation": "assume_srgb",
+            "embeddedProfile": false
+          }
+        ],
+        "fixedRegionsObservedPixels": [
+          {
+            "id": "quarter",
+            "x": 308,
+            "y": 180,
+            "width": 205,
+            "height": 120
+          },
+          {
+            "id": "center",
+            "x": 719,
+            "y": 420,
+            "width": 205,
+            "height": 120
+          },
+          {
+            "id": "three_quarters",
+            "x": 1130,
+            "y": 660,
+            "width": 205,
+            "height": 120
+          }
+        ],
+        "observedCenterSamples": [
+          {
+            "x": 411,
+            "y": 240,
+            "rgb": [
+              67,
+              152,
+              219
+            ],
+            "median5x5Rgb": [
+              67,
+              151,
+              218
+            ]
+          },
+          {
+            "x": 822,
+            "y": 480,
+            "rgb": [
+              205,
+              211,
+              211
+            ],
+            "median5x5Rgb": [
+              204,
+              211,
+              211
+            ]
+          },
+          {
+            "x": 1233,
+            "y": 720,
+            "rgb": [
+              251,
+              168,
+              36
+            ],
+            "median5x5Rgb": [
+              251,
+              165,
+              39
+            ]
+          }
+        ],
+        "skillCommands": [
+          [
+            "prepare",
+            "--input",
+            "artifacts/sunset/wechat/input.jpg",
+            "--output",
+            "artifacts/sunset/wechat/native.png",
+            "--width",
+            "1644",
+            "--height",
+            "960",
+            "--source-type",
+            "photo",
+            "--dpr",
+            "1"
+          ],
+          [
+            "measure",
+            "--input",
+            "artifacts/sunset/wechat/native.png",
+            "--out",
+            "artifacts/sunset/wechat/measure",
+            "--grid",
+            "400",
+            "--points",
+            "411,240;822,480;1233,720",
+            "--regions",
+            "artifacts/sunset/wechat/regions.json"
+          ]
+        ]
+      },
+      "WhatsApp": {
+        "member": "received/whatsapp-hard.jpeg",
+        "manifestKind": "received file",
+        "markerIdInUpstreamManifest": "269b44e027",
+        "sha256": "b442f05888f06ece2fc5fb8c6ed768513486c69212c5d11dea4e8ee55b132d10",
+        "bytes": 154740,
+        "nativeDimensions": [
+          1600,
+          934
+        ],
+        "widthOverHeight": 1.7130621,
+        "chromaSubsampling": "4:2:0",
+        "jpegQuantizationTableMeans": {
+          "0": 9.25,
+          "1": 13.9219
+        },
+        "jpegQuantizationTableSHA256": {
+          "0": "3a38d3fbf7a420a06503d98a883064bc8f49c8d460c27b36a6382832ac8b2cf4",
+          "1": "0b31c3704cd59aa4445773039ce3d5f47065e70362a5551024a1b93f36166948"
+        },
+        "preparedPixelFileSha256": "a2caf2f7e64711bd97cf58c0cb0bc28a48f088f97596e9d538807263be0d0203",
+        "preparationOperations": [
+          {
+            "operation": "exif_transpose",
+            "orientation": 1,
+            "applied": false,
+            "size": [
+              1600,
+              934
+            ]
+          },
+          {
+            "operation": "icc_to_srgb",
+            "embeddedProfileSha256": "12afb4d9953adee0607d347daee5b78b18d6b3cab2d572b88970703f5edb37bc"
+          }
+        ],
+        "fixedRegionsObservedPixels": [
+          {
+            "id": "quarter",
+            "x": 300,
+            "y": 175,
+            "width": 200,
+            "height": 116
+          },
+          {
+            "id": "center",
+            "x": 700,
+            "y": 408,
+            "width": 200,
+            "height": 117
+          },
+          {
+            "id": "three_quarters",
+            "x": 1100,
+            "y": 642,
+            "width": 200,
+            "height": 116
+          }
+        ],
+        "observedCenterSamples": [
+          {
+            "x": 400,
+            "y": 233,
+            "rgb": [
+              67,
+              151,
+              221
+            ],
+            "median5x5Rgb": [
+              66,
+              151,
+              219
+            ]
+          },
+          {
+            "x": 800,
+            "y": 467,
+            "rgb": [
+              207,
+              211,
+              214
+            ],
+            "median5x5Rgb": [
+              206,
+              210,
+              213
+            ]
+          },
+          {
+            "x": 1200,
+            "y": 700,
+            "rgb": [
+              253,
+              165,
+              42
+            ],
+            "median5x5Rgb": [
+              253,
+              163,
+              44
+            ]
+          }
+        ],
+        "skillCommands": [
+          [
+            "prepare",
+            "--input",
+            "artifacts/sunset/whatsapp/input.jpg",
+            "--output",
+            "artifacts/sunset/whatsapp/native.png",
+            "--width",
+            "1600",
+            "--height",
+            "934",
+            "--source-type",
+            "photo",
+            "--dpr",
+            "1"
+          ],
+          [
+            "measure",
+            "--input",
+            "artifacts/sunset/whatsapp/native.png",
+            "--out",
+            "artifacts/sunset/whatsapp/measure",
+            "--grid",
+            "400",
+            "--points",
+            "400,233;800,467;1200,700",
+            "--regions",
+            "artifacts/sunset/whatsapp/regions.json"
+          ]
+        ]
+      }
+    },
+    "portrait": {
+      "source": {
+        "member": "portrait.jpg",
+        "manifestKind": "original",
+        "markerIdInUpstreamManifest": null,
+        "sha256": "644bb1082cc57ec95b20067eb9b3f82f0c1f16f9a692dd8a861b5a0b02fa8c00",
+        "bytes": 3378803,
+        "nativeDimensions": [
+          5184,
+          3456
+        ],
+        "widthOverHeight": 1.5,
+        "chromaSubsampling": "4:4:4",
+        "jpegQuantizationTableMeans": {
+          "0": 8.3594,
+          "1": 11.7188
+        },
+        "jpegQuantizationTableSHA256": {
+          "0": "728fab36f03e4e88777b575b29d5b1331c3556cecdce03443ee450d5f84c30c0",
+          "1": "4b0b1d842914cfdce5ee8c3d5ae898cb053b761bb193067afc42fea212c8ae98"
+        },
+        "preparedPixelFileSha256": "c7ebd91fd3e6ab4fcebd5af908c303ade42bfc9999a7165fea3b84e9f393570b",
+        "preparationOperations": [
+          {
+            "operation": "exif_transpose",
+            "orientation": 1,
+            "applied": false,
+            "size": [
+              5184,
+              3456
+            ]
+          },
+          {
+            "operation": "icc_to_srgb",
+            "embeddedProfileSha256": "e5f6ffb83b6d3491301dd750975684cc5cc2a1951c994a14b08cfdaa0d75a041"
+          }
+        ],
+        "fixedRegionsObservedPixels": [
+          {
+            "id": "quarter",
+            "x": 972,
+            "y": 648,
+            "width": 648,
+            "height": 432
+          },
+          {
+            "id": "center",
+            "x": 2268,
+            "y": 1512,
+            "width": 648,
+            "height": 432
+          },
+          {
+            "id": "three_quarters",
+            "x": 3564,
+            "y": 2376,
+            "width": 648,
+            "height": 432
+          }
+        ],
+        "observedCenterSamples": [
+          {
+            "x": 1296,
+            "y": 864,
+            "rgb": [
+              146,
+              90,
+              61
+            ],
+            "median5x5Rgb": [
+              145,
+              90,
+              61
+            ]
+          },
+          {
+            "x": 2592,
+            "y": 1728,
+            "rgb": [
+              240,
+              216,
+              195
+            ],
+            "median5x5Rgb": [
+              239,
+              215,
+              194
+            ]
+          },
+          {
+            "x": 3888,
+            "y": 2592,
+            "rgb": [
+              232,
+              224,
+              224
+            ],
+            "median5x5Rgb": [
+              230,
+              222,
+              222
+            ]
+          }
+        ],
+        "skillCommands": [
+          [
+            "prepare",
+            "--input",
+            "artifacts/portrait/source/input.jpg",
+            "--output",
+            "artifacts/portrait/source/native.png",
+            "--width",
+            "5184",
+            "--height",
+            "3456",
+            "--source-type",
+            "photo",
+            "--dpr",
+            "1"
+          ],
+          [
+            "measure",
+            "--input",
+            "artifacts/portrait/source/native.png",
+            "--out",
+            "artifacts/portrait/source/measure",
+            "--grid",
+            "400",
+            "--points",
+            "1296,864;2592,1728;3888,2592",
+            "--regions",
+            "artifacts/portrait/source/regions.json"
+          ]
+        ]
+      },
+      "WeChat": {
+        "member": "received/wechat-portrait.JPG",
+        "manifestKind": "received file",
+        "markerIdInUpstreamManifest": "964ce384f0",
+        "sha256": "37077a894b968cbb4a3a32f7285df92ff3f0d95ed932593c1110fa82ab77885e",
+        "bytes": 301937,
+        "nativeDimensions": [
+          1920,
+          1280
+        ],
+        "widthOverHeight": 1.5,
+        "chromaSubsampling": "4:2:0",
+        "jpegQuantizationTableMeans": {
+          "0": 8.5781,
+          "1": 13.8906
+        },
+        "jpegQuantizationTableSHA256": {
+          "0": "0b7474279dcb4686bbcd9f1f0a8400da29d308b7c2fbe72188c5b121241749d9",
+          "1": "d0fc291548c29b72d567a860a7b97b7a572e4b6b4b2e7ac22a0a41dfeab5c955"
+        },
+        "preparedPixelFileSha256": "367037229802725081146850a200d776e0216bc1f60d3571b40cfdedd87ffa73",
+        "preparationOperations": [
+          {
+            "operation": "exif_transpose",
+            "orientation": 1,
+            "applied": false,
+            "size": [
+              1920,
+              1280
+            ]
+          },
+          {
+            "operation": "assume_srgb",
+            "embeddedProfile": false
+          }
+        ],
+        "fixedRegionsObservedPixels": [
+          {
+            "id": "quarter",
+            "x": 360,
+            "y": 240,
+            "width": 240,
+            "height": 160
+          },
+          {
+            "id": "center",
+            "x": 840,
+            "y": 560,
+            "width": 240,
+            "height": 160
+          },
+          {
+            "id": "three_quarters",
+            "x": 1320,
+            "y": 880,
+            "width": 240,
+            "height": 160
+          }
+        ],
+        "observedCenterSamples": [
+          {
+            "x": 480,
+            "y": 320,
+            "rgb": [
+              129,
+              88,
+              60
+            ],
+            "median5x5Rgb": [
+              129,
+              88,
+              61
+            ]
+          },
+          {
+            "x": 960,
+            "y": 640,
+            "rgb": [
+              234,
+              215,
+              198
+            ],
+            "median5x5Rgb": [
+              234,
+              215,
+              196
+            ]
+          },
+          {
+            "x": 1440,
+            "y": 960,
+            "rgb": [
+              227,
+              219,
+              217
+            ],
+            "median5x5Rgb": [
+              227,
+              219,
+              217
+            ]
+          }
+        ],
+        "skillCommands": [
+          [
+            "prepare",
+            "--input",
+            "artifacts/portrait/wechat/input.jpg",
+            "--output",
+            "artifacts/portrait/wechat/native.png",
+            "--width",
+            "1920",
+            "--height",
+            "1280",
+            "--source-type",
+            "photo",
+            "--dpr",
+            "1"
+          ],
+          [
+            "measure",
+            "--input",
+            "artifacts/portrait/wechat/native.png",
+            "--out",
+            "artifacts/portrait/wechat/measure",
+            "--grid",
+            "400",
+            "--points",
+            "480,320;960,640;1440,960",
+            "--regions",
+            "artifacts/portrait/wechat/regions.json"
+          ]
+        ]
+      },
+      "WhatsApp": {
+        "member": "received/whatsapp-portrait.jpeg",
+        "manifestKind": "received file",
+        "markerIdInUpstreamManifest": "dc7cb530fc",
+        "sha256": "9925c631a173ad6ccbf1176e6bc1deaf4b711aed82aa02bebf6198030eab21bd",
+        "bytes": 316768,
+        "nativeDimensions": [
+          1600,
+          1066
+        ],
+        "widthOverHeight": 1.50093809,
+        "chromaSubsampling": "4:2:0",
+        "jpegQuantizationTableMeans": {
+          "0": 9.25,
+          "1": 13.9219
+        },
+        "jpegQuantizationTableSHA256": {
+          "0": "3a38d3fbf7a420a06503d98a883064bc8f49c8d460c27b36a6382832ac8b2cf4",
+          "1": "0b31c3704cd59aa4445773039ce3d5f47065e70362a5551024a1b93f36166948"
+        },
+        "preparedPixelFileSha256": "283d1fba1f01d3dfeb7e004224b7bad96e40b34fa7575c0025b714e3b85d4043",
+        "preparationOperations": [
+          {
+            "operation": "exif_transpose",
+            "orientation": 1,
+            "applied": false,
+            "size": [
+              1600,
+              1066
+            ]
+          },
+          {
+            "operation": "icc_to_srgb",
+            "embeddedProfileSha256": "12afb4d9953adee0607d347daee5b78b18d6b3cab2d572b88970703f5edb37bc"
+          }
+        ],
+        "fixedRegionsObservedPixels": [
+          {
+            "id": "quarter",
+            "x": 300,
+            "y": 199,
+            "width": 200,
+            "height": 134
+          },
+          {
+            "id": "center",
+            "x": 700,
+            "y": 466,
+            "width": 200,
+            "height": 133
+          },
+          {
+            "id": "three_quarters",
+            "x": 1100,
+            "y": 732,
+            "width": 200,
+            "height": 134
+          }
+        ],
+        "observedCenterSamples": [
+          {
+            "x": 400,
+            "y": 266,
+            "rgb": [
+              142,
+              87,
+              56
+            ],
+            "median5x5Rgb": [
+              143,
+              88,
+              58
+            ]
+          },
+          {
+            "x": 800,
+            "y": 533,
+            "rgb": [
+              240,
+              215,
+              195
+            ],
+            "median5x5Rgb": [
+              240,
+              215,
+              195
+            ]
+          },
+          {
+            "x": 1200,
+            "y": 799,
+            "rgb": [
+              231,
+              221,
+              222
+            ],
+            "median5x5Rgb": [
+              230,
+              221,
+              220
+            ]
+          }
+        ],
+        "skillCommands": [
+          [
+            "prepare",
+            "--input",
+            "artifacts/portrait/whatsapp/input.jpg",
+            "--output",
+            "artifacts/portrait/whatsapp/native.png",
+            "--width",
+            "1600",
+            "--height",
+            "1066",
+            "--source-type",
+            "photo",
+            "--dpr",
+            "1"
+          ],
+          [
+            "measure",
+            "--input",
+            "artifacts/portrait/whatsapp/native.png",
+            "--out",
+            "artifacts/portrait/whatsapp/measure",
+            "--grid",
+            "400",
+            "--points",
+            "400,266;800,533;1200,799",
+            "--regions",
+            "artifacts/portrait/whatsapp/regions.json"
+          ]
+        ]
+      }
+    }
+  },
+  "pairedMeasurements": [
+    {
+      "subject": "sunset",
+      "route": "WeChat",
+      "widthScale": 0.390591589,
+      "heightScale": 0.390561432,
+      "aspectRatioRelativeChangePercent": 0.007722,
+      "receivedPercentOfOriginalBytes": 5.1142,
+      "regions": [
+        {
+          "id": "quarter",
+          "physicalPixels": 24600,
+          "rgbMeanAbsoluteError8bit": 2.3772,
+          "meanReceivedMinusSourceRGB": [
+            0.0803,
+            -0.4529,
+            0.0845
+          ],
+          "contrastCentroidDeltaReceivedPx": [
+            1.4288,
+            -5.6598
+          ]
+        },
+        {
+          "id": "center",
+          "physicalPixels": 24600,
+          "rgbMeanAbsoluteError8bit": 2.0963,
+          "meanReceivedMinusSourceRGB": [
+            -1.5795,
+            -1.6323,
+            -1.6136
+          ],
+          "contrastCentroidDeltaReceivedPx": [
+            6.4497,
+            0.1877
+          ]
+        },
+        {
+          "id": "three_quarters",
+          "physicalPixels": 24600,
+          "rgbMeanAbsoluteError8bit": 3.8147,
+          "meanReceivedMinusSourceRGB": [
+            -2.9254,
+            -2.8661,
+            -2.2883
+          ],
+          "contrastCentroidDeltaReceivedPx": [
+            -3.2632,
+            0.4734
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "sunset",
+      "route": "WhatsApp",
+      "widthScale": 0.3801378,
+      "heightScale": 0.379983727,
+      "aspectRatioRelativeChangePercent": 0.040547,
+      "receivedPercentOfOriginalBytes": 11.79849,
+      "regions": [
+        {
+          "id": "quarter",
+          "physicalPixels": 23200,
+          "rgbMeanAbsoluteError8bit": 2.2459,
+          "meanReceivedMinusSourceRGB": [
+            -0.3891,
+            -0.3355,
+            -0.1854
+          ],
+          "contrastCentroidDeltaReceivedPx": [
+            1.6197,
+            -2.7183
+          ]
+        },
+        {
+          "id": "center",
+          "physicalPixels": 23400,
+          "rgbMeanAbsoluteError8bit": 1.8527,
+          "meanReceivedMinusSourceRGB": [
+            -1.2606,
+            -1.325,
+            -1.2587
+          ],
+          "contrastCentroidDeltaReceivedPx": [
+            3.5433,
+            1.6288
+          ]
+        },
+        {
+          "id": "three_quarters",
+          "physicalPixels": 23200,
+          "rgbMeanAbsoluteError8bit": 2.7659,
+          "meanReceivedMinusSourceRGB": [
+            -2.0511,
+            -2.1484,
+            -1.745
+          ],
+          "contrastCentroidDeltaReceivedPx": [
+            -0.7421,
+            -0.0821
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "portrait",
+      "route": "WeChat",
+      "widthScale": 0.37037037,
+      "heightScale": 0.37037037,
+      "aspectRatioRelativeChangePercent": 0.0,
+      "receivedPercentOfOriginalBytes": 8.93621,
+      "regions": [
+        {
+          "id": "quarter",
+          "physicalPixels": 38400,
+          "rgbMeanAbsoluteError8bit": 7.1632,
+          "meanReceivedMinusSourceRGB": [
+            -12.6049,
+            -0.2965,
+            2.5452
+          ],
+          "contrastCentroidDeltaReceivedPx": [
+            2.1514,
+            0.907
+          ]
+        },
+        {
+          "id": "center",
+          "physicalPixels": 38400,
+          "rgbMeanAbsoluteError8bit": 6.13,
+          "meanReceivedMinusSourceRGB": [
+            -7.7942,
+            -1.4994,
+            -0.6072
+          ],
+          "contrastCentroidDeltaReceivedPx": [
+            3.4173,
+            -0.1897
+          ]
+        },
+        {
+          "id": "three_quarters",
+          "physicalPixels": 38400,
+          "rgbMeanAbsoluteError8bit": 4.3298,
+          "meanReceivedMinusSourceRGB": [
+            -4.2912,
+            -1.2103,
+            -1.5599
+          ],
+          "contrastCentroidDeltaReceivedPx": [
+            0.19,
+            0.0786
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "portrait",
+      "route": "WhatsApp",
+      "widthScale": 0.308641975,
+      "heightScale": 0.308449074,
+      "aspectRatioRelativeChangePercent": 0.062539,
+      "receivedPercentOfOriginalBytes": 9.37515,
+      "regions": [
+        {
+          "id": "quarter",
+          "physicalPixels": 26800,
+          "rgbMeanAbsoluteError8bit": 2.2503,
+          "meanReceivedMinusSourceRGB": [
+            -0.1051,
+            -0.3526,
+            -0.1677
+          ],
+          "contrastCentroidDeltaReceivedPx": [
+            -0.5566,
+            -0.0673
+          ]
+        },
+        {
+          "id": "center",
+          "physicalPixels": 26600,
+          "rgbMeanAbsoluteError8bit": 3.1077,
+          "meanReceivedMinusSourceRGB": [
+            -0.8988,
+            -0.9839,
+            -1.1035
+          ],
+          "contrastCentroidDeltaReceivedPx": [
+            0.9655,
+            0.2548
+          ]
+        },
+        {
+          "id": "three_quarters",
+          "physicalPixels": 26800,
+          "rgbMeanAbsoluteError8bit": 2.0382,
+          "meanReceivedMinusSourceRGB": [
+            -0.4707,
+            -0.7181,
+            -0.7501
+          ],
+          "contrastCentroidDeltaReceivedPx": [
+            -0.2823,
+            -0.0447
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusions": [
+    "The archived JPEG files for both WeChat receipts and both WhatsApp receipts are smaller in bytes and dimensions than their corresponding CC0 photographic originals. All four receipts are 4:2:0, while the originals are 4:4:4.",
+    "The currently installed public skill successfully prepared and measured all six native inputs with fixed points and regions. The route-level pixel differences in these photos quantify differences for these particular archived observations."
+  ],
+  "limits": [
+    "The publisher's pre-send JPEGs bearing the distinct per-route watermark IDs are absent from this release. Size and color changes from each unmarked source to each receipt include watermarking, resizing, JPEG encoding and metadata/color handling. They cannot isolate the app codec or compare platform quality causally.",
+    "Photo texture and contrast centroids do not validate a UI component's geometry, text, numeric punctuation, CSS accuracy, OCR or reconstruction success. The sample does not estimate any population success rate, app setting policy or current codec behavior.",
+    "The publisher documents default photo quality on 7 October 2026; the sender/receiver client versions and concrete device settings are unverified here. Screenshots of chat conversations were excluded."
+  ]
+}

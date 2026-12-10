@@ -24,6 +24,8 @@ Measure supported straight edges at subpixel resolution. Test candidate text, in
 
 [Blurred reference case and measurements](docs/cases/blurred-reference/) · [Region inspection](skills/pixel-perfect-ui-clone/references/blurred-regions.md)
 
+[Native screenshot, real Matrix and iPad camera tests](docs/cases/native-chat-tablet/)
+
 ## When to use this skill
 
 | Starting point | What you can verify |

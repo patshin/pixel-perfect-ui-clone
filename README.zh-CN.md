@@ -35,6 +35,8 @@ npx skills add patshin/pixel-perfect-ui-clone --skill pixel-perfect-ui-clone
 
 [模糊输入、清晰还原与盲测结果](docs/cases/blurred-reference/) · [局部测量用法](skills/pixel-perfect-ui-clone/references/blurred-regions.md)
 
+[查看中文看板原图、真实聊天收件和 iPad 实拍盲测](docs/cases/native-chat-tablet/README.zh-CN.md)
+
 ## 安装与本地验证
 
 安装器需要 Node.js 22.20+。本地工具需要 Node.js 20+、Python 3.11+ 和可启动的 Chrome 或 Chromium。若要安装到当前项目的 Codex，在上方命令末尾加上 `--agent codex --copy --yes`。从仓库根目录可以运行：

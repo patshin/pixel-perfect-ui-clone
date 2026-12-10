@@ -1,0 +1,170 @@
+[
+  {
+    "page": "page-03",
+    "width": 480,
+    "scenario": "stronger",
+    "expected": "prefer_proposal",
+    "actual": "prefer_proposal"
+  },
+  {
+    "page": "page-03",
+    "width": 480,
+    "scenario": "reverse",
+    "expected": "prefer_baseline",
+    "actual": "prefer_baseline"
+  },
+  {
+    "page": "page-03",
+    "width": 480,
+    "scenario": "tie",
+    "expected": "tie",
+    "actual": "tie"
+  },
+  {
+    "page": "page-03",
+    "width": 480,
+    "scenario": "tradeoff",
+    "expected": "mixed",
+    "actual": "mixed"
+  },
+  {
+    "page": "page-03",
+    "width": 800,
+    "scenario": "stronger",
+    "expected": "prefer_proposal",
+    "actual": "prefer_proposal"
+  },
+  {
+    "page": "page-03",
+    "width": 800,
+    "scenario": "reverse",
+    "expected": "prefer_baseline",
+    "actual": "prefer_baseline"
+  },
+  {
+    "page": "page-03",
+    "width": 800,
+    "scenario": "tie",
+    "expected": "tie",
+    "actual": "tie"
+  },
+  {
+    "page": "page-03",
+    "width": 800,
+    "scenario": "tradeoff",
+    "expected": "mixed",
+    "actual": "mixed"
+  },
+  {
+    "page": "page-05",
+    "width": 480,
+    "scenario": "stronger",
+    "expected": "prefer_proposal",
+    "actual": "prefer_proposal"
+  },
+  {
+    "page": "page-05",
+    "width": 480,
+    "scenario": "reverse",
+    "expected": "prefer_baseline",
+    "actual": "prefer_baseline"
+  },
+  {
+    "page": "page-05",
+    "width": 480,
+    "scenario": "tie",
+    "expected": "tie",
+    "actual": "tie"
+  },
+  {
+    "page": "page-05",
+    "width": 480,
+    "scenario": "tradeoff",
+    "expected": "mixed",
+    "actual": "mixed"
+  },
+  {
+    "page": "page-05",
+    "width": 800,
+    "scenario": "stronger",
+    "expected": "prefer_proposal",
+    "actual": "prefer_proposal"
+  },
+  {
+    "page": "page-05",
+    "width": 800,
+    "scenario": "reverse",
+    "expected": "prefer_baseline",
+    "actual": "prefer_baseline"
+  },
+  {
+    "page": "page-05",
+    "width": 800,
+    "scenario": "tie",
+    "expected": "tie",
+    "actual": "tie"
+  },
+  {
+    "page": "page-05",
+    "width": 800,
+    "scenario": "tradeoff",
+    "expected": "mixed",
+    "actual": "mixed"
+  },
+  {
+    "page": "page-06",
+    "width": 480,
+    "scenario": "stronger",
+    "expected": "prefer_proposal",
+    "actual": "prefer_proposal"
+  },
+  {
+    "page": "page-06",
+    "width": 480,
+    "scenario": "reverse",
+    "expected": "prefer_baseline",
+    "actual": "prefer_baseline"
+  },
+  {
+    "page": "page-06",
+    "width": 480,
+    "scenario": "tie",
+    "expected": "tie",
+    "actual": "tie"
+  },
+  {
+    "page": "page-06",
+    "width": 480,
+    "scenario": "tradeoff",
+    "expected": "mixed",
+    "actual": "mixed"
+  },
+  {
+    "page": "page-06",
+    "width": 800,
+    "scenario": "stronger",
+    "expected": "prefer_proposal",
+    "actual": "prefer_proposal"
+  },
+  {
+    "page": "page-06",
+    "width": 800,
+    "scenario": "reverse",
+    "expected": "prefer_baseline",
+    "actual": "prefer_baseline"
+  },
+  {
+    "page": "page-06",
+    "width": 800,
+    "scenario": "tie",
+    "expected": "tie",
+    "actual": "tie"
+  },
+  {
+    "page": "page-06",
+    "width": 800,
+    "scenario": "tradeoff",
+    "expected": "mixed",
+    "actual": "mixed"
+  }
+]

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>站点运营</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f6f2;
+      --ink: #1e2a30;
+      --accent: #4b677d;
+      --rule: #bdc6c6;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: Arial, "Noto Sans CJK SC", sans-serif; }
+    main { margin: 0 40px; }
+    header { height: 82px; display: flex; align-items: center; justify-content: space-between; padding-top: 6px; }
+    h1 { margin: 0; font-family: "Noto Sans CJK SC", sans-serif; font-size: 29px; letter-spacing: .5px; position: relative; top: 1px; line-height: 42px; }
+    time { font: 13px "Noto Sans CJK SC", sans-serif; position: relative; top: 1px; }
+    .summary { display: grid; grid-template-columns: repeat(3, 1fr); background: white; height: 85px; border-top: 3px solid var(--accent); padding: 11px 18px 12px; }
+    dl, dd { margin: 0; }
+    dt { font-family: "Noto Sans CJK SC", sans-serif; font-size: 12.5px; line-height: 21px; color: #52616b; }
+    dd { position: relative; top: 2px; font-size: 27px; font-weight: bold; line-height: 33px; color: var(--accent); }
+    section { background: white; }
+    .chart { margin-top: 16px; height: 184px; padding: 12px 18px 0; }
+    h2 { font-family: "Noto Sans CJK SC", sans-serif; margin: 0; font-size: 17px; line-height: 26px; }
+    svg { display: block; width: 100%; height: 136px; overflow: visible; }
+    .ticks { fill: var(--ink); font-size: 13px; text-anchor: end; transform: translateY(-1px); }
+    .grid { stroke: var(--rule); fill: none; stroke-width: 1; }
+    .series { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; }
+    .records { margin-top: 12px; padding: 12px 18px 12px; }
+    .records h2 { line-height: 26px; margin-bottom: 6px; }
+    table { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed; }
+    th, td { text-align: right; padding: 0 10px; white-space: nowrap; font-weight: normal; }
+    th:nth-child(-n+2), td:nth-child(-n+2) { text-align: left; }
+    th { height: 26px; font-size: 13px; background: #e9eeec; }
+    td { height: 34px; font-size: 14px; border-bottom: 1px solid #b7c2c1; }
+    td:nth-child(n+3) { font-family: "Noto Sans CJK SC", sans-serif; }
+    tbody tr:nth-child(even) { background: #f9faf8; }
+    @media (max-width: 720px) {
+      main { margin-inline: 16px; }
+      .records { overflow-x: auto; }
+      table { min-width: 520px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header><h1>站点运营</h1><time datetime="2026-11-21">2026 / 11 / 21</time></header>
+    <section class="summary" aria-label="运营指标">
+      <dl><dt>已处理（万件）</dt><dd>38.5</dd></dl>
+      <dl><dt>较上月</dt><dd>+2.16%</dd></dl>
+      <dl><dt>在途占比</dt><dd>26.3%</dd></dl>
+    </section>
+    <section class="chart" aria-labelledby="hub">
+      <h2 id="hub">北区枢纽</h2>
+      <svg role="img" aria-labelledby="plot-title" viewBox="0 0 1028 136" preserveAspectRatio="none">
+        <title id="plot-title">北区枢纽折线图</title>
+        <g class="grid"><path d="M32 21.5H1020 M32 44.5H1020 M32 67.5H1020 M32 90.5H1020 M32 113.5H1020"/></g>
+        <g class="ticks">
+          <text x="26" y="25.5">92</text><text x="26" y="48.5">69</text>
+          <text x="26" y="71.5">46</text><text x="26" y="94.5">23</text>
+          <text x="26" y="117.5">0</text>
+        </g>
+        <!-- 源图未标注各点数值，坐标据可见折线恢复。 -->
+        <polyline class="series" points="32,98.5 150.7,73.5 274.2,82.3 417.5,57 555.8,62.8 715.8,39.5 842.2,55 1020,27"/>
+      </svg>
+    </section>
+    <section class="records" aria-labelledby="details">
+      <h2 id="details">作业明细</h2>
+      <table aria-labelledby="details">
+        <thead><tr><th scope="col">站点</th><th scope="col">状态</th><th scope="col">运单数</th><th scope="col">异常率</th><th scope="col">更新时间</th></tr></thead>
+        <tbody>
+          <tr><td>淞南站</td><td>在途</td><td>177</td><td>1.09%</td><td>15:25</td></tr>
+          <tr><td>北苑站</td><td>已到达</td><td>194</td><td>1.18%</td><td>16:25</td></tr>
+          <tr><td>东港站</td><td>待发运</td><td>211</td><td>1.27%</td><td>17:25</td></tr>
+          <tr><td>南岭站</td><td>在途</td><td>228</td><td>1.36%</td><td>18:25</td></tr>
+          <tr><td>河西站</td><td>已到达</td><td>245</td><td>1.45%</td><td>19:25</td></tr>
+          <tr><td>城东站</td><td>待发运</td><td>262</td><td>1.54%</td><td>20:25</td></tr>
+          <tr><td>临江站</td><td>在途</td><td>279</td><td>1.63%</td><td>21:25</td></tr>
+          <tr><td>新桥站</td><td>已到达</td><td>296</td><td>1.72%</td><td>22:25</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <script>
+    // 文本保持原生 DOM，可直接改写。折线顶点可在上方 SVG points 中编辑。
+    document.querySelectorAll("h1, h2, time, dt, dd, th, td").forEach(element => {
+      element.contentEditable = "plaintext-only";
+      element.spellcheck = false;
+    });
+  </script>
+</body>
+</html>

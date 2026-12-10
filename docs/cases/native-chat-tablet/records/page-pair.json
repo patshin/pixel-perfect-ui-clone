@@ -1,0 +1,259 @@
+{
+  "browser": "158.0.8127.0",
+  "viewport": [
+    1144,
+    752
+  ],
+  "outputs": {
+    "before": {
+      "matchPercent": 99.79018654218123,
+      "diffPixels": 1805,
+      "exactRgbaPercent": 97.1814090165154,
+      "meanAbsoluteRgbaError": 0.14667965843996428,
+      "regionMatchPercent": {
+        "table": 99.50835100928515,
+        "chart": 99.97576785606105
+      },
+      "fieldCount": 13,
+      "fieldsCorrect": 13,
+      "fields": [
+        {
+          "id": "name",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "route",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "sub",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "volume",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "rate",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "share",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick0",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick1",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick2",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick3",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick4",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "row-name",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "row-rate",
+          "exactWithin48CssPx": true
+        }
+      ],
+      "bodyRowCount": 8,
+      "lastBodyRowErrorCssPx": 0.140625
+    },
+    "after": {
+      "matchPercent": 99.63826067549472,
+      "diffPixels": 3112,
+      "exactRgbaPercent": 97.1253812676685,
+      "meanAbsoluteRgbaError": 0.27126758713361104,
+      "regionMatchPercent": {
+        "table": 99.46937026787846,
+        "chart": 98.8325299223706
+      },
+      "fieldCount": 13,
+      "fieldsCorrect": 13,
+      "fields": [
+        {
+          "id": "name",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "route",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "sub",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "volume",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "rate",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "share",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick0",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick1",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick2",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick3",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick4",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "row-name",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "row-rate",
+          "exactWithin48CssPx": true
+        }
+      ],
+      "bodyRowCount": 8,
+      "lastBodyRowErrorCssPx": 0.140625
+    },
+    "refined": {
+      "matchPercent": 99.91281989287309,
+      "diffPixels": 750,
+      "exactRgbaPercent": 99.40333934682339,
+      "meanAbsoluteRgbaError": 0.06933317679660765,
+      "regionMatchPercent": {
+        "table": 99.74258663557572,
+        "chart": 100
+      },
+      "fieldCount": 13,
+      "fieldsCorrect": 13,
+      "fields": [
+        {
+          "id": "name",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "route",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "sub",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "volume",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "rate",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "share",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick0",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick1",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick2",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick3",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "tick4",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "row-name",
+          "exactWithin48CssPx": true
+        },
+        {
+          "id": "row-rate",
+          "exactWithin48CssPx": true
+        }
+      ],
+      "bodyRowCount": 8,
+      "lastBodyRowErrorCssPx": 0.140625
+    }
+  },
+  "receivedThumbnailCheck": {
+    "diagnosticOnly": true,
+    "decision": "prefer_baseline",
+    "metric": "mean absolute RGB error per channel (0–255)",
+    "baseline": {
+      "whole": 0.17193809523809525,
+      "table": 0.4006740081111897,
+      "chart": 0.06426885746224958
+    },
+    "proposal": {
+      "whole": 0.34302301587301587,
+      "table": 0.5723536401730002,
+      "chart": 0.9221687929922933
+    },
+    "kernel": "lanczos",
+    "calibrationEvidence": "On separate page-01 and page-02 inputs, the received Matrix pixels exactly matched LANCZOS downsampling.",
+    "hashes": {
+      "received": "0b419a4ee477d4aca95ceca3c802ebd10b8b0bceaea169ce5a8b42264b1adeb9",
+      "baseline": "5c1b1696c187f5e2cfd68ddc914c2798fdc31dfd86013e411e826668fe8a889b",
+      "proposal": "75701d904e844671d0ce1fa31e64396cbda017d905ef237a25f9a484bf0480be",
+      "plan": "6c730d57c0ecd1c75a5874ec77547b7a618425964698894e578aa4814286f007"
+    }
+  },
+  "refinedThumbnailCheck": {
+    "diagnosticOnly": true,
+    "decision": "prefer_proposal",
+    "metric": "mean absolute RGB error per channel (0–255)",
+    "baseline": {
+      "whole": 0.17193809523809525,
+      "table": 0.4006740081111897,
+      "chart": 0.06426885746224958
+    },
+    "proposal": {
+      "whole": 0.07691904761904762,
+      "table": 0.22039728472392608,
+      "chart": 0.01950659781985083
+    },
+    "kernel": "lanczos",
+    "calibrationEvidence": "On separate page-01 and page-02 inputs, the received Matrix pixels exactly matched LANCZOS downsampling.",
+    "hashes": {
+      "received": "0b419a4ee477d4aca95ceca3c802ebd10b8b0bceaea169ce5a8b42264b1adeb9",
+      "baseline": "5c1b1696c187f5e2cfd68ddc914c2798fdc31dfd86013e411e826668fe8a889b",
+      "proposal": "a8774c26d60fd3afbea7b2db2e244541fff80680b0a06a1ed660f19a24562a61",
+      "plan": "6c730d57c0ecd1c75a5874ec77547b7a618425964698894e578aa4814286f007"
+    }
+  }
+}

@@ -89,3 +89,17 @@ jobs:
           runtime_python="$(node --input-type=module -e "import {pythonInfo} from './skills/pixel-perfect-ui-clone/scripts/runtime.mjs'; console.log(pythonInfo().executable)")"
           PYTHONDONTWRITEBYTECODE=1 "$runtime_python" scripts/test-blurred-reference.py "$RUNNER_TEMP/blur-crops"
           node docs/cases/blurred-reference/score.mjs
+
+      - name: Replay genuine Matrix receipts and check panel measurements
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-eng tesseract-ocr-chi-sim
+          runtime_python="$(node --input-type=module -e "import {pythonInfo} from './skills/pixel-perfect-ui-clone/scripts/runtime.mjs'; console.log(pythonInfo().executable)")"
+          cases=docs/cases/native-chat-tablet
+          export OMP_THREAD_LIMIT=1 PYTHONDONTWRITEBYTECODE=1
+          "$runtime_python" "$cases/check-transport.py"
+          "$runtime_python" "$cases/check-controls.py"
+          "$runtime_python" "$cases/paneltest.py" "$INSTALLED_SKILL" "$cases/samples" "$cases/samples" "$RUNNER_TEMP/panel-results" --split holdout --check-frozen
+          node "$cases/score-pages.mjs"

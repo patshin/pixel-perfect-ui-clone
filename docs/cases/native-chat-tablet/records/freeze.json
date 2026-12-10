@@ -1,0 +1,61 @@
+{
+  "frozenAt": "2026-12-10T09:05:10.682905+00:00",
+  "development": [
+    "page-01",
+    "page-02"
+  ],
+  "holdout": [
+    "page-03",
+    "page-04",
+    "page-05",
+    "page-06"
+  ],
+  "tabletDevelopment": [
+    "d01",
+    "d02"
+  ],
+  "tabletHoldout": [
+    "h01"
+  ],
+  "fields": "all independently annotated boxes; exact whole field; wrong and unread reported separately",
+  "comparators": [
+    "one native-size Tesseract line pass",
+    "previous measure.edge_projections with N highest peaks in same ROI"
+  ],
+  "sha256": {
+    "read_panel.py": "fb85d7d31b64d0b5903d41072c33583864da34e710724e736e5f80f09861bb6d",
+    "prepare.py": "349c8144d4941a402fee795a82ec192e344f1711b66b5c70b7108e3de0aea837",
+    "paneltest.py": "ccf98e8437e82b489e5c4974c29e1163c6fa23132844cc5fd171c5012bfcede3",
+    "render.mjs": "caed5c561fb5d93abcf5394106d33b84cd19271286a2e9cede5a35ca4310d853",
+    "page-01.json": "088e676015a599edd9ff49ee87b00f15bdda9aa06ce818c75ccfda86d70b6dbc",
+    "page-02.json": "6da1616b7327802d6b19b8e953daa21f717cadc8ddd3a91a0f14b38f4477f4ed",
+    "page-03.json": "fa50c980ee48374ccd33397ab7312142c4e1197328cb615ed956eaffd9a119b4",
+    "page-04.json": "cfe3c761eb335d5ca321a6948dd8df74126163e062b27110036a8974556f3894",
+    "page-05.json": "dc199de6811184b132798571b1c66bc69e82c3bda3fd3fee74ba0f92820a11ad",
+    "page-06.json": "72bdee70b7578201a8f72e8229e4921f1f40c45587278cf27e0c93f7387efdd3",
+    "page-01-1200.png": "b5a8b985f546a7996c4a58f33a24d3cf972deff6391ac3438a96cf2b545f093d",
+    "page-01-480.png": "29cb21ece432145b0eeb7d549346c1aee9fa2459b913db6021092f0bed5c313b",
+    "page-01-800.png": "9a788c9270ed387f2811ffff4694e2033abd79ab93071c05f924861121f93610",
+    "page-01-original.png": "da1fdb4d48c2b8c6bef2d04e56f17c4bb6e300a6cb485ffdf93074f67992df03",
+    "page-02-1200.png": "6e6c7ee4d2b7b31c7859baf1e54a38c30384c6dbb6d9e80346f73b90ca21fe82",
+    "page-02-480.png": "4f9fd4f760379ce8daeae2cbbde84b28028a07488a2a52ffe6f55c3c85061719",
+    "page-02-800.png": "7c6f99a4dd607e8bc8d719143b939fa109d0fe2061aa7bb54f8f35c557a86a20",
+    "page-02-original.png": "c3f578df09192d2ab017c0fc2c532a8224dc0aac67279e78e7d27c06b85519e0",
+    "page-03-1200.png": "78ebec01633b7fafe0855a28d80c3e27c92b0414eee91d126fe688192a8d0c05",
+    "page-03-480.png": "a2cf993b0a36989b985a22aa62d73ca6b890311cb144e107d107ecf56b985a38",
+    "page-03-800.png": "3084c832722f6c298245b239855b98762c2b5ffa1efa828ed04389c39778e7fc",
+    "page-03-original.png": "82fab5eefc207fef38d3a0ef24f541b7ed44f84c4db027cc4969c290071e9967",
+    "page-04-1200.png": "a84892da610cde038a12b2ca663ae7f3dc43c7d43aa9ec678e1813ea412c7f92",
+    "page-04-480.png": "6db86b251f3deaf95eff092f0fe664354c8320c08c8b6f34c65adf5047a0d2ce",
+    "page-04-800.png": "0b419a4ee477d4aca95ceca3c802ebd10b8b0bceaea169ce5a8b42264b1adeb9",
+    "page-04-original.png": "10c82f7333f5ce74f607162aa0994efbd750171c35a78dd6d7f6ebe255df3719",
+    "page-05-1200.png": "2a1dc38cc4d456502fc9ff5e00d612330a22c0a4685e7e6aecbe271ec4d39eca",
+    "page-05-480.png": "fd007279f1dac74a787822a2e955c3b3469e662be8deb69683190c49b2cd7ebd",
+    "page-05-800.png": "503767386220ca697cd254facae0b6497eb2ae830fc002945189e196d3da51ed",
+    "page-05-original.png": "37e0d0dd6bdcc771da8ab6a840afcd9c7def5123fe2599dafd2db45bc2d90d66",
+    "page-06-1200.png": "f0e567f010154e15a600e6c514211a1b6aece315356136a1c56ce9a9da6e5907",
+    "page-06-480.png": "c53de39dd40644cbc566c73f0fd981f378fa0c9e18814a2ca26cdbbec4b74a70",
+    "page-06-800.png": "a6383ba5cc960ae3a16f287b7e880ca5a3bca097909b3c243eb49b6f6a9a3110",
+    "page-06-original.png": "c89c1bbd25cc6146e9e0b8376088dbaace11fedfee6bf674d9f5a6d5ea9c7018"
+  }
+}

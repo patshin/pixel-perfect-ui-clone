@@ -1,0 +1,285 @@
+{
+  "sample": "Externally sourced native digital screenshot of Safari on an iPad. Independent of prepared boards and of both physical-tablet photographs. No same-state pairing with the photos.",
+  "source": {
+    "file": "File:IPad showing English Wikipedia.png",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:IPad_showing_English_Wikipedia.png",
+    "sourceRevision": "https://commons.wikimedia.org/w/index.php?title=File:IPad_showing_English_Wikipedia.png&oldid=904230535",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/IPad_showing_English_Wikipedia.png",
+    "credit": "Tom Morris, own work",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "date": "2011-05-17",
+    "dimensions": [
+      768,
+      1024
+    ],
+    "bytes": 442996,
+    "sha256": "0a5b35cbdf4f44b41ee6249e05b56aea5c2ba2bd06da2b3795d02644387dd7ba",
+    "commonsSHA1Verified": "6e649fb4b564950b647782a02e4ff03c24a9756d"
+  },
+  "protocol": "Selected and transcribed 12 visible short fields from the original without OCR. Coordinates and expected labels were frozen before one read-panel invocation. Both outputs use the same rectangles with physical pixel bounds [left,top,right,bottom), English local model and predeclared fields. Single-pass reports nonempty rawSinglePass. Multi-view reports agreement only and counts review as unreported. NFC plus whitespace normalization only; case, marks, punctuation and digits are required. This is field recognition, not full-page accuracy or UI reconstruction.",
+  "tool": {
+    "command": "node /path/to/skill/scripts/pph.mjs read-panel --input original.png --plan regions.json --out new-ocr.json",
+    "readPanelCodeSHA256": "fb85d7d31b64d0b5903d41072c33583864da34e710724e736e5f80f09861bb6d",
+    "tesseractVersion": "tesseract 5.5.0",
+    "language": "eng",
+    "planSHA256": "9f3de9d74b40a63e4f8ba8f6f919486a02a8beced206dad44cc614f8e25451fc",
+    "expectedSHA256": "e9d21d2e01fdcb287b3fe4e4af2c31818651841396dcdca9737f24497b475003",
+    "rawResultsSHA256": "61cf4fa3e09e61c27c4c9b7c802b9090325b1fdd1181fcbae3626fd0816c58e3"
+  },
+  "ratesDenominator": 12,
+  "counts": {
+    "single": {
+      "exact": 8,
+      "wrong": 4,
+      "unreported": 0
+    },
+    "agreement": {
+      "exact": 9,
+      "wrong": 2,
+      "unreported": 1
+    }
+  },
+  "fields": [
+    {
+      "id": "n01",
+      "box": [
+        361,
+        0,
+        407,
+        19
+      ],
+      "kind": "text",
+      "lang": "eng",
+      "expected": "20:00",
+      "single": {
+        "text": "20:00",
+        "result": "exact"
+      },
+      "agreement": {
+        "text": "20:00",
+        "result": "exact"
+      }
+    },
+    {
+      "id": "n02",
+      "box": [
+        711,
+        0,
+        742,
+        19
+      ],
+      "kind": "number",
+      "lang": "eng",
+      "expected": "68%",
+      "single": {
+        "text": "68%",
+        "result": "exact"
+      },
+      "agreement": {
+        "text": "68%",
+        "result": "exact"
+      }
+    },
+    {
+      "id": "n03",
+      "box": [
+        277,
+        20,
+        491,
+        39
+      ],
+      "kind": "text",
+      "lang": "eng",
+      "expected": "Wikipedia, the free encyclopedia",
+      "single": {
+        "text": "Wikipedia, the free encyclopedia",
+        "result": "exact"
+      },
+      "agreement": {
+        "text": "Wikipedia, the free encyclopedia",
+        "result": "exact"
+      }
+    },
+    {
+      "id": "n04",
+      "box": [
+        192,
+        195,
+        237,
+        208
+      ],
+      "kind": "number",
+      "lang": "eng",
+      "expected": "3,638,619",
+      "single": {
+        "text": "3,638,619",
+        "result": "exact"
+      },
+      "agreement": {
+        "text": "3,638,619",
+        "result": "exact"
+      }
+    },
+    {
+      "id": "n05",
+      "box": [
+        146,
+        227,
+        285,
+        246
+      ],
+      "kind": "text",
+      "lang": "eng",
+      "expected": "Today's featured article",
+      "single": {
+        "text": "Today's featured article",
+        "result": "exact"
+      },
+      "agreement": {
+        "text": "Today's featured article",
+        "result": "exact"
+      }
+    },
+    {
+      "id": "n06",
+      "box": [
+        488,
+        227,
+        564,
+        246
+      ],
+      "kind": "text",
+      "lang": "eng",
+      "expected": "In the news",
+      "single": {
+        "text": "In the news:",
+        "result": "wrong"
+      },
+      "agreement": {
+        "text": null,
+        "result": "unreported"
+      }
+    },
+    {
+      "id": "n07",
+      "box": [
+        11,
+        249,
+        89,
+        265
+      ],
+      "kind": "text",
+      "lang": "eng",
+      "expected": "Featured content",
+      "single": {
+        "text": "‘Featured content",
+        "result": "wrong"
+      },
+      "agreement": {
+        "text": "Featured content",
+        "result": "exact"
+      }
+    },
+    {
+      "id": "n08",
+      "box": [
+        145,
+        568,
+        244,
+        588
+      ],
+      "kind": "text",
+      "lang": "eng",
+      "expected": "Did you know...",
+      "single": {
+        "text": "Did you know...",
+        "result": "exact"
+      },
+      "agreement": {
+        "text": "Did you know...",
+        "result": "exact"
+      }
+    },
+    {
+      "id": "n09",
+      "box": [
+        489,
+        539,
+        572,
+        559
+      ],
+      "kind": "text",
+      "lang": "eng",
+      "expected": "On this day...",
+      "single": {
+        "text": "On this day...",
+        "result": "exact"
+      },
+      "agreement": {
+        "text": "On this day...",
+        "result": "exact"
+      }
+    },
+    {
+      "id": "n10",
+      "box": [
+        144,
+        978,
+        294,
+        998
+      ],
+      "kind": "text",
+      "lang": "eng",
+      "expected": "Today's featured picture",
+      "single": {
+        "text": "Today's featured picture",
+        "result": "exact"
+      },
+      "agreement": {
+        "text": "Today's featured picture",
+        "result": "exact"
+      }
+    },
+    {
+      "id": "n11",
+      "box": [
+        21,
+        981,
+        94,
+        996
+      ],
+      "kind": "text",
+      "lang": "eng",
+      "expected": "Norsk (bokmål)",
+      "single": {
+        "text": "Norsk (bokmal)",
+        "result": "wrong"
+      },
+      "agreement": {
+        "text": "Norsk (bokmal)",
+        "result": "wrong"
+      }
+    },
+    {
+      "id": "n12",
+      "box": [
+        21,
+        697,
+        54,
+        714
+      ],
+      "kind": "text",
+      "lang": "eng",
+      "expected": "Česky",
+      "single": {
+        "text": "Cesky",
+        "result": "wrong"
+      },
+      "agreement": {
+        "text": "Cesky",
+        "result": "wrong"
+      }
+    }
+  ]
+}
